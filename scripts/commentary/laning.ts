@@ -1,7 +1,8 @@
-// 对线档案：从教学视频字幕里提炼“清线抢线快慢、对线强弱、射辅组合强弱、前期强弱”的说法。
+// 对线档案：从教学视频字幕里提炼“清线抢线快慢、对线强弱、射辅组合强弱、前期/中期/后期强弱”的说法。
 // 官方职业赛接口只有终局数据，没有分时段经济，所以对线强弱只能来自解说的明确说法；每条都要有字幕出处，并经另一个模型独立复核。
 //   --prepare          生成提炼输入 data/raw/commentary/laning/inputs/batch-N.md（含字幕片段，不进仓库）；
-//                      加 --only=专题视频 或 --only=按英雄（补充） 只重写这一类批次
+//                      加 --only=专题视频 / 按英雄（补充） / 强势期（已有视频） / BiliLens专题 / BiliLens按英雄 只重写这一类批次
+//                      后三类是第二轮（2026-11）加的，排在最后，不影响前面批次的编号
 //   --check=1,2        核对 data/raw/commentary/laning/claims-N.json 的格式和出处，不写任何文件（提炼时自查用）
 //   --review-prepare   生成复核输入 data/raw/commentary/laning/review/batch-N.md；已有结论的条目不再生成
 //   --review-apply     读取 review/verdict-*.json，合并到 data/curated/laning-review.json（只有结论和理由）
@@ -14,6 +15,7 @@ import { RAW, ROOT, exists, readJson, writeFileSafe, writeJson } from '../lib/ht
 import type { LaneAspect, LaneClaim, LaneLevel, LaningData, OfficialHero } from '../../src/types.ts';
 import type { HeroVideo } from './hero-guides.ts';
 import type { LaneVideo } from './lane-videos.ts';
+import type { BlVideo } from './bililens.ts';
 
 const DIR = resolve(RAW, 'commentary');
 const WORK = resolve(DIR, 'laning');
@@ -22,11 +24,15 @@ const OUT = resolve(ROOT, 'data/curated/laning.json');
 const WINDOW = 60;
 const BATCH_CHARS = 52000;
 const CONTEXT_LINES = 8;
-const PER_REVIEW_BATCH = 60;
+const PER_REVIEW_BATCH = 30;
 /** 出现这些词的字幕行及其前后几行会进入按英雄的提炼输入 */
 const KEYWORD = /对线|抢线|清线|清兵|线权|前期|[一二四124]级|强势期|弱势|压制|换血|单杀|打不过|打得过|抗压|开局|河道|射辅|压塔|塔下|发育期/;
+/** 讲中期、后期强弱的字幕行（第二轮加的“强势期”提炼用） */
+const POWER_KEYWORD = /后期|中期|大后期|中后期|前中期|强势期|弱势期|成型|发力|乏力|疲软|拖到|越打越|[六6]神装|三件套|两件套/;
+const ALL_KEYWORD = new RegExp(`${KEYWORD.source}|${POWER_KEYWORD.source}`);
+const POWER_CONTEXT_LINES = 6;
 const LANES = ['对抗路', '中路', '发育路', '游走', '打野'] as const;
-const ASPECTS = ['clear', 'lane', 'duo', 'early'] as const;
+const ASPECTS = ['clear', 'lane', 'duo', 'early', 'mid', 'late'] as const;
 const LEVELS = ['strong', 'weak', 'even'] as const;
 const HERO_TYPE: Record<number, string> = { 1: '战士', 2: '法师', 3: '坦克', 4: '刺客', 5: '射手', 6: '辅助' };
 
@@ -116,17 +122,38 @@ async function loadContext() {
     topicVideos.push(video);
   }
   const extraOrder = Object.keys(extraIndex).filter((k) => k.endsWith(':done')).map((k) => Number(k.split(':')[0]));
-  return { heroes, byName, videos, heroVideos, extraVideos, extraOrder, topicVideos };
+  // 通过 BiliLens 读到的视频（bililens.ts）：按英雄的和专题的
+  const bl = (await exists(resolve(DIR, 'bililens-videos.json'))) ? await readJson<{ heroes?: Record<string, BlVideo[] | boolean>; topics?: BlVideo[] }>(resolve(DIR, 'bililens-videos.json')) : {};
+  const blVideos = new Map<number, Video[]>();
+  const blTopics: Video[] = [];
+  for (const v of bl.topics ?? []) {
+    if (videos.has(v.bvid)) continue;
+    const video: Video = { bvid: v.bvid, title: v.title, uploader: v.uploader, mid: v.mid, pubdate: v.pubdate, seconds: v.seconds };
+    videos.set(v.bvid, video);
+    blTopics.push(video);
+  }
+  for (const h of heroes) {
+    const list = bl.heroes?.[h.id];
+    if (!Array.isArray(list)) continue;
+    for (const v of list) {
+      if (videos.has(v.bvid)) continue;
+      const video: Video = { bvid: v.bvid, title: v.title, uploader: v.uploader, mid: v.mid, pubdate: v.pubdate, seconds: v.seconds, heroId: h.id };
+      videos.set(v.bvid, video);
+      blVideos.set(h.id, [...(blVideos.get(h.id) ?? []), video]);
+    }
+  }
+  const blOrder = Object.keys(bl.heroes ?? {}).filter((k) => k.endsWith(':done')).map((k) => Number(k.split(':')[0]));
+  return { heroes, byName, videos, heroVideos, extraVideos, extraOrder, topicVideos, blVideos, blOrder, blTopics };
 }
 
 /** 按英雄：只保留提到对线、抢线、前期等内容的字幕行及其前后几行 */
-async function heroSnippets(videos: Video[]): Promise<string[]> {
+async function heroSnippets(videos: Video[], keyword: RegExp = KEYWORD, context = CONTEXT_LINES): Promise<string[]> {
   const parts: string[] = [];
   for (const v of videos) {
     const lines = await subtitle(v.bvid);
     const keep = new Set<number>();
     lines.forEach((l, i) => {
-      if (KEYWORD.test(l.text)) for (let j = Math.max(0, i - CONTEXT_LINES); j <= Math.min(lines.length - 1, i + CONTEXT_LINES); j++) keep.add(j);
+      if (keyword.test(l.text)) for (let j = Math.max(0, i - context); j <= Math.min(lines.length - 1, i + context); j++) keep.add(j);
     });
     if (!keep.size) continue;
     const out: string[] = [];
@@ -142,10 +169,15 @@ async function heroSnippets(videos: Video[]): Promise<string[]> {
 }
 
 async function prepare() {
-  const { heroes, heroVideos, extraVideos, extraOrder, topicVideos } = await loadContext();
+  const { heroes, heroVideos, extraVideos, extraOrder, topicVideos, blVideos, blOrder, blTopics } = await loadContext();
   const names = heroes.map((h) => h.name).join('、');
+  const SCOPE: Record<string, string> = {
+    '强势期（已有视频）': '**这一批只提炼 `mid`（中期强弱）和 `late`（后期强弱）两个方面**：这些视频的对线、清线、前期说法已经在第一轮提炼过，不要再写 `clear`、`lane`、`duo`、`early`。',
+    BiliLens专题: '这一批六个方面（`clear`、`lane`、`duo`、`early`、`mid`、`late`）都要提炼。部分文字稿是语音识别的，错字比B站字幕多。',
+    BiliLens按英雄: '这一批六个方面（`clear`、`lane`、`duo`、`early`、`mid`、`late`）都要提炼。部分文字稿是语音识别的，错字比B站字幕多。',
+  };
   const head = (n: number, kind: string) =>
-    `# 对线档案提炼 第${n}批（${kind}）\n\n按 docs/curation/laning.md 提炼，结果写入 data/raw/commentary/laning/claims-${n}.json。\n\n## 规范英雄名（hero、vs、with 只能用这些名字）\n${names}\n`;
+    `# 对线档案提炼 第${n}批（${kind}）\n\n按 docs/curation/laning.md 提炼，结果写入 data/raw/commentary/laning/claims-${n}.json。\n${SCOPE[kind] ? `\n${SCOPE[kind]}\n` : ''}\n## 规范英雄名（hero、vs、with 只能用这些名字）\n${names}\n`;
   const batches: { kind: string; body: string[] }[] = [];
   let cur: string[] = [];
   let size = 0;
@@ -194,10 +226,60 @@ async function prepare() {
     extraCount++;
   }
   flush('按英雄（补充）');
+  // ---- 第二轮（2026-11）：都排在最后，前面批次的编号不变 ----
+  const typeOf = (h: OfficialHero) => [h.heroType, h.heroType2].filter(Boolean).map((t) => HERO_TYPE[t as number]).join('/');
+  // 强势期：已有的按英雄视频里讲中期、后期强弱的片段（第一轮没有提炼这两个方面）
+  let powerCount = 0;
+  for (const h of heroes) {
+    const vids = [...(heroVideos.get(h.id) ?? []), ...(extraVideos.get(h.id) ?? [])].filter((v) => !topicSet.has(v.bvid));
+    const snippets = await heroSnippets(vids, POWER_KEYWORD, POWER_CONTEXT_LINES);
+    if (!snippets.length) continue;
+    const section = [`## 英雄：${h.name}（官方职业：${typeOf(h)}）`, '以下视频都是在讲这个英雄，解说说的“我们”“你”通常指这个英雄的玩家。字幕只保留了提到中期、后期、强势期、装备成型等内容的片段，“……”表示中间有省略。', '', ...snippets];
+    const len = section.join('\n').length;
+    if (size + len > BATCH_CHARS && cur.length) flush('强势期（已有视频）');
+    cur.push(...section);
+    size += len;
+    powerCount++;
+  }
+  // 已有的专题视频里讲中期、后期的片段
+  for (const v of topicVideos) {
+    const snippets = await heroSnippets([v], POWER_KEYWORD, POWER_CONTEXT_LINES);
+    if (!snippets.length) continue;
+    const section = [`## 专题视频 ${v.bvid}（时长 ${v.seconds} 秒）`, '这个视频不是只讲一个英雄：每条说法的 hero 要写清楚说的是哪个英雄。字幕只保留了提到中期、后期、强势期等内容的片段。', '', ...snippets];
+    const len = section.join('\n').length;
+    if (size + len > BATCH_CHARS && cur.length) flush('强势期（已有视频）');
+    cur.push(...section);
+    size += len;
+  }
+  flush('强势期（已有视频）');
+  for (const v of blTopics) {
+    const lines = await subtitle(v.bvid);
+    const section = [`## 专题视频 ${v.bvid}《${v.title}》（${v.uploader}，${v.pubdate}，时长 ${v.seconds} 秒）`, '这个视频不是只讲一个英雄：每条说法的 hero 要写清楚说的是哪个英雄。', '', ...lines.map((l) => `${fmt(l.t)} ${l.text}`), ''];
+    const len = section.join('\n').length;
+    if (size + len > BATCH_CHARS && cur.length) flush('BiliLens专题');
+    cur.push(...section);
+    size += len;
+  }
+  flush('BiliLens专题');
+  let blCount = 0;
+  for (const id of blOrder) {
+    const h = byId.get(id);
+    if (!h) continue;
+    const snippets = await heroSnippets(blVideos.get(h.id) ?? [], ALL_KEYWORD);
+    if (!snippets.length) continue;
+    const section = [`## 英雄：${h.name}（官方职业：${typeOf(h)}）`, '以下视频都是在讲这个英雄，解说说的“我们”“你”通常指这个英雄的玩家。字幕只保留了提到对线、抢线、前期、中期、后期等内容的片段，“……”表示中间有省略。', '', ...snippets];
+    const len = section.join('\n').length;
+    if (size + len > BATCH_CHARS && cur.length) flush('BiliLens按英雄');
+    cur.push(...section);
+    size += len;
+    blCount++;
+  }
+  flush('BiliLens按英雄');
   // --only=专题视频 / --only=按英雄（补充）：只重写这一类批次（其他批次已经在提炼时不要动）
   const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
   for (const [i, b] of batches.entries()) if (!only || b.kind === only) await writeFileSafe(resolve(WORK, 'inputs', `batch-${i + 1}.md`), `${head(i + 1, b.kind)}\n${b.body.join('\n')}\n`);
   console.log(`已生成 ${batches.length} 批提炼输入（按英雄 ${batches.filter((b) => b.kind === '按英雄').length} 批、共 ${heroCount} 个英雄；专题视频 ${batches.filter((b) => b.kind === '专题视频').length} 批、共 ${topicVideos.length} 个视频；按英雄（补充） ${batches.filter((b) => b.kind === '按英雄（补充）').length} 批、共 ${extraCount} 个英雄）：data/raw/commentary/laning/inputs/`);
+  console.log(`第二轮：强势期（已有视频）${batches.filter((b) => b.kind === '强势期（已有视频）').length} 批、共 ${powerCount} 个英雄；BiliLens专题 ${batches.filter((b) => b.kind === 'BiliLens专题').length} 批、共 ${blTopics.length} 个视频；BiliLens按英雄 ${batches.filter((b) => b.kind === 'BiliLens按英雄').length} 批、共 ${blCount} 个英雄`);
   console.log(batches.map((b, i) => `${i + 1}:${b.kind}:${Math.round(b.body.join('\n').length / 1000)}千字`).join(' '));
 }
 
@@ -210,7 +292,7 @@ interface Checked extends RawClaim {
 
 /** 读取并核对全部（或指定批次的）说法：格式、英雄名、出处逐字存在 */
 async function loadClaims(only?: string[]) {
-  const { heroes, byName, videos, heroVideos, extraVideos, topicVideos } = await loadContext();
+  const { heroes, byName, videos, heroVideos, extraVideos, topicVideos, blVideos, blTopics } = await loadContext();
   const files = (await numbered(WORK, /^claims-\d+\.json$/)).filter((f) => !only || only.includes(f.replace(/\D+/g, '')));
   const ok: Checked[] = [];
   const problems: string[] = [];
@@ -246,6 +328,10 @@ async function loadClaims(only?: string[]) {
         problems.push(`${where}: with 只能用在 duo 或 clear`);
         continue;
       }
+      if ((c.aspect === 'mid' || c.aspect === 'late') && (c.vs || c.with)) {
+        problems.push(`${where}: mid、late 不能带 vs 或 with`);
+        continue;
+      }
       if (BANNED.test(c.claim)) {
         problems.push(`${where}: claim 里有禁用表述`);
         continue;
@@ -267,7 +353,7 @@ async function loadClaims(only?: string[]) {
       ok.push({ ...c, key, heroId, vsId, withId });
     }
   }
-  return { ok, problems, total, files, heroes, videos, heroVideos, extraVideos, topicVideos };
+  return { ok, problems, total, files, heroes, videos, heroVideos, extraVideos, topicVideos, blVideos, blTopics };
 }
 
 async function check(only: string[]) {
@@ -281,6 +367,8 @@ const MEANING: Record<LaneAspect, Record<LaneLevel, string>> = {
   lane: { strong: '对线强', weak: '对线弱', even: '对线不强不弱' },
   duo: { strong: '在发育路的双人对线里强', weak: '在发育路的双人对线里弱', even: '在发育路的双人对线里不强不弱' },
   early: { strong: '前期强', weak: '前期弱', even: '前期不强不弱' },
+  mid: { strong: '中期强', weak: '中期弱', even: '中期不强不弱' },
+  late: { strong: '后期强', weak: '后期弱', even: '后期不强不弱' },
 };
 const say = (c: RawClaim) => {
   if (c.vs) return `${c.hero} 对线 ${c.vs} 时${c.level === 'strong' ? '占优' : c.level === 'weak' ? '吃亏' : '五五开'}${c.aspect === 'clear' ? '（指清线抢线）' : ''}`;
@@ -341,7 +429,7 @@ async function reviewApply() {
 }
 
 async function build() {
-  const { ok, problems, total, files, videos, heroVideos, extraVideos, topicVideos } = await loadClaims();
+  const { ok, problems, total, files, videos, heroVideos, extraVideos, topicVideos, blVideos, blTopics } = await loadClaims();
   // 提炼结果和字幕只在本地（data/raw，不进仓库）；没有它们时保留仓库里已有的 laning.json，不要用空结果覆盖
   if (!files.length) return void console.log('本地没有提炼结果（data/raw/commentary/laning/claims-*.json），保留已有的 data/curated/laning.json');
   const verdicts = new Map((await loadVerdicts()).map((v) => [v.key, v.verdict]));
@@ -405,7 +493,7 @@ async function build() {
   const cited = new Set(claims.map((c) => c.bvid));
   const data: LaningData = {
     generatedAt: new Date().toISOString(),
-    scope: { heroVideos: [...heroVideos.values(), ...extraVideos.values()].flat().length, topicVideos: topicVideos.length, extracted: total, verified: ok.length, reviewDropped: dropped, kept: claims.length },
+    scope: { heroVideos: [...heroVideos.values(), ...extraVideos.values(), ...blVideos.values()].flat().length, topicVideos: topicVideos.length + blTopics.length, extracted: total, verified: ok.length, reviewDropped: dropped, kept: claims.length },
     videos: Object.fromEntries(
       [...videos.values()]
         .filter((v) => cited.has(v.bvid))

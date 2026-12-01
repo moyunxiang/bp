@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-24T05:19:25.806Z",
+  "generatedAt": "2026-12-01T12:36:06.362Z",
   "scope": {
-    "heroVideos": 548,
-    "topicVideos": 19,
-    "extracted": 350,
-    "verified": 346,
-    "reviewDropped": 68,
-    "kept": 270
+    "heroVideos": 723,
+    "topicVideos": 27,
+    "extracted": 628,
+    "verified": 620,
+    "reviewDropped": 112,
+    "kept": 500
   },
   "videos": {
     "BV1K2546oEb3": {
@@ -14,6 +14,12 @@
       "uploader": "王者荣耀水月",
       "mid": 481773592,
       "date": "2026-05-11"
+    },
+    "BV18FT76QE4E": {
+      "title": "《国一赵云》焚诀篇：全局思路教学+铭文出装资深理解，从零到小国“超权威”教学！",
+      "uploader": "阿泽干货博主",
+      "mid": 322640745,
+      "date": "2026-07-02"
     },
     "BV1uVsc6SEdc": {
       "title": "妲己法刺瞬杀流出装教学设计",
@@ -62,6 +68,12 @@
       "uploader": "余77ovo",
       "mid": 3461563532970274,
       "date": "2026-02-17"
+    },
+    "BV1bFMy68EGy": {
+      "title": "《高渐离保姆级教学综合》",
+      "uploader": "牢钦真没破防",
+      "mid": 3546748058339590,
+      "date": "2026-08-05"
     },
     "BV13RKJ6fEjH": {
       "title": "没有人比我更懂辅助第二期：国一孙膑，辅核的正确玩法",
@@ -129,6 +141,12 @@
       "mid": 3546953249982757,
       "date": "2026-05-17"
     },
+    "BV126a4zXEmG": {
+      "title": "【全局复盘】边核曹操保姆级攻略：从刷钱到开节奏，一步到位！",
+      "uploader": "YR一往无前",
+      "mid": 454302239,
+      "date": "2025-09-05"
+    },
     "BV1ALnBzJEXq": {
       "title": "零基础小白想学宫本武藏？本期视频携手宫本天花板阿安带来超详细宫本的系统教学！",
       "uploader": "翼晴空教学",
@@ -158,6 +176,12 @@
       "uploader": "沐黎-六国服中路教学",
       "mid": 692064088,
       "date": "2026-07-15"
+    },
+    "BV1fFzRBEEC6": {
+      "title": "感受下司马懿零失误分均900经济节奏打法全局思路",
+      "uploader": "王者荣耀龙帝-司马懿",
+      "mid": 1265213711,
+      "date": "2026-01-29"
     },
     "BV15saw62E5X": {
       "title": "王维长视频干货教学！耗时200小时，联合冠军中单！",
@@ -375,6 +399,12 @@
       "mid": 3461563532970274,
       "date": "2025-09-04"
     },
+    "BV1sUTbzZEVf": {
+      "title": "懂献祭流雅典娜 也懂如何克制献祭流雅典娜",
+      "uploader": "小弯为所欲为",
+      "mid": 326083737,
+      "date": "2025-06-06"
+    },
     "BV1DKWi67E98": {
       "title": "半献祭雅典娜金牌对抗路对线哪吒全局思路",
       "uploader": "兜兜里有大伊万",
@@ -386,6 +416,12 @@
       "uploader": "益达兄弟辅助教学",
       "mid": 298590209,
       "date": "2026-04-17"
+    },
+    "BV1CkZgB2Exe": {
+      "title": "“二锅头：你的太乙真人连招真的对吗？”、帮大家零基础直接精通太乙！！！！【穿越火线】",
+      "uploader": "小石头光溜溜国服教学",
+      "mid": 439062590,
+      "date": "2026-02-17"
     },
     "BV1tdrnYnEiG": {
       "title": "国一太乙全局解说：三种出装思路，助你上大分！",
@@ -477,6 +513,12 @@
       "mid": 328090313,
       "date": "2023-04-29"
     },
+    "BV1pbsH6FEF1": {
+      "title": "王者荣耀：《伽罗全局1对1》看线，看人，看塔！射手教学",
+      "uploader": "小居王者丶",
+      "mid": 3691013042342082,
+      "date": "2026-11-15"
+    },
     "BV13tHw6EEiM": {
       "title": "盾山“显微级”教学！必学7大盲区，终极上分密码！",
       "uploader": "公瑾干货教学",
@@ -506,6 +548,12 @@
       "uploader": "余77ovo",
       "mid": 3461563532970274,
       "date": "2026-07-28"
+    },
+    "BV1VTad6ZEMN": {
+      "title": "S45新赛季 大司命4套出装铭文版本答案 付费级出装讲解 全程细节干货 (国服大司命温洁)",
+      "uploader": "温洁Win",
+      "mid": 451591999,
+      "date": "2026-09-30"
     },
     "BV1ngLQ6HED4": {
       "title": "12分钟精讲！敖隐1800以下全局思路教学，帮你彻底掌握对线操作及中后期思路！",
@@ -585,11 +633,23 @@
       "mid": 323363386,
       "date": "2025-07-14"
     },
+    "BV1e3411Z73h": {
+      "title": "夏洛特胎教级教学",
+      "uploader": "公瑾干货教学",
+      "mid": 328090313,
+      "date": "2023-01-13"
+    },
     "BV12wtr6cEMR": {
       "title": "【超标教第87教义】T0轮椅超标对抗路 公式化老叟戏顽童流司空震零基础公式化教学",
       "uploader": "超标教主花式",
       "mid": 177309171,
       "date": "2026-09-04"
+    },
+    "BV1tGGC6TECd": {
+      "title": "对抗路中低分段最好上分的英雄？传送流司空震满分思路模板！",
+      "uploader": "月满导师不会导",
+      "mid": 3493092793518545,
+      "date": "2026-05-27"
     },
     "BV18pZ7BCEVe": {
       "title": "全网最权威云缨教学！云缨万字焚决带你重新认识神·云缨！！！",
@@ -608,6 +668,12 @@
       "uploader": "七载秋---赵怀真剪辑",
       "mid": 3546931680774811,
       "date": "2026-08-17"
+    },
+    "BV1GL446wE5c": {
+      "title": "发育路最后的排面？S45最新T0射手诞生！三句口诀教你快速上手戈娅大王！",
+      "uploader": "指法芬芳张大仙",
+      "mid": 1935882,
+      "date": "2026-11-05"
     },
     "BV1Y67b6JEHM": {
       "title": "六耳教学：找了个FMVP冠军打野用20多分钟彻底教会你！",
@@ -632,6 +698,12 @@
       "uploader": "月满导师不会导",
       "mid": 3493092793518545,
       "date": "2026-07-22"
+    },
+    "BV1QLZiBcEHT": {
+      "title": "新年海诺三分路全网最强教学！20分钟贯彻海诺出装铭文对局思路丨新年特别篇",
+      "uploader": "米帝古灵少年",
+      "mid": 478924683,
+      "date": "2026-02-20"
     },
     "BV1U3HW6BEsd": {
       "title": "《国一海诺》焚决篇：顶级思路教学+出装铭文资深理解，19分钟让你从零速通到小国！",
@@ -711,6 +783,12 @@
       "mid": 3706948402808891,
       "date": "2026-04-25"
     },
+    "BV1C2Jv64E1x": {
+      "title": "白起对线夏侯惇全局教学",
+      "uploader": "小刘爱白起",
+      "mid": 503753913,
+      "date": "2026-10-17"
+    },
     "BV1yyHm6PEYn": {
       "title": "嫦娥中路16.评分保姆级教学，前期1打2对线周瑜，教你怎么冷静处理。",
       "uploader": "老杨国服嫦娥",
@@ -741,6 +819,12 @@
       "mid": 3546658272970856,
       "date": "2026-01-25"
     },
+    "BV1CfKw6AEm4": {
+      "title": "司马懿复盘教学！老是拖到对面魔女做出来怎么办？",
+      "uploader": "yuc宇川",
+      "mid": 241378837,
+      "date": "2026-07-18"
+    },
     "BV15qj16YE9x": {
       "title": "程咬金一级对线不同英雄",
       "uploader": "浪洋日记",
@@ -758,6 +842,12 @@
       "uploader": "小拾射手教学",
       "mid": 27771869,
       "date": "2025-07-14"
+    },
+    "BV1mSdSBtEo7": {
+      "title": "国一朵莉亚秋心巅峰赛实战教学",
+      "uploader": "咸蛋黄辅助教学",
+      "mid": 34630286,
+      "date": "2026-04-26"
     },
     "BV1T3gK6xELU": {
       "title": "长风破浪橘右京 vs 国服关羽，四分钟0比6逆风开局，这也能乱杀？",
@@ -818,6 +908,18 @@
       "uploader": "余77ovo",
       "mid": 3461563532970274,
       "date": "2026-03-18"
+    },
+    "BV1y5Yx6eEWW": {
+      "title": "用边铠上国服(完结)，何为对抗路的尽头",
+      "uploader": "江东蟹宝王",
+      "mid": 485919810,
+      "date": "2026-09-09"
+    },
+    "BV1UH3T6hE6Z": {
+      "title": "王者荣耀：0基础到小国守约必学，全局精讲-公式化对线和打人思路，手教学",
+      "uploader": "小居王者丶",
+      "mid": 3691013042342082,
+      "date": "2026-07-25"
     },
     "BV1KFQzB7Exp": {
       "title": "弈星对线全中单——小乔篇",
@@ -974,9 +1076,462 @@
       "uploader": "全国一射手咕咕",
       "mid": 3546876804598212,
       "date": "2026-10-18"
+    },
+    "BV1xh5T6KEZc": {
+      "title": "十大胜率60%的后期怪物！守住家对面水晶自动爆炸？骗你的，最后一位前期也强！",
+      "uploader": "指法芬芳张大仙",
+      "mid": 1935882,
+      "date": "2026-05-12"
+    },
+    "BV1x8L165E6y": {
+      "title": "往里猛攻往里豪！盘点高达58%胜率的最强前期英雄！猫咪竟然不在其列？",
+      "uploader": "指法芬芳张大仙",
+      "mid": 1935882,
+      "date": "2026-05-20"
+    },
+    "BV1SuS5BjEks": {
+      "title": "【王者数据排行】拖到后期很难，但这是命令",
+      "uploader": "陈海遥Alvis",
+      "mid": 7851446,
+      "date": "2025-11-28"
+    },
+    "BV1V8s162EgF": {
+      "title": "王者荣耀有没有真正意义上的大后期英雄？",
+      "uploader": "一只听音乐的猫",
+      "mid": 328855959,
+      "date": "2026-11-19"
+    },
+    "BV1rks86pER4": {
+      "title": "王者荣耀十位越到后期越超标的英雄",
+      "uploader": "传奇战斗机长-佐巴扬",
+      "mid": 448600910,
+      "date": "2026-11-19"
+    },
+    "BV1qZKN68Enf": {
+      "title": "廉颇对线李信全局教学",
+      "uploader": "寒风一国一廉颇",
+      "mid": 356008107,
+      "date": "2026-07-18"
+    },
+    "BV1dAn96aErS": {
+      "title": "小乔进阶版前期思路职业学院【以伤换伤压制篇】属于小乔的暴力美学！#小乔 #前期思路 #全局教学 #小乔教学",
+      "uploader": "小朔ov",
+      "mid": 491413337,
+      "date": "2026-10-26"
+    },
+    "BV1CCmyBmEKa": {
+      "title": "妲己前期逆风不要慌，刷好经济，后期发力！",
+      "uploader": "王者荣耀-往昔",
+      "mid": 691492677,
+      "date": "2025-12-15"
+    },
+    "BV14fei6MEyh": {
+      "title": "嬴政：前期强但二级即后期？花钱受罪之人？",
+      "uploader": "乐子人不是乐子",
+      "mid": 3493116862532243,
+      "date": "2026-09-20"
+    },
+    "BV1FF8s6LE21": {
+      "title": "（王者荣耀）鲁班教学，一个视频教会你鲁班怎么玩",
+      "uploader": "暗信名刀霸体耍流氓",
+      "mid": 3494375260686492,
+      "date": "2026-08-23"
+    },
+    "BV1d5bVzHEsJ": {
+      "title": "安Q八月国一庄周进阶版教学（包含新版出装打法思路）",
+      "uploader": "思义-圣杯流庄周",
+      "mid": 1940063291,
+      "date": "2025-08-11"
+    },
+    "BV1Vu4S6eEBW": {
+      "title": "高渐离中路公式化打法",
+      "uploader": "江江高渐离",
+      "mid": 1023732517,
+      "date": "2026-09-03"
+    },
+    "BV1V5eM6vEpN": {
+      "title": "【樱君】影对线钟无艳全局解说",
+      "uploader": "樱君_Sakura",
+      "mid": 3537111888169502,
+      "date": "2026-09-17"
+    },
+    "BV1o9VZ6bEyz": {
+      "title": "原来孙膑才是射手玩家最讨厌的辅助，看完他的卡线教学，我终于明白为啥了～#孙膑 #王者 #射手玩家 #辅助",
+      "uploader": "王者荣耀解说官",
+      "mid": 585434998,
+      "date": "2026-06-01"
+    },
+    "BV1ejEe6NEft": {
+      "title": "孙膑顶级游走教学",
+      "uploader": "露露自信一点",
+      "mid": 21353574,
+      "date": "2026-06-11"
+    },
+    "BV1u99XBvEtf": {
+      "title": "下水道还是超模？中低分段白起前期稳定开节奏的小技巧",
+      "uploader": "白菜大王不会输",
+      "mid": 3546639381825645,
+      "date": "2026-05-02"
+    },
+    "BV1kkB8BSEc2": {
+      "title": "1. 国一吕布金木亲授！对线压制的核心技巧，学会直接乱杀2. 对线猛如虎！国一吕布金木的压制流打法，看完胜率暴涨3. 别再只会一刀流！金木揭秘吕布对线压制核",
+      "uploader": "胡汐夕",
+      "mid": 3493140308691344,
+      "date": "2025-12-23"
+    },
+    "BV1Hm2KBBEST": {
+      "title": "巅峰前百周瑜全局教学！对线一万八婉儿！",
+      "uploader": "中单玩家楠歌",
+      "mid": 96178962,
+      "date": "2025-11-07"
+    },
+    "BV1gHanzrERd": {
+      "title": "元歌总坐牢？复盘国1元歌花落，前期公式打法4分钟打穿对抗路！",
+      "uploader": "青介-动态置顶课程",
+      "mid": 336311638,
+      "date": "2025-09-01"
+    },
+    "BV1xY1jz9EXS": {
+      "title": "关于克制夏侯惇和项羽的六条重要情报［新日王者报］",
+      "uploader": "极昼君-第一全能王",
+      "mid": 326925682,
+      "date": "2026-11-29"
+    },
+    "BV1ipZcBzEP4": {
+      "title": "甄姬：你让我拖到后期了，对吧？",
+      "uploader": "上官KK",
+      "mid": 398644996,
+      "date": "2026-04-26"
+    },
+    "BV14GW36TES7": {
+      "title": "新出装铭文全局思路！只玩马可高胜率拿小国标教学",
+      "uploader": "淼柚ovo",
+      "mid": 387229870,
+      "date": "2026-11-10"
+    },
+    "BV1dxpG6pE8T": {
+      "title": "狄仁杰：55开现在只能对线55开了？",
+      "uploader": "乐子人不是乐子",
+      "mid": 3493116862532243,
+      "date": "2026-10-11"
+    },
+    "BV1bh2LBgEsJ": {
+      "title": "2200分达摩对线狂铁顶级对抗路思路篇！",
+      "uploader": "冷殇顶尖达摩",
+      "mid": 1696480984,
+      "date": "2025-12-05"
+    },
+    "BV1qxW86gEgQ": {
+      "title": "超标教S45私人超标T0对抗全肉滑铲流项羽！0基础全局思路解说！",
+      "uploader": "超标教主花式",
+      "mid": 177309171,
+      "date": "2026-11-09"
+    },
+    "BV1GpEm6BE5X": {
+      "title": "女职教你零基础玩好武则天|中单大局观全局思路",
+      "uploader": "Yukiio小婧",
+      "mid": 3706973478456139,
+      "date": "2026-06-09"
+    },
+    "BV1DWbwz1EZW": {
+      "title": "你的司马懿还在为前期思路而烦恼吗，那就来看看司马懿保姆级教学",
+      "uploader": "王者荣耀小懿神_",
+      "mid": 1362819683,
+      "date": "2025-08-10"
+    },
+    "BV1p5pv6cEgw": {
+      "title": "【法装太乙对位教学系列②】教你轻松拿捏新英雄王维",
+      "uploader": "王者荣耀二锅头qaq",
+      "mid": 233585707,
+      "date": "2026-10-10"
+    },
+    "BV17Nhy6iEa2": {
+      "title": "首创“屙诗流”王维，红豆生南国，两秒一大坨！前期能打中期强势，装备铭文细则讲解",
+      "uploader": "CooKie_lovs",
+      "mid": 587115326,
+      "date": "2026-09-25"
+    },
+    "BV1r5jE6YEii": {
+      "title": "【十分钟刷出一万一经济，中单貂蝉刷经济教学】怎么最快发育，如何打出压制，团战如何处理教学！",
+      "uploader": "鱼笙不吃草",
+      "mid": 3546795919542300,
+      "date": "2026-06-20"
+    },
+    "BV1nYiuBEEe8": {
+      "title": "撞车巅峰第一！新赛季姜子牙浅讲教学 一期视频教会你！！",
+      "uploader": "余77ovo",
+      "mid": 3461563532970274,
+      "date": "2026-01-01"
+    },
+    "BV1WedzBZEfC": {
+      "title": "边路汇流兰陵王登顶巅峰第一！邵阳兰陵王对位百分百单杀！",
+      "uploader": "小牛马游戏解说",
+      "mid": 3493084696415133,
+      "date": "2026-04-17"
+    },
+    "BV1ENNMzSEmR": {
+      "title": "边路教学第十八期——花木兰(3)篇！本期主要解读花木兰前期抗压思路，前中期刷钱技巧，找机会能力，中期思路节奏带线运营带领队伍走向胜利！",
+      "uploader": "五尖枪-对抗路教学",
+      "mid": 3493134103218922,
+      "date": "2026-03-08"
+    },
+    "BV18vFizNEbk": {
+      "title": "《2100张良全局打法思路解说》，打炸2w分职业，诠释极致进攻节奏",
+      "uploader": "夜神月国服张良",
+      "mid": 3546568185612383,
+      "date": "2026-02-05"
+    },
+    "BV1pz846xEDm": {
+      "title": "【超详细全局复盘】巅峰1700朵莉亚躲在水里有多么自在",
+      "uploader": "邪头-31岁百段辅助",
+      "mid": 2028441436,
+      "date": "2026-08-23"
+    },
+    "BV1NQwuz4EHb": {
+      "title": "边路教学第十九期——亚瑟(1)篇 本期主要讲解中低分段弱势英雄前期过渡思路，形成对位思路碾压，抹除自身英雄劣势，帮助队友扩大优势，配合队友取得胜利！",
+      "uploader": "五尖枪-对抗路教学",
+      "mid": 3493134103218922,
+      "date": "2026-03-15"
+    },
+    "BV18ZMn6YE5M": {
+      "title": "打野3分钟被双杀能赢？牛魔如何像开天眼一样打团！",
+      "uploader": "霜叶来保c",
+      "mid": 383916505,
+      "date": "2026-07-09"
+    },
+    "BV1LAbz61E4s": {
+      "title": "前期经济思路/中期被翻盘/后期通过运营打法板回局面/顶级刘备逆风打野思路教学！",
+      "uploader": "奥特曼zz国一刘备凯",
+      "mid": 18909338,
+      "date": "2026-08-18"
+    },
+    "BV1tpJm6aEz9": {
+      "title": "李元芳总榜万强打野思路教学",
+      "uploader": "文冋-国一李元芳",
+      "mid": 3747567150042779,
+      "date": "2026-10-15"
+    },
+    "BV1qJEb6oES4": {
+      "title": "虞姬发育对线思路",
+      "uploader": "小杰游戏日记",
+      "mid": 521279351,
+      "date": "2026-06-07"
+    },
+    "BV19vLv6FEmF": {
+      "title": "守着她钟馗开局七连勾 直接给对面勾投降了",
+      "uploader": "小王巅峰赛",
+      "mid": 3493135743191872,
+      "date": "2026-05-22"
+    },
+    "BV1rmArzGEp3": {
+      "title": "国服玉环教你前期过渡思路",
+      "uploader": "猫晓国服女娲杨玉环",
+      "mid": 1662517254,
+      "date": "2026-02-26"
+    },
+    "BV1Ks4m61EpU": {
+      "title": "中路t1玉环中核思路",
+      "uploader": "露露自信一点",
+      "mid": 21353574,
+      "date": "2026-08-31"
+    },
+    "BV1wbaUz6EHs": {
+      "title": "想玩好苍，抗压与拉扯是必不可少的——苍全局思路精讲",
+      "uploader": "奈亚aaa",
+      "mid": 302462439,
+      "date": "2025-09-09"
+    },
+    "BV1wbsY6fEnM": {
+      "title": "女娲前期弱势期的处理思路",
+      "uploader": "猫晓国服女娲杨玉环",
+      "mid": 1662517254,
+      "date": "2026-11-19"
+    },
+    "BV1C13B6LEBS": {
+      "title": "巅峰1900分干将莫邪46％输出全局人声教学",
+      "uploader": "千光奏乐之佳",
+      "mid": 1728719438,
+      "date": "2026-07-30"
+    },
+    "BV1739SBqEsk": {
+      "title": "为了让法装太乙成为热门玩法，我决定交出我的本命焚诀！",
+      "uploader": "王者荣耀二锅头qaq",
+      "mid": 233585707,
+      "date": "2026-04-29"
+    },
+    "BV1qR3V6AEhh": {
+      "title": "8分钟精讲一期视频教会你诸葛前期如何刷钱并开出节奏",
+      "uploader": "雨雨国服火舞",
+      "mid": 3707023906572646,
+      "date": "2026-07-25"
+    },
+    "BV1vbaL6nEgB": {
+      "title": "万战局苏烈教学，6个重点直接上万战辅助想冲万战，软辅硬辅通用，看完就会",
+      "uploader": "二咻大大",
+      "mid": 79370625,
+      "date": "2026-09-28"
+    },
+    "BV1eUsd65EHe": {
+      "title": "如何对线守约墨子组合，敖隐逆风翻盘带飞对局",
+      "uploader": "十三叔不烧心",
+      "mid": 1815394762,
+      "date": "2026-10-29"
+    },
+    "BV17tLG6qE5P": {
+      "title": "百段中路解析弈星现状！巅峰前十精讲思路教学！！",
+      "uploader": "余77ovo",
+      "mid": 3461563532970274,
+      "date": "2026-05-16"
+    },
+    "BV1QcFkzQEkZ": {
+      "title": "梦奇前期虫 后期化身为龙！",
+      "uploader": "王者荣耀山海",
+      "mid": 316017481,
+      "date": "2026-02-06"
+    },
+    "BV1spKS6AEMp": {
+      "title": "《公孙离最干焚决！》前期对线中期运营后期团战全期思路最细教学！",
+      "uploader": "小纯-顶级射手私教",
+      "mid": 3546391190178537,
+      "date": "2026-06-29"
+    },
+    "BV1hWiLBUELL": {
+      "title": "沈梦溪碰到同样有线权的嫦娥，该怎么出节奏",
+      "uploader": "沐黎-六国服中路教学",
+      "mid": 692064088,
+      "date": "2026-01-01"
+    },
+    "BV15zm3BGEam": {
+      "title": "《国一沈梦溪保姆级教学》巅峰百强十分钟平推对面百段中路，一期视频告诉你什么叫做极致的对位和运营！",
+      "uploader": "王者荣耀阿御",
+      "mid": 503035440,
+      "date": "2025-12-11"
+    },
+    "BV13qohBmEUn": {
+      "title": "米莱狄对线妲己全程教学",
+      "uploader": "杆哥97年国服芈月",
+      "mid": 358859882,
+      "date": "2026-04-23"
+    },
+    "BV1k2fjBwEMR": {
+      "title": "公式化打法对线盾山组合教学，巅峰2100以下必看！",
+      "uploader": "阿良-射手教学",
+      "mid": 3706928542780199,
+      "date": "2026-02-21"
+    },
+    "BV1REHF61EHH": {
+      "title": "对抗路篇-猪八戒对线夏侯惇 全局教学解说",
+      "uploader": "四月-国服猪八戒",
+      "mid": 20840675,
+      "date": "2026-10-27"
+    },
+    "BV1nKNJ6BE9x": {
+      "title": "［沉迷第十期］又是一期焚决！顶级婉儿教你婉儿的极致微操！太细啦！！！",
+      "uploader": "不定期笔谈婉儿",
+      "mid": 1351404274,
+      "date": "2026-07-10"
+    },
+    "BV1R8Ly6sEbJ": {
+      "title": "亚连对抗路无敌公式，连续单杀顶级对抗路全局思路打法教学讲解！",
+      "uploader": "学长木兰导师",
+      "mid": 3537110325790974,
+      "date": "2026-05-21"
+    },
+    "BV1EYWm6bEjg": {
+      "title": "国一边路大司命对线吕布前中后期降维打击思路教学",
+      "uploader": "嘉豪巅峰包时大司命",
+      "mid": 3546377508358607,
+      "date": "2026-11-12"
+    },
+    "BV1MLyVz1EpG": {
+      "title": "打野马超对位暃全局思路教学。讲解中期思路，教你最简单的中期决策优先级。如何在刷钱的过程中打好团战收割，压制对手轻松乱杀。以及后期队友掉点，少人团战如何扭转局势。",
+      "uploader": "江浸月百段打野",
+      "mid": 3546882718567163,
+      "date": "2026-11-22"
+    },
+    "BV1capu6XEfu": {
+      "title": "玩海月不会带节奏？一招让你永久提升节奏效率，再也不用担心满大街梦游了。",
+      "uploader": "狸狸桃气",
+      "mid": 3707052459297363,
+      "date": "2026-10-10"
+    },
+    "BV1E7jt6pEo3": {
+      "title": "西施前期焚诀",
+      "uploader": "面具国服西施小乔",
+      "mid": 3546738644224235,
+      "date": "2026-06-21"
+    },
+    "BV1xbfYBUEzB": {
+      "title": "鲁班大师玩不明白？大帅教你两套核心连招+实战思路，手拿把掐！",
+      "uploader": "AG大帅训练营",
+      "mid": 3632319531321355,
+      "date": "2026-02-26"
+    },
+    "BV1ZY436YEBw": {
+      "title": "鲁班大师胎教级教学",
+      "uploader": "班班345",
+      "mid": 1186558326,
+      "date": "2026-11-03"
+    },
+    "BV1q3uY6jEPo": {
+      "title": "国服桑启的魅力",
+      "uploader": "萤火旅人-桑启教学",
+      "mid": 1071835137,
+      "date": "2026-08-10"
+    },
+    "BV1oULw6gESn": {
+      "title": "巅峰1800分，中低分段司空震边路英雄理解全局思路教学，前期对线处理，中期节奏思路，兵线以及团战决策",
+      "uploader": "光泽教练",
+      "mid": 471307155,
+      "date": "2026-05-18"
+    },
+    "BV1FdbbzzEBh": {
+      "title": "金蝉对线西施，那肯定是克制啊",
+      "uploader": "蓬莱谈峡谷",
+      "mid": 1211865779,
+      "date": "2025-08-13"
+    },
+    "BV1Vhpv6EEC9": {
+      "title": "故氏莱西奥 牢奥后期打肉能力太强了 猪八戒夏侯惇两个大肉都扛不住",
+      "uploader": "孙权怀孕了",
+      "mid": 1012943545,
+      "date": "2026-10-10"
+    },
+    "BV1FdRNBXEMy": {
+      "title": "上下限差距最大的射手？基本功放大器戈娅如何游龙？",
+      "uploader": "秋空建大坝",
+      "mid": 385611741,
+      "date": "2026-05-01"
+    },
+    "BV1C9NA6hEF6": {
+      "title": "为什么超标六耳在职业0胜率？前期有多完美后期短板多明显#2026KPL夏季赛 #成都ag超玩会 #六耳",
+      "uploader": "诗酒KPL第一视角",
+      "mid": 3546872606099717,
+      "date": "2026-07-11"
+    },
+    "BV1VzMZ63Eca": {
+      "title": "影前期很强，至于后期，你别问",
+      "uploader": "是甜筒吖OVO",
+      "mid": 350666379,
+      "date": "2026-08-04"
+    },
+    "BV15jdEBSEfb": {
+      "title": "你是姬小满 前期公认的飞舞",
+      "uploader": "叁百-小满巅峰包时",
+      "mid": 405846521,
+      "date": "2026-04-18"
     }
   },
   "claims": [
+    {
+      "hero": 105,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "清线速度非常快，对面想换血基本不可能",
+      "bvid": "BV1qZKN68Enf",
+      "t": 174,
+      "lane": "对抗路"
+    },
     {
       "hero": 106,
       "aspect": "clear",
@@ -989,11 +1544,40 @@
     },
     {
       "hero": 106,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "中路支援清线比西施快，西施需防被抓",
+      "bvid": "BV1oULw6gESn",
+      "t": 87,
+      "vs": 523,
+      "lane": "中路"
+    },
+    {
+      "hero": 106,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "大乔小乔双桥组合抢线速度非常快",
+      "bvid": "BV1rmArzGEp3",
+      "t": 25,
+      "with": 191,
+      "lane": "中路"
+    },
+    {
+      "hero": 106,
       "aspect": "early",
       "level": "strong",
       "claim": "前期斩杀线很高，几乎没人能从小乔手里抢到资源",
       "bvid": "BV18hTe6vEq7",
       "t": 39,
+      "lane": "中路"
+    },
+    {
+      "hero": 106,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "一级非常强势，过线技能优先打人可压低对面血量",
+      "bvid": "BV1dAn96aErS",
+      "t": 28,
       "lane": "中路"
     },
     {
@@ -1035,6 +1619,22 @@
       "lane": "中路"
     },
     {
+      "hero": 106,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称小乔是后期英雄，前期优势不能白白浪费",
+      "bvid": "BV1JDpQ6zEv2",
+      "t": 317
+    },
+    {
+      "hero": 107,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "十分钟之后进入后期节点，赵云能左右战局的情况已经很小",
+      "bvid": "BV18FT76QE4E",
+      "t": 786
+    },
+    {
       "hero": 108,
       "aspect": "clear",
       "level": "weak",
@@ -1070,12 +1670,29 @@
       "lane": "中路"
     },
     {
+      "hero": 109,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "只有高额单抓伤害，团战持续伤害不足，一套打完就报废",
+      "bvid": "BV1V8s162EgF",
+      "t": 192
+    },
+    {
       "hero": 110,
       "aspect": "clear",
       "level": "strong",
       "claim": "抢线抢得快，对面兵线已清完而自己兵线还在，可以压住对面不让清线",
       "bvid": "BV1wDdnBNE5t",
       "t": 835,
+      "lane": "中路"
+    },
+    {
+      "hero": 110,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "对面清线升二级之后嬴政进入弱势期，前期强势只有一级",
+      "bvid": "BV14fei6MEyh",
+      "t": 68,
       "lane": "中路"
     },
     {
@@ -1105,6 +1722,14 @@
       "t": 105,
       "vs": 152,
       "lane": "中路"
+    },
+    {
+      "hero": 110,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称这套嬴政从前期一直强到大后期，后期清兵线后直接大招即可",
+      "bvid": "BV1TUrxYhEXG",
+      "t": 26
     },
     {
       "hero": 111,
@@ -1179,6 +1804,57 @@
       "lane": "发育路"
     },
     {
+      "hero": 111,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称孙尚香是后期大核，配太乙真人被动可快速发育",
+      "bvid": "BV1nHGN6mEA3",
+      "t": 19
+    },
+    {
+      "hero": 111,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称孙尚香强度曲线是前期强、中期疲软、后期又强势的射手",
+      "bvid": "BV1PYhvziEqg",
+      "t": 51
+    },
+    {
+      "hero": 111,
+      "aspect": "mid",
+      "level": "weak",
+      "claim": "解说称孙尚香强度曲线是前期强、中期疲软、后期又强势",
+      "bvid": "BV1PYhvziEqg",
+      "t": 48
+    },
+    {
+      "hero": 112,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "一级很强，可以压着马可波罗打",
+      "bvid": "BV1ejEe6NEft",
+      "t": 22,
+      "vs": 132,
+      "lane": "发育路"
+    },
+    {
+      "hero": 112,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "第二件核心装备出来后进入强势期，伤害达到较高水平",
+      "bvid": "BV1FF8s6LE21",
+      "t": 119,
+      "lane": "发育路"
+    },
+    {
+      "hero": 113,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "现版本前期扛不住伤害，需要圣杯弥补",
+      "bvid": "BV1d5bVzHEsJ",
+      "t": 35
+    },
+    {
       "hero": 114,
       "aspect": "early",
       "level": "weak",
@@ -1197,12 +1873,83 @@
       "lane": "发育路"
     },
     {
+      "hero": 114,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "刘禅前期比较弱，到了中后期冷却等各方面起来后才真的强，能单杀射手法师",
+      "bvid": "BV1L3L16tET8",
+      "t": 1028
+    },
+    {
+      "hero": 114,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "刘禅前期比较弱，到了中后期冷却等各方面起来后才真的强，能单杀射手法师",
+      "bvid": "BV1L3L16tET8",
+      "t": 1028
+    },
+    {
       "hero": 115,
       "aspect": "early",
       "level": "strong",
       "claim": "四级有了狂暴之后非常强势，这是前期的强势期之一",
       "bvid": "BV1JiZVBEE9Q",
       "t": 160
+    },
+    {
+      "hero": 115,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "中路对线海月这类英雄打不过",
+      "bvid": "BV1Vu4S6eEBW",
+      "t": 375,
+      "vs": 521,
+      "lane": "中路"
+    },
+    {
+      "hero": 115,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "中路对线小乔这类英雄打不过",
+      "bvid": "BV1Vu4S6eEBW",
+      "t": 375,
+      "vs": 106,
+      "lane": "中路"
+    },
+    {
+      "hero": 115,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "二十分钟以后对面前排成型、后排有复活甲，高渐离进入弱势期，要早点结束比赛",
+      "bvid": "BV1bFMy68EGy",
+      "t": 365
+    },
+    {
+      "hero": 115,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "机制不如貂蝉，但能凭借大招在后期一锤定音",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 217
+    },
+    {
+      "hero": 116,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "装备成型后对软辅、野核英雄也有不小威胁，是后期最强的打野",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 96,
+      "lane": "打野"
+    },
+    {
+      "hero": 117,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "前期有频繁护盾能遏制换血，线上强度比影高",
+      "bvid": "BV1V5eM6vEpN",
+      "t": 21,
+      "vs": 558,
+      "lane": "对抗路"
     },
     {
       "hero": 118,
@@ -1239,6 +1986,81 @@
       "lane": "发育路"
     },
     {
+      "hero": 118,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "只要前期节奏没崩，中后期就是孙膑的舞台",
+      "bvid": "BV13RKJ6fEjH",
+      "t": 417
+    },
+    {
+      "hero": 118,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称孙膑后期是最强的辅助，翻盘能力强",
+      "bvid": "BV1EF6DY7E7Z",
+      "t": 1113
+    },
+    {
+      "hero": 118,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称孙膑是后期英雄，前期压制后对面仍有翻盘说法",
+      "bvid": "BV1JDpQ6zEv2",
+      "t": 316
+    },
+    {
+      "hero": 118,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "只要前期节奏没崩，中后期就是孙膑的舞台",
+      "bvid": "BV13RKJ6fEjH",
+      "t": 417
+    },
+    {
+      "hero": 120,
+      "aspect": "lane",
+      "level": "even",
+      "claim": "边路里白起与夏侯惇互有往来，不存在一边倒",
+      "bvid": "BV1xY1jz9EXS",
+      "t": 85,
+      "vs": 126,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 120,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称白起是后期强的英雄，要尽快打到后期进入强势期",
+      "bvid": "BV1C2Jv64E1x",
+      "t": 395
+    },
+    {
+      "hero": 120,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大招控制时长和额外血量绑定，前期控制时间短，到后期才会比较强",
+      "bvid": "BV1mSdSBtEo7",
+      "t": 71
+    },
+    {
+      "hero": 120,
+      "aspect": "mid",
+      "level": "weak",
+      "claim": "正常发育到中期，战斗力不如强势边路，所以要靠前期打出优势",
+      "bvid": "BV1u99XBvEtf",
+      "t": 10,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 121,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "被称为前期大王，前期强",
+      "bvid": "BV1SuS5BjEks",
+      "t": 328
+    },
+    {
       "hero": 121,
       "aspect": "lane",
       "level": "strong",
@@ -1267,6 +2089,76 @@
       "lane": "对抗路"
     },
     {
+      "hero": 121,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "芈月是极致单带英雄，中后期装备成型后推进能力非常强",
+      "bvid": "BV1qp5S6rE88",
+      "t": 649
+    },
+    {
+      "hero": 121,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "几乎没有团战切入能力，带线也只能保证单挑能打过",
+      "bvid": "BV1SuS5BjEks",
+      "t": 331
+    },
+    {
+      "hero": 121,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "芈月是极致单带英雄，中后期装备成型后推进能力非常强",
+      "bvid": "BV1qp5S6rE88",
+      "t": 649
+    },
+    {
+      "hero": 123,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "吕布带线能力不足，清线比较慢",
+      "bvid": "BV1kkB8BSEc2",
+      "t": 243,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 123,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "四级后狂铁的大招护盾对吕布无用，狂铁完全不是对手（前期不好打）",
+      "bvid": "BV1kkB8BSEc2",
+      "t": 101,
+      "vs": 503,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 123,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "开局对线司空震略劣势，但能扛住",
+      "bvid": "BV1pz846xEDm",
+      "t": 114,
+      "vs": 537,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 123,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称吕布是大后期英雄，拖到后期才有优势",
+      "bvid": "BV1sUTbzZEVf",
+      "t": 382
+    },
+    {
+      "hero": 123,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "老牌边路，真伤含金量高，属于大后期英雄",
+      "bvid": "BV1V8s162EgF",
+      "t": 108,
+      "lane": "对抗路"
+    },
+    {
       "hero": 124,
       "aspect": "clear",
       "level": "strong",
@@ -1276,6 +2168,32 @@
       "lane": "中路"
     },
     {
+      "hero": 124,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "一级是强势期，可顶上抢线",
+      "bvid": "BV1Hm2KBBEST",
+      "t": 12,
+      "lane": "中路"
+    },
+    {
+      "hero": 125,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "三级有六个技能，进入强势期，能压制狂铁",
+      "bvid": "BV1gHanzrERd",
+      "t": 49,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 125,
+      "aspect": "early",
+      "level": "even",
+      "claim": "前中期也不弱",
+      "bvid": "BV1rks86pER4",
+      "t": 73
+    },
+    {
       "hero": 125,
       "aspect": "lane",
       "level": "weak",
@@ -1283,6 +2201,22 @@
       "bvid": "BV15oaz6JE5X",
       "t": 109,
       "vs": 537
+    },
+    {
+      "hero": 125,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期变大乔召唤队友、变哪吒超远支援，一个人就是一支军队",
+      "bvid": "BV1rks86pER4",
+      "t": 71
+    },
+    {
+      "hero": 125,
+      "aspect": "mid",
+      "level": "even",
+      "claim": "前中期也不弱",
+      "bvid": "BV1rks86pER4",
+      "t": 73
     },
     {
       "hero": 126,
@@ -1297,9 +2231,27 @@
       "hero": 127,
       "aspect": "clear",
       "level": "weak",
+      "claim": "抢线是所有中路里最弱的一档",
+      "bvid": "BV15zm3BGEam",
+      "t": 40,
+      "lane": "中路"
+    },
+    {
+      "hero": 127,
+      "aspect": "clear",
+      "level": "weak",
       "claim": "二技能最多弹射三个目标，清线极慢",
       "bvid": "BV1cLoMBeEx2",
       "t": 18
+    },
+    {
+      "hero": 127,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "甄姬清线慢，被偷野时最多亏一个兵",
+      "bvid": "BV1nYiuBEEe8",
+      "t": 23,
+      "lane": "中路"
     },
     {
       "hero": 127,
@@ -1323,9 +2275,44 @@
       "hero": 127,
       "aspect": "early",
       "level": "weak",
+      "claim": "前期需要连体打野才玩得舒服，前期偏弱",
+      "bvid": "BV17tLG6qE5P",
+      "t": 138,
+      "lane": "中路"
+    },
+    {
+      "hero": 127,
+      "aspect": "early",
+      "level": "weak",
       "claim": "甄姬前期本身偏弱、不好支援，一级对位只能稳住发育、盯住对位法师",
       "bvid": "BV1bkuz6JE2W",
       "t": 82,
+      "lane": "中路"
+    },
+    {
+      "hero": 127,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期被对面压制，日子心酸，只能不停消耗",
+      "bvid": "BV1ipZcBzEP4",
+      "t": 33,
+      "lane": "中路"
+    },
+    {
+      "hero": 127,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "发育成熟的甄姬到后期团战表现很强",
+      "bvid": "BV1bkuz6JE2W",
+      "t": 517
+    },
+    {
+      "hero": 127,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期自动翻盘，后期强度很高",
+      "bvid": "BV1ipZcBzEP4",
+      "t": 1,
       "lane": "中路"
     },
     {
@@ -1346,6 +2333,71 @@
       "bvid": "BV1B8wszdEBB",
       "t": 28,
       "lane": "对抗路"
+    },
+    {
+      "hero": 128,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "曹操属于边核英雄，中后期出完关键装备才来到强势期，成型后能威胁C位",
+      "bvid": "BV126a4zXEmG",
+      "t": 657
+    },
+    {
+      "hero": 130,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期跑图慢、缺少续航",
+      "bvid": "BV1rks86pER4",
+      "t": 132
+    },
+    {
+      "hero": 130,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期在野区对抗中容易被打崩",
+      "bvid": "BV1SuS5BjEks",
+      "t": 89
+    },
+    {
+      "hero": 130,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "战野又肉又有伤害，前期伤害不足，中后期打团有优势",
+      "bvid": "BV17cNs67E83",
+      "t": 32
+    },
+    {
+      "hero": 130,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大后期突进和制造击杀能力强，能威胁敌方C位",
+      "bvid": "BV1rks86pER4",
+      "t": 137
+    },
+    {
+      "hero": 130,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "到了大后期突进和制造掉点的能力很优秀",
+      "bvid": "BV1SuS5BjEks",
+      "t": 93
+    },
+    {
+      "hero": 130,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期团战里可出输出装与后排互爆，也可出肉装，作用大",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 138,
+      "lane": "打野"
+    },
+    {
+      "hero": 130,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "战野又肉又有伤害，前期伤害不足，中后期打团有优势",
+      "bvid": "BV17cNs67E83",
+      "t": 32
     },
     {
       "hero": 132,
@@ -1369,6 +2421,24 @@
       "hero": 132,
       "aspect": "early",
       "level": "weak",
+      "claim": "解说称马可前期太弱，发育路处于劣势",
+      "bvid": "BV17tLG6qE5P",
+      "t": 30,
+      "lane": "发育路"
+    },
+    {
+      "hero": 132,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期被说成路边一条，为清线上前会被打掉状态",
+      "bvid": "BV1o9VZ6bEyz",
+      "t": 114,
+      "lane": "发育路"
+    },
+    {
+      "hero": 132,
+      "aspect": "early",
+      "level": "weak",
       "claim": "前期基本不会出节奏，只要保证抗压不掉点",
       "bvid": "BV1Vy8n6ZEgr",
       "t": 244,
@@ -1377,10 +2447,27 @@
     {
       "hero": 132,
       "aspect": "lane",
+      "level": "strong",
+      "claim": "带肉铭文的马可一级一对一可以直接干，对正常铭文射手有天然优势",
+      "bvid": "BV14GW36TES7",
+      "t": 41
+    },
+    {
+      "hero": 132,
+      "aspect": "lane",
       "level": "weak",
       "claim": "一级被动要A十下、E技能容易被躲，一级强度很低，多先刷小野或塔下等线",
       "bvid": "BV19ssp6DEsG",
       "t": 359,
+      "lane": "发育路"
+    },
+    {
+      "hero": 132,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "在射手普遍大后期强的背景下，大后期反而乏力",
+      "bvid": "BV1V8s162EgF",
+      "t": 227,
       "lane": "发育路"
     },
     {
@@ -1407,6 +2494,15 @@
       "hero": 133,
       "aspect": "lane",
       "level": "even",
+      "claim": "对线期对多名射手基本五五开，靠大招维持",
+      "bvid": "BV1dxpG6pE8T",
+      "t": 36,
+      "lane": "发育路"
+    },
+    {
+      "hero": 133,
+      "aspect": "lane",
+      "level": "even",
       "claim": "两边都是呆射长手射手，对线强度五五开",
       "bvid": "BV1wxdQBXEsS",
       "t": 45,
@@ -1421,6 +2517,14 @@
       "bvid": "BV1zeLE6dEMQ",
       "t": 0,
       "vs": 151
+    },
+    {
+      "hero": 133,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "当前版本狄仁杰被削弱，主要弱在后期，大招易空、受射程等限制",
+      "bvid": "BV19ssp6DEsG",
+      "t": 637
     },
     {
       "hero": 134,
@@ -1541,6 +2645,16 @@
       "lane": "对抗路"
     },
     {
+      "hero": 135,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "项羽对线曹操六四开，下路可以打得过",
+      "bvid": "BV1qxW86gEgQ",
+      "t": 143,
+      "vs": 128,
+      "lane": "对抗路"
+    },
+    {
       "hero": 136,
       "aspect": "early",
       "level": "strong",
@@ -1550,12 +2664,89 @@
       "lane": "中路"
     },
     {
+      "hero": 136,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期很强势，一二技能CD短",
+      "bvid": "BV1GpEm6BE5X",
+      "t": 23,
+      "lane": "中路"
+    },
+    {
+      "hero": 137,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期出不了节奏，只能老实发育等对面送",
+      "bvid": "BV1DWbwz1EZW",
+      "t": 503,
+      "lane": "打野"
+    },
+    {
+      "hero": 137,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "拖到后期对面魔女等装备做出来后，司马懿基本没什么战斗力",
+      "bvid": "BV1CfKw6AEm4",
+      "t": 329
+    },
+    {
+      "hero": 137,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "中期是强势期，后期再想打出这种伤害会很难",
+      "bvid": "BV1fFzRBEEC6",
+      "t": 421
+    },
+    {
+      "hero": 137,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期一技能进场手段优秀，砍C位前没人能拦住",
+      "bvid": "BV1rks86pER4",
+      "t": 59
+    },
+    {
+      "hero": 137,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期一技能进场手段优秀，能先砍到C位",
+      "bvid": "BV1SuS5BjEks",
+      "t": 204
+    },
+    {
+      "hero": 137,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "中期是司马懿打野的强势期，后期再想打出这种伤害会很难",
+      "bvid": "BV1fFzRBEEC6",
+      "t": 419
+    },
+    {
       "hero": 138,
       "aspect": "clear",
       "level": "weak",
       "claim": "王维前期清线能力弱一档，二一不能快速清线，要等一技能冷却，需冷却鞋提速",
       "bvid": "BV15saw62E5X",
       "t": 496,
+      "lane": "中路"
+    },
+    {
+      "hero": 138,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "一开始王维实在太弱，需要出肉装过渡",
+      "bvid": "BV17Nhy6iEa2",
+      "t": 31,
+      "lane": "中路"
+    },
+    {
+      "hero": 138,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "太乙真人对王维至少九一开，王维对线吃亏",
+      "bvid": "BV1p5pv6cEgw",
+      "t": 0,
+      "vs": 186,
       "lane": "中路"
     },
     {
@@ -1617,6 +2808,41 @@
       "lane": "对抗路"
     },
     {
+      "hero": 139,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "带线边路英雄里拖到后期最强，成型后两人抓可能被反杀",
+      "bvid": "BV1rks86pER4",
+      "t": 188,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 139,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "带线边路英雄里拖到后期最强，装备成型后两个人抓都可能被反杀",
+      "bvid": "BV1SuS5BjEks",
+      "t": 251,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 139,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期CD叠满、装备成型后有大闪开团一敲五的能力，后期强",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 46,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 139,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "出了电刀后单挑不怕狂铁，是第一个强势期，但仅限单挑，打团坦度不达标",
+      "bvid": "BV1tgbW6RErk",
+      "t": 240
+    },
+    {
       "hero": 140,
       "aspect": "early",
       "level": "strong",
@@ -1624,6 +2850,73 @@
       "bvid": "BV1T3gK6xELU",
       "t": 33,
       "lane": "对抗路"
+    },
+    {
+      "hero": 141,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "除了面对小乔、扁鹊或对面有辅助帮忙，对其他英雄都可以直接出来抢线",
+      "bvid": "BV1r5jE6YEii",
+      "t": 29,
+      "lane": "中路"
+    },
+    {
+      "hero": 141,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期很弱，除了丢技能清兵基本没威胁",
+      "bvid": "BV1739SBqEsk",
+      "t": 29,
+      "lane": "中路"
+    },
+    {
+      "hero": 141,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期没什么作用，不用管他",
+      "bvid": "BV1CCmyBmEKa",
+      "t": 22
+    },
+    {
+      "hero": 141,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期很弱，很难撑到后期",
+      "bvid": "BV1rks86pER4",
+      "t": 163
+    },
+    {
+      "hero": 141,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期团战持续输出还能回血，在人群里跳舞拦不住，真伤很高",
+      "bvid": "BV1rks86pER4",
+      "t": 144
+    },
+    {
+      "hero": 141,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "爆发不算太高，但能持续输出且是AOE伤害，符合大后期英雄要求",
+      "bvid": "BV1V8s162EgF",
+      "t": 215
+    },
+    {
+      "hero": 141,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "装备成型后拉扯输出或瞬爆秒C位，基本没人能限制，是后期最强法师",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 189,
+      "lane": "中路"
+    },
+    {
+      "hero": 142,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "伤害高但持续伤害给不到，一套打完后无法继续输出",
+      "bvid": "BV1V8s162EgF",
+      "t": 199
     },
     {
       "hero": 144,
@@ -1711,6 +3004,15 @@
     },
     {
       "hero": 148,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "姜子牙四级前没有线权，需靠辅助帮忙拿线权",
+      "bvid": "BV1nYiuBEEe8",
+      "t": 30,
+      "lane": "中路"
+    },
+    {
+      "hero": 148,
       "aspect": "early",
       "level": "strong",
       "claim": "速刷蹭经验球、四级前领先对面一级时，前期强，敢打架必炸",
@@ -1739,6 +3041,22 @@
       "lane": "中路"
     },
     {
+      "hero": 148,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "15级之后大招变脱手大招，后期伤害开始质变，消耗和秒人能力大增",
+      "bvid": "BV1fRGAzxEXZ",
+      "t": 527
+    },
+    {
+      "hero": 148,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "最高25级基础数值大幅提升，后期比对面多一个大剑，需搭强势C位",
+      "bvid": "BV1V8s162EgF",
+      "t": 83
+    },
+    {
       "hero": 149,
       "aspect": "lane",
       "level": "weak",
@@ -1758,6 +3076,15 @@
     },
     {
       "hero": 151,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "孙权无论清线还是刷野都非常慢",
+      "bvid": "BV1qJEb6oES4",
+      "t": 15,
+      "lane": "发育路"
+    },
+    {
+      "hero": 151,
       "aspect": "lane",
       "level": "even",
       "claim": "一级时被动叠印记降低对方输出，1V1对线几乎所有射手都能五五开",
@@ -1772,6 +3099,15 @@
       "claim": "王昭君清线太慢，没有防御塔帮忙，导致对面姜子牙清线也变慢",
       "bvid": "BV1fRGAzxEXZ",
       "t": 380,
+      "lane": "中路"
+    },
+    {
+      "hero": 152,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "王昭君不吃经济就有伤害，四级起配合张良开始发力",
+      "bvid": "BV1Q2Ks6zETE",
+      "t": 16,
       "lane": "中路"
     },
     {
@@ -1794,12 +3130,73 @@
       "lane": "对抗路"
     },
     {
+      "hero": 153,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "基础数值太低、极其依赖装备，边路前期对不了线",
+      "bvid": "BV1SuS5BjEks",
+      "t": 37,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 153,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "会流兰陵王爆发高，边路对线蒙恬打不过",
+      "bvid": "BV1WedzBZEfC",
+      "t": 90,
+      "vs": 527,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 153,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "修改伤害结构后强度曲线是前期弱后期强，后期数值恐怖、伤害很高",
+      "bvid": "BV1qpF7zhEaP",
+      "t": 3
+    },
+    {
+      "hero": 153,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "数据结构转为依赖装备，已经是后期英雄",
+      "bvid": "BV1SuS5BjEks",
+      "t": 20
+    },
+    {
+      "hero": 153,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "出了反甲和会流之后，中期是兰陵王最强势的阶段",
+      "bvid": "BV1WedzBZEfC",
+      "t": 161
+    },
+    {
+      "hero": 154,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "过线速度非常快，可以中边两路转线刷经济",
+      "bvid": "BV1ENNMzSEmR",
+      "t": 167,
+      "lane": "对抗路"
+    },
+    {
       "hero": 154,
       "aspect": "early",
       "level": "weak",
       "claim": "前期没有续航，属于被卡线时容易吃亏的弱势英雄",
       "bvid": "BV1agLa6SEgc",
       "t": 90,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 154,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期是弱势边路，需要稳住不亏资源度过四级",
+      "bvid": "BV1ENNMzSEmR",
+      "t": 93,
       "lane": "对抗路"
     },
     {
@@ -1842,6 +3239,23 @@
       "lane": "对抗路"
     },
     {
+      "hero": 154,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "四级后强度有目共睹，小规模团战非常强",
+      "bvid": "BV1ENNMzSEmR",
+      "t": 143,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 155,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期弱势",
+      "bvid": "BV1bh2LBgEsJ",
+      "t": 523
+    },
+    {
       "hero": 155,
       "aspect": "early",
       "level": "strong",
@@ -1880,6 +3294,23 @@
       "lane": "发育路"
     },
     {
+      "hero": 155,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "艾琳成型快，但后期伤害量一般，四件套开始不如暴击射手神装",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 479
+    },
+    {
+      "hero": 155,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "成型快，电刀输出高，能在10分钟龙团前出穿透装发力",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 445,
+      "lane": "发育路"
+    },
+    {
       "hero": 156,
       "aspect": "clear",
       "level": "strong",
@@ -1904,6 +3335,15 @@
       "claim": "前期清线能力较弱，容易被米莱狄的小机器人持续消耗状态",
       "bvid": "BV1cLoMBeEx2",
       "t": 24
+    },
+    {
+      "hero": 157,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "二级强度很高",
+      "bvid": "BV1nKNJ6BE9x",
+      "t": 459,
+      "lane": "中路"
     },
     {
       "hero": 159,
@@ -1943,10 +3383,44 @@
       "hero": 163,
       "aspect": "early",
       "level": "strong",
+      "claim": "打野橘右京前期比较强势，可能反对面野区",
+      "bvid": "BV1tpJm6aEz9",
+      "t": 12,
+      "lane": "打野"
+    },
+    {
+      "hero": 163,
+      "aspect": "early",
+      "level": "strong",
       "claim": "前期几乎成神，后期偏弱",
       "bvid": "BV1Y58m6PEEz",
       "t": 0,
       "lane": "打野"
+    },
+    {
+      "hero": 163,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "橘右京到了后期比较乏力",
+      "bvid": "BV1tpJm6aEz9",
+      "t": 1017
+    },
+    {
+      "hero": 163,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "视频概括橘右京前期强势、后期作用很小，后期输出量低且被克制",
+      "bvid": "BV1Y58m6PEEz",
+      "t": 1
+    },
+    {
+      "hero": 166,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "一级亚瑟抢二级线的速度很快",
+      "bvid": "BV1NQwuz4EHb",
+      "t": 60,
+      "lane": "对抗路"
     },
     {
       "hero": 166,
@@ -1979,6 +3453,15 @@
     {
       "hero": 168,
       "aspect": "lane",
+      "level": "weak",
+      "claim": "发育路打不过对面中路加甄姬的双人抢线，也比不过扁鹊",
+      "bvid": "BV18ZMn6YE5M",
+      "t": 44,
+      "lane": "发育路"
+    },
+    {
+      "hero": 168,
+      "aspect": "lane",
       "level": "strong",
       "claim": "被动前期提供100多双抗，身边有队友时可大胆换血压制对面",
       "bvid": "BV1LTTTz7E3T",
@@ -1992,6 +3475,15 @@
       "bvid": "BV189WbzGEhC",
       "t": 10,
       "vs": 177,
+      "lane": "发育路"
+    },
+    {
+      "hero": 169,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大招让对面在风暴龙团前形成减压，能轻松赢下关键团战",
+      "bvid": "BV1SuS5BjEks",
+      "t": 296,
       "lane": "发育路"
     },
     {
@@ -2010,6 +3502,16 @@
       "claim": "前期非常弱势，容易被敌方打野入侵野区影响发育",
       "bvid": "BV17oBFBZEgH",
       "t": 212,
+      "lane": "打野"
+    },
+    {
+      "hero": 170,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "对位凯，经济不压到2000以上就打不过",
+      "bvid": "BV1LAbz61E4s",
+      "t": 96,
+      "vs": 193,
       "lane": "打野"
     },
     {
@@ -2046,12 +3548,46 @@
       "t": 366
     },
     {
+      "hero": 172,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "拖到装备成型后强度极高，数值强",
+      "bvid": "BV1rks86pER4",
+      "t": 173
+    },
+    {
+      "hero": 172,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "三件套出完后正式进入强势阶段，作战能力迎来质变",
+      "bvid": "BV1etnC6vEPr",
+      "t": 645
+    },
+    {
       "hero": 173,
       "aspect": "early",
       "level": "strong",
       "claim": "一级学二技能就能滚，配强控辅助，前期出节奏和跟节奏的能力很强",
       "bvid": "BV1GuojBrEWW",
       "t": 91,
+      "lane": "发育路"
+    },
+    {
+      "hero": 173,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "在射手普遍大后期强的背景下，大后期反而乏力",
+      "bvid": "BV1V8s162EgF",
+      "t": 227,
+      "lane": "发育路"
+    },
+    {
+      "hero": 174,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "走发育路前期没什么强度，但对上孙权占优",
+      "bvid": "BV1qJEb6oES4",
+      "t": 2,
       "lane": "发育路"
     },
     {
@@ -2067,9 +3603,28 @@
       "hero": 174,
       "aspect": "lane",
       "level": "strong",
+      "claim": "对线孙权很有强度，可上来直接抢线",
+      "bvid": "BV1qJEb6oES4",
+      "t": 6,
+      "vs": 151,
+      "lane": "发育路"
+    },
+    {
+      "hero": 174,
+      "aspect": "lane",
+      "level": "strong",
       "claim": "对线大部分射手时，一技能命中再用二技能躲物理伤害，对线压制力很强",
       "bvid": "BV1S5UgBYEnV",
       "t": 147,
+      "lane": "发育路"
+    },
+    {
+      "hero": 174,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "后期被冲脸后活不下来",
+      "bvid": "BV1SuS5BjEks",
+      "t": 359,
       "lane": "发育路"
     },
     {
@@ -2149,6 +3704,31 @@
       "t": 225
     },
     {
+      "hero": 176,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "杨玉环是后期发力的英雄",
+      "bvid": "BV1Ks4m61EpU",
+      "t": 218,
+      "lane": "中路"
+    },
+    {
+      "hero": 176,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "单体作战和控制弱，前期要发育，到中后期才是发力期，强在清线刷野和小规模团战",
+      "bvid": "BV1zhXYBRE6j",
+      "t": 229
+    },
+    {
+      "hero": 176,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "单体作战和控制弱，前期要发育，到中后期才是发力期，强在清线刷野和小规模团战",
+      "bvid": "BV1zhXYBRE6j",
+      "t": 229
+    },
+    {
       "hero": 177,
       "aspect": "clear",
       "level": "weak",
@@ -2203,6 +3783,33 @@
       "lane": "发育路"
     },
     {
+      "hero": 177,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大后期团战持续输出强，大招边走边A，出袖剑后保命能力强",
+      "bvid": "BV1rks86pER4",
+      "t": 25,
+      "lane": "发育路"
+    },
+    {
+      "hero": 177,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "越拖到后期，苍的能力越比戈娅好",
+      "bvid": "BV1wbaUz6EHs",
+      "t": 656,
+      "lane": "发育路"
+    },
+    {
+      "hero": 177,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "暴击流射手是后期大核，苍在其中尤为突出",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 241,
+      "lane": "发育路"
+    },
+    {
       "hero": 178,
       "aspect": "early",
       "level": "weak",
@@ -2222,11 +3829,78 @@
     },
     {
       "hero": 179,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "清线很慢，但有传送补足发育",
+      "bvid": "BV1SuS5BjEks",
+      "t": 67
+    },
+    {
+      "hero": 179,
       "aspect": "early",
       "level": "weak",
       "claim": "一级偏弱，要盯死对位保发育，对面不支援就算及格；二三级后靠传送游走",
       "bvid": "BV1sLyaztErJ",
       "t": 494,
+      "lane": "中路"
+    },
+    {
+      "hero": 179,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期强度不高，但有传送所以发育不落下",
+      "bvid": "BV1SuS5BjEks",
+      "t": 64
+    },
+    {
+      "hero": 179,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期是弱势期，需要想办法过渡",
+      "bvid": "BV1wbsY6fEnM",
+      "t": 4,
+      "lane": "中路"
+    },
+    {
+      "hero": 179,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称玩女娲越往后期拖越强势，前中期出不了节奏也无所谓，三件套成型CD起来后发力",
+      "bvid": "BV1noU3B9EZ7",
+      "t": 611
+    },
+    {
+      "hero": 179,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称女娲是中后期英雄，大后期只要不死就有输出，对面看不懂伤害",
+      "bvid": "BV1sLyaztErJ",
+      "t": 514,
+      "lane": "中路"
+    },
+    {
+      "hero": 179,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "技能能越过前排输出后排，装备成型后一套瞬秒后排",
+      "bvid": "BV1SuS5BjEks",
+      "t": 50
+    },
+    {
+      "hero": 179,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "能创造地形、兼具辅助增益，对敌方脆射有恐怖压制力",
+      "bvid": "BV1V8s162EgF",
+      "t": 58
+    },
+    {
+      "hero": 179,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "解说称到了中期（四级后）就进入女娲真正的强势期，可以频繁找对面打架消耗",
+      "bvid": "BV1sLyaztErJ",
+      "t": 291,
       "lane": "中路"
     },
     {
@@ -2240,12 +3914,57 @@
     },
     {
       "hero": 180,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期弱，很难撑到后期",
+      "bvid": "BV1SuS5BjEks",
+      "t": 140,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 180,
       "aspect": "lane",
       "level": "strong",
       "claim": "前期对线单挑能力强，除了曹操、关羽、司空震、夏洛特、貂蝉等克制者，其他都能稳压",
       "bvid": "BV1iu9iBhECn",
       "t": 188,
       "lane": "对抗路"
+    },
+    {
+      "hero": 180,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大招落地带免伤，团战能切C并牵制多人，后期更强",
+      "bvid": "BV1rks86pER4",
+      "t": 100,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 180,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大后期最强边路之一，高额重伤限制回复，团战常驻免伤、身板硬",
+      "bvid": "BV1V8s162EgF",
+      "t": 126,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 180,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "一直没人质疑他的后期强度，是后期型对抗路英雄",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 65,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 180,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "打野哪吒刷出大红刀加布甲鞋后进入强势期，之前前期尽量少打架",
+      "bvid": "BV1is5B66EoB",
+      "t": 220,
+      "lane": "打野"
     },
     {
       "hero": 182,
@@ -2255,6 +3974,14 @@
       "bvid": "BV1w4a2zPE2s",
       "t": 113,
       "lane": "中路"
+    },
+    {
+      "hero": 182,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "技能伤害高，前期打资源强度不错",
+      "bvid": "BV1C13B6LEBS",
+      "t": 407
     },
     {
       "hero": 183,
@@ -2267,6 +3994,23 @@
       "lane": "对抗路"
     },
     {
+      "hero": 183,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "灵活大招加被动，能乱刀砍死大前排，对脆皮压制力强",
+      "bvid": "BV1V8s162EgF",
+      "t": 147,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 183,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "解说称雅典娜是前中期英雄，对面吕布后期才强，所以不用着急",
+      "bvid": "BV1sUTbzZEVf",
+      "t": 380
+    },
+    {
       "hero": 184,
       "aspect": "lane",
       "level": "strong",
@@ -2274,6 +4018,14 @@
       "bvid": "BV1FFdqB5Esn",
       "t": 245,
       "lane": "发育路"
+    },
+    {
+      "hero": 186,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "有了三件套就有秒人能力，没有三件套则秒不了人，所以要抱团",
+      "bvid": "BV1CkZgB2Exe",
+      "t": 965
     },
     {
       "hero": 187,
@@ -2300,6 +4052,24 @@
       "claim": "二级就进入强势期，不太依赖等级，可借打野出野区的节奏开团",
       "bvid": "BV1NfeizEEiV",
       "t": 89
+    },
+    {
+      "hero": 190,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "二级强度很高，前期贴脸伤害高",
+      "bvid": "BV1qR3V6AEhh",
+      "t": 55,
+      "lane": "中路"
+    },
+    {
+      "hero": 190,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "前期贴脸伤害特别高，和对面中单贴脸能打到底",
+      "bvid": "BV1qR3V6AEhh",
+      "t": 69,
+      "lane": "中路"
     },
     {
       "hero": 191,
@@ -2338,6 +4108,15 @@
       "lane": "中路"
     },
     {
+      "hero": 191,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "一二三技能与大招数值机制都强，一套能秒C位，节奏能力独一档",
+      "bvid": "BV1x8L165E6y",
+      "t": 147,
+      "lane": "中路"
+    },
+    {
       "hero": 192,
       "aspect": "early",
       "level": "strong",
@@ -2347,6 +4126,47 @@
       "lane": "发育路"
     },
     {
+      "hero": 192,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称黄忠没有明显弱势期，中后期大招一开尽显数值，既有单体又有范围伤害",
+      "bvid": "BV1MhWv6GE8M",
+      "t": 166
+    },
+    {
+      "hero": 192,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说认为黄忠到了后期挺超标，但前期要先发育过渡",
+      "bvid": "BV1nHGN6mEA3",
+      "t": 234
+    },
+    {
+      "hero": 192,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "二技能破甲加大招原地立炮，机制与数值并存",
+      "bvid": "BV1V8s162EgF",
+      "t": 57,
+      "lane": "发育路"
+    },
+    {
+      "hero": 192,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称黄忠大后期伤害量也是一档的，但比赛中很少被选用",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 352
+    },
+    {
+      "hero": 192,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "解说称黄忠没有明显弱势期，中后期大招一开尽显数值，既有单体又有范围伤害",
+      "bvid": "BV1MhWv6GE8M",
+      "t": 166
+    },
+    {
       "hero": 193,
       "aspect": "early",
       "level": "even",
@@ -2354,6 +4174,23 @@
       "bvid": "BV17QzPBrEZj",
       "t": 50,
       "lane": "打野"
+    },
+    {
+      "hero": 193,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "中期出苍穹后是边路铠最强的时候，趁对面射手伤害没起来，大招配苍穹近乎无敌",
+      "bvid": "BV1y5Yx6eEWW",
+      "t": 139,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 194,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "一级清线能力比较差，不适合发育路开",
+      "bvid": "BV1vbaL6nEgB",
+      "t": 21
     },
     {
       "hero": 194,
@@ -2374,6 +4211,16 @@
     },
     {
       "hero": 196,
+      "aspect": "duo",
+      "level": "strong",
+      "claim": "墨子远程眩晕加守约二技能必中，前期Poke高，射手很难对线",
+      "bvid": "BV1eUsd65EHe",
+      "t": 14,
+      "with": 108,
+      "lane": "发育路"
+    },
+    {
+      "hero": 196,
       "aspect": "early",
       "level": "weak",
       "claim": "四级前没有位移，线上容易被对手打掉状态",
@@ -2385,9 +4232,53 @@
       "hero": 196,
       "aspect": "early",
       "level": "strong",
+      "claim": "二技能加强后前期又能三枪秒人，对线期强度提升",
+      "bvid": "BV1rks86pER4",
+      "t": 213,
+      "lane": "发育路"
+    },
+    {
+      "hero": 196,
+      "aspect": "early",
+      "level": "strong",
       "claim": "守约前期普攻伤害低，但只要狙得准，前期输出总量能排射手顶尖",
       "bvid": "BV1yQxk6ZEVq",
       "t": 304
+    },
+    {
+      "hero": 196,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "二技能加强后，后期强度更不用多说，保命能力强",
+      "bvid": "BV1rks86pER4",
+      "t": 217,
+      "lane": "发育路"
+    },
+    {
+      "hero": 196,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大后期视野把控好，守约所在一方几乎不会被绕后",
+      "bvid": "BV1SuS5BjEks",
+      "t": 240,
+      "lane": "发育路"
+    },
+    {
+      "hero": 196,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "守约顺利度过前期后，后期把二技能扣掉，是当前版本carry能力最强的射手",
+      "bvid": "BV1UH3T6hE6Z",
+      "t": 1
+    },
+    {
+      "hero": 196,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期射程最远，加上三段位移，输出环境远超其他暴击流射手",
+      "bvid": "BV1xh5T6KEZc",
+      "t": 257,
+      "lane": "发育路"
     },
     {
       "hero": 197,
@@ -2419,6 +4310,15 @@
     },
     {
       "hero": 197,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期需要连体打野才玩得舒服，前期偏弱",
+      "bvid": "BV17tLG6qE5P",
+      "t": 138,
+      "lane": "中路"
+    },
+    {
+      "hero": 197,
       "aspect": "lane",
       "level": "weak",
       "claim": "弈星对线小乔不好打，小乔手长伤害高，要注意不被消耗",
@@ -2426,6 +4326,32 @@
       "t": 18,
       "vs": 106,
       "lane": "中路"
+    },
+    {
+      "hero": 197,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称到20分钟龙王团后拖得越往后弈星越强，但队友阵容可能越差",
+      "bvid": "BV1KFQzB7Exp",
+      "t": 1134,
+      "lane": "中路"
+    },
+    {
+      "hero": 198,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期打野带不了节奏，被说是前期下水道英雄",
+      "bvid": "BV1QcFkzQEkZ",
+      "t": 0,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 198,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "前期隐忍发育，叠满质量后期很强",
+      "bvid": "BV1QcFkzQEkZ",
+      "t": 55
     },
     {
       "hero": 199,
@@ -2457,12 +4383,97 @@
       "lane": "发育路"
     },
     {
+      "hero": 199,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "位移技能多，装备成型后团战疯狂拉扯，三件套后爆发高",
+      "bvid": "BV1rks86pER4",
+      "t": 111,
+      "lane": "发育路"
+    },
+    {
+      "hero": 199,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "解说称公孙离中期很好发力",
+      "bvid": "BV1k2fjBwEMR",
+      "t": 72
+    },
+    {
+      "hero": 199,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "中期做出电刀和末世两件套后，所有战士野都能打得过",
+      "bvid": "BV1Qxd8BGEW5",
+      "t": 472
+    },
+    {
+      "hero": 199,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "出完电刀之后进入强势期",
+      "bvid": "BV1spKS6AEMp",
+      "t": 213
+    },
+    {
+      "hero": 312,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "清线能力被称为引以为傲",
+      "bvid": "BV1hWiLBUELL",
+      "t": 17,
+      "lane": "中路"
+    },
+    {
+      "hero": 312,
+      "aspect": "early",
+      "level": "even",
+      "claim": "前期有一定战斗力，但太吃CD和等级",
+      "bvid": "BV1x8L165E6y",
+      "t": 205
+    },
+    {
+      "hero": 312,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "嫦娥清线更强，四级后回血免伤克制消耗，需四级前压制",
+      "bvid": "BV1hWiLBUELL",
+      "t": 15,
+      "vs": 515,
+      "lane": "中路"
+    },
+    {
+      "hero": 502,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期强势，能进野区压制",
+      "bvid": "BV19vLv6FEmF",
+      "t": 109
+    },
+    {
+      "hero": 502,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期强势，有概率进野区",
+      "bvid": "BV1pz846xEDm",
+      "t": 122
+    },
+    {
       "hero": 502,
       "aspect": "early",
       "level": "strong",
       "claim": "裴擒虎主打前期节奏压制，克制前期对抗弱的英雄",
       "bvid": "BV1SmTJ64EsR",
       "t": 284,
+      "lane": "打野"
+    },
+    {
+      "hero": 502,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期强度体现在野区作战能力上，擅长入侵野区",
+      "bvid": "BV1x8L165E6y",
+      "t": 126,
       "lane": "打野"
     },
     {
@@ -2494,6 +4505,31 @@
       "lane": "对抗路"
     },
     {
+      "hero": 503,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "发育正常时四件套一打四不是问题，神装后可主宰比赛",
+      "bvid": "BV1HEa66NESd",
+      "t": 130
+    },
+    {
+      "hero": 503,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "发育正常时两件套一打二不是问题，三件套一打三不是问题",
+      "bvid": "BV1HEa66NESd",
+      "t": 126
+    },
+    {
+      "hero": 504,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "单体爆发很高，对线到四级可直接秒人",
+      "bvid": "BV13qohBmEUn",
+      "t": 5,
+      "lane": "中路"
+    },
+    {
       "hero": 504,
       "aspect": "lane",
       "level": "strong",
@@ -2514,12 +4550,48 @@
     },
     {
       "hero": 507,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "清线和偷塔都很快，逆风时难以应对",
+      "bvid": "BV1qZKN68Enf",
+      "t": 406,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 507,
       "aspect": "early",
       "level": "weak",
       "claim": "四级前跟小兵没什么区别",
       "bvid": "BV1aB1KBDE5S",
       "t": 155,
       "lane": "对抗路"
+    },
+    {
+      "hero": 507,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "在发育路数值压制绝大部分射手，不怕换血，二技能自带回复",
+      "bvid": "BV1x8L165E6y",
+      "t": 238,
+      "lane": "发育路"
+    },
+    {
+      "hero": 507,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "前期没取得巨大优势时，12分钟后推塔和团战输出总量会陷入劣势",
+      "bvid": "BV1x8L165E6y",
+      "t": 259,
+      "lane": "发育路"
+    },
+    {
+      "hero": 507,
+      "aspect": "mid",
+      "level": "weak",
+      "claim": "前期没取得巨大优势时，12分钟后推塔和团战输出总量会陷入劣势",
+      "bvid": "BV1x8L165E6y",
+      "t": 259,
+      "lane": "发育路"
     },
     {
       "hero": 508,
@@ -2540,12 +4612,47 @@
       "lane": "发育路"
     },
     {
+      "hero": 508,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "解说称伽罗是后期大射，前期顺逆风不重要，要五六件装备才能推进",
+      "bvid": "BV1pbsH6FEF1",
+      "t": 227,
+      "lane": "发育路"
+    },
+    {
+      "hero": 508,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "一技能大招配合逐日射程加移速，大后期强，缺点是无自保",
+      "bvid": "BV1V8s162EgF",
+      "t": 28,
+      "lane": "发育路"
+    },
+    {
       "hero": 509,
       "aspect": "clear",
       "level": "strong",
       "claim": "一级学一技能背起队友，利用强化普攻帮队友很快抢到线",
       "bvid": "BV13tHw6EEiM",
       "t": 196
+    },
+    {
+      "hero": 509,
+      "aspect": "duo",
+      "level": "strong",
+      "claim": "盾山搭射手是对线期强度极高的射辅组合，对面强时射手只能保状态",
+      "bvid": "BV1k2fjBwEMR",
+      "t": 82,
+      "lane": "发育路"
+    },
+    {
+      "hero": 509,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "对线、野区攻防、小团战开节奏三项能力都拉满",
+      "bvid": "BV1x8L165E6y",
+      "t": 270
     },
     {
       "hero": 509,
@@ -2582,6 +4689,22 @@
       "lane": "对抗路"
     },
     {
+      "hero": 510,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "孙策主要打前中期，到了后期不太好发力，没办法直接左右比赛",
+      "bvid": "BV13exk63Eie",
+      "t": 399
+    },
+    {
+      "hero": 510,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "解说称孙策是典型的前中期英雄，前期单杀和作战能力强",
+      "bvid": "BV13exk63Eie",
+      "t": 352
+    },
+    {
       "hero": 511,
       "aspect": "early",
       "level": "strong",
@@ -2611,6 +4734,16 @@
       "lane": "对抗路"
     },
     {
+      "hero": 511,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "夏侯惇站撸本来就比猪八戒厉害，猪八戒单吃夏侯惇很困难",
+      "bvid": "BV1REHF61EHH",
+      "t": 107,
+      "vs": 126,
+      "lane": "对抗路"
+    },
+    {
       "hero": 513,
       "aspect": "clear",
       "level": "strong",
@@ -2626,6 +4759,15 @@
       "bvid": "BV1CLsK6XECb",
       "t": 50,
       "lane": "中路"
+    },
+    {
+      "hero": 514,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "对线能力强，贴脸的随便打，但怕手长消耗",
+      "bvid": "BV1R8Ly6sEbJ",
+      "t": 67,
+      "lane": "对抗路"
     },
     {
       "hero": 514,
@@ -2743,6 +4885,16 @@
     {
       "hero": 515,
       "aspect": "lane",
+      "level": "strong",
+      "claim": "四级之后高额回血免伤克制沈梦溪的消耗",
+      "bvid": "BV1hWiLBUELL",
+      "t": 21,
+      "vs": 312,
+      "lane": "中路"
+    },
+    {
+      "hero": 515,
+      "aspect": "lane",
       "level": "weak",
       "claim": "中路对线周瑜不好打，所以让他先抢线",
       "bvid": "BV1yyHm6PEYn",
@@ -2754,10 +4906,45 @@
       "hero": 517,
       "aspect": "early",
       "level": "strong",
+      "claim": "大司命一级特别强，可提前落位打乱对面一级抢线节奏",
+      "bvid": "BV1EYWm6bEjg",
+      "t": 39,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 517,
+      "aspect": "early",
+      "level": "strong",
       "claim": "大司命前期强势，对线有线权",
       "bvid": "BV1pU8y6VEhP",
       "t": 104,
       "lane": "对抗路"
+    },
+    {
+      "hero": 517,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "出名刀的出装下，大司命越拖到后期越强，名刀越到后期越升级",
+      "bvid": "BV1VTad6ZEMN",
+      "t": 164
+    },
+    {
+      "hero": 518,
+      "aspect": "early",
+      "level": "weak",
+      "claim": "前期没伤害，所以前期靠刷钱",
+      "bvid": "BV1MLyVz1EpG",
+      "t": 60,
+      "lane": "打野"
+    },
+    {
+      "hero": 518,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "中期保护机制消失，有装备等级和双Buff，收割能力强",
+      "bvid": "BV1MLyVz1EpG",
+      "t": 76,
+      "lane": "打野"
     },
     {
       "hero": 519,
@@ -2779,12 +4966,30 @@
       "lane": "发育路"
     },
     {
+      "hero": 519,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "敖隐做出无尽之后就到了强势期，鲁班出来3/4血就是斩杀线",
+      "bvid": "BV1ngLQ6HED4",
+      "t": 204,
+      "lane": "发育路"
+    },
+    {
       "hero": 521,
       "aspect": "clear",
       "level": "weak",
       "claim": "削弱后三个一技能清不掉一整波线，丢失线权优势",
       "bvid": "BV1a2WV6QEPz",
       "t": 32,
+      "lane": "中路"
+    },
+    {
+      "hero": 521,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "海月几乎百分百有线权，但有线权不代表能打出作用",
+      "bvid": "BV1capu6XEfu",
+      "t": 115,
       "lane": "中路"
     },
     {
@@ -2797,6 +5002,15 @@
       "lane": "中路"
     },
     {
+      "hero": 521,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "打中路很强，也能挂边",
+      "bvid": "BV18vFizNEbk",
+      "t": 28,
+      "lane": "中路"
+    },
+    {
       "hero": 522,
       "aspect": "lane",
       "level": "even",
@@ -2805,6 +5019,15 @@
       "t": 17,
       "vs": 533,
       "lane": "打野"
+    },
+    {
+      "hero": 523,
+      "aspect": "clear",
+      "level": "weak",
+      "claim": "解说直言西施清线能力很弱，四级后不必抢中线",
+      "bvid": "BV1E7jt6pEo3",
+      "t": 20,
+      "lane": "中路"
     },
     {
       "hero": 524,
@@ -2825,6 +5048,14 @@
       "lane": "发育路"
     },
     {
+      "hero": 524,
+      "aspect": "mid",
+      "level": "weak",
+      "claim": "蒙犽打桩数据一档，但前中期弱，后期又不好活",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 333
+    },
+    {
       "hero": 525,
       "aspect": "clear",
       "level": "strong",
@@ -2834,11 +5065,27 @@
     },
     {
       "hero": 525,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "一技能加被动强化普攻，抢线速度很快且有护盾",
+      "bvid": "BV1xbfYBUEzB",
+      "t": 54
+    },
+    {
+      "hero": 525,
       "aspect": "early",
       "level": "strong",
       "claim": "前期伤害是所有辅助中最高的，有护盾，强普出伤快且是范围伤害",
       "bvid": "BV1TPW86xEem",
       "t": 68
+    },
+    {
+      "hero": 525,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期1A伤害非常高，对不强势的敌人可压制",
+      "bvid": "BV1ZY436YEBw",
+      "t": 191
     },
     {
       "hero": 525,
@@ -2869,6 +5116,15 @@
     },
     {
       "hero": 527,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "天然线优，好配合打野做事，前期强势",
+      "bvid": "BV1x8L165E6y",
+      "t": 44,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 527,
       "aspect": "lane",
       "level": "strong",
       "claim": "蒙恬是线霸英雄，基本对线都能拿到优势",
@@ -2886,6 +5142,23 @@
       "vs": 121
     },
     {
+      "hero": 527,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "后期比较疲软，要靠前期滚雪球",
+      "bvid": "BV1x8L165E6y",
+      "t": 51,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 527,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "蒙恬需要在前中期发力带节奏，靠前中期强度扩大优势终结对局",
+      "bvid": "BV1f6Lp6MEBa",
+      "t": 171
+    },
+    {
       "hero": 529,
       "aspect": "lane",
       "level": "strong",
@@ -2901,6 +5174,15 @@
       "claim": "阿古朵这类打野四级之后很强，但四级之前很弱，前期可针对其发育",
       "bvid": "BV1KpsG6VEBv",
       "t": 35
+    },
+    {
+      "hero": 533,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期推进能力强，抓人后用一技能小动物压塔推进",
+      "bvid": "BV1x8L165E6y",
+      "t": 131,
+      "lane": "打野"
     },
     {
       "hero": 533,
@@ -2928,6 +5210,15 @@
       "bvid": "BV1J7Wr6LEJg",
       "t": 44,
       "with": 111
+    },
+    {
+      "hero": 534,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期优势有一部分来自续航，线上可以和射手持续换血、回状态",
+      "bvid": "BV1q3uY6jEPo",
+      "t": 141,
+      "lane": "发育路"
     },
     {
       "hero": 534,
@@ -2985,6 +5276,32 @@
       "bvid": "BV1C4uBzDErx",
       "t": 303,
       "vs": 141,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 536,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "中后期单带能力很强，可四一分带拆塔入侵野区拉开经济",
+      "bvid": "BV1e3411Z73h",
+      "t": 251,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 536,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "出完黑切后强势期到来",
+      "bvid": "BV1C4uBzDErx",
+      "t": 52
+    },
+    {
+      "hero": 536,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "中后期单带能力很强，可四一分带拆塔入侵野区拉开经济",
+      "bvid": "BV1e3411Z73h",
+      "t": 251,
       "lane": "对抗路"
     },
     {
@@ -3067,6 +5384,23 @@
       "lane": "对抗路"
     },
     {
+      "hero": 537,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "对面双边或多坦克阵容时压制力极为恐怖，拉扯强",
+      "bvid": "BV1V8s162EgF",
+      "t": 99
+    },
+    {
+      "hero": 537,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "6分钟起拿到红Buff后，中期可以实现一打多",
+      "bvid": "BV1tGGC6TECd",
+      "t": 21,
+      "lane": "对抗路"
+    },
+    {
       "hero": 538,
       "aspect": "early",
       "level": "strong",
@@ -3074,6 +5408,16 @@
       "bvid": "BV18pZ7BCEVe",
       "t": 1019,
       "lane": "对抗路"
+    },
+    {
+      "hero": 540,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "对线西施是克制关系",
+      "bvid": "BV1FdbbzzEBh",
+      "t": 2,
+      "vs": 523,
+      "lane": "中路"
     },
     {
       "hero": 542,
@@ -3125,6 +5469,15 @@
       "t": 154
     },
     {
+      "hero": 545,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "后期小炮打肉很爽，后期打坦克肉盾能力强",
+      "bvid": "BV1Vhpv6EEC9",
+      "t": 873,
+      "lane": "发育路"
+    },
+    {
       "hero": 547,
       "aspect": "lane",
       "level": "strong",
@@ -3132,6 +5485,14 @@
       "bvid": "BV1gDxt6AExh",
       "t": 48,
       "lane": "发育路"
+    },
+    {
+      "hero": 547,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "卢雅那后期打肉速度仅次于鲁班，伤害可观，但生存能力一般",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 142
     },
     {
       "hero": 548,
@@ -3143,12 +5504,56 @@
       "lane": "发育路"
     },
     {
+      "hero": 548,
+      "aspect": "lane",
+      "level": "strong",
+      "claim": "靠小兵存强普、一技能加速摆脱再减速拉扯，线上对线强势",
+      "bvid": "BV1FdRNBXEMy",
+      "t": 11,
+      "lane": "发育路"
+    },
+    {
+      "hero": 548,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "绑定法球的铭文出装流派后期输出疲软，缺少处理前排的能力",
+      "bvid": "BV1GL446wE5c",
+      "t": 82,
+      "lane": "发育路"
+    },
+    {
+      "hero": 548,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "伤害结构调整后戈娅是后期伤害量一档的后期大射，有移动普攻不怕拉扯",
+      "bvid": "BV1yQxk6ZEVq",
+      "t": 180
+    },
+    {
+      "hero": 548,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "暴击流打法前期压制力下降，但出完破晓无尽后中期依旧强势",
+      "bvid": "BV1GL446wE5c",
+      "t": 96,
+      "lane": "发育路"
+    },
+    {
       "hero": 549,
       "aspect": "early",
       "level": "strong",
       "claim": "数值高又吃暴击加成，所以前中期十分强势",
       "bvid": "BV17cNs67E83",
       "t": 21
+    },
+    {
+      "hero": 549,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "开局前期强度超标，前期压制力很强",
+      "bvid": "BV1C9NA6hEF6",
+      "t": 6,
+      "lane": "打野"
     },
     {
       "hero": 549,
@@ -3165,6 +5570,47 @@
       "claim": "出装偏暴力容错低，前期偏发育不打死架，出到一定装备才是强势期",
       "bvid": "BV1Y67b6JEHM",
       "t": 787
+    },
+    {
+      "hero": 549,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "身板脆怕爆发，因此后期相对乏力",
+      "bvid": "BV17cNs67E83",
+      "t": 24
+    },
+    {
+      "hero": 549,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "后期大招随机性大、进场没退路，打到后期全是缺点",
+      "bvid": "BV1C9NA6hEF6",
+      "t": 83,
+      "lane": "打野"
+    },
+    {
+      "hero": 549,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "从一级起就有强度，打到中后期也很有强度，但最好不要硬打团",
+      "bvid": "BV1nqgv6cEpm",
+      "t": 677
+    },
+    {
+      "hero": 549,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "数值高、吃暴击加成，前中期十分强势",
+      "bvid": "BV17cNs67E83",
+      "t": 21
+    },
+    {
+      "hero": 549,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "从一级起就有强度，打到中后期也很有强度，但最好不要硬打团",
+      "bvid": "BV1nqgv6cEpm",
+      "t": 677
     },
     {
       "hero": 550,
@@ -3212,9 +5658,42 @@
     },
     {
       "hero": 558,
+      "aspect": "clear",
+      "level": "strong",
+      "claim": "影的优势在清线快、刷野快、秒脆皮快",
+      "bvid": "BV1V5eM6vEpN",
+      "t": 216
+    },
+    {
+      "hero": 558,
       "aspect": "early",
       "level": "strong",
       "claim": "改版后前中期压制力比之前强很多，可凭前期强度滚雪球，后期反而不如改版前",
+      "bvid": "BV1rKgr61EEo",
+      "t": 15,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 558,
+      "aspect": "early",
+      "level": "strong",
+      "claim": "前期是影的强势期，卡住兵线打残对面后可压制对方拿不到中立资源",
+      "bvid": "BV1VzMZ63Eca",
+      "t": 61
+    },
+    {
+      "hero": 558,
+      "aspect": "late",
+      "level": "weak",
+      "claim": "解说称影到了后期就不行了（原话是“腿脚不灵便”）",
+      "bvid": "BV1VzMZ63Eca",
+      "t": 368
+    },
+    {
+      "hero": 558,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "改版后前中期压制力比之前强势很多，清线刷野更快",
       "bvid": "BV1rKgr61EEo",
       "t": 15,
       "lane": "对抗路"
@@ -3247,6 +5726,14 @@
       "lane": "中路"
     },
     {
+      "hero": 563,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "前中期做出圣杯与天地石后进入强势期，有伤害有坦度",
+      "bvid": "BV1QLZiBcEHT",
+      "t": 287
+    },
+    {
       "hero": 564,
       "aspect": "clear",
       "level": "strong",
@@ -3264,6 +5751,15 @@
       "bvid": "BV1MQU7BHEQT",
       "t": 209,
       "vs": 120,
+      "lane": "对抗路"
+    },
+    {
+      "hero": 564,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "对线期被称为公认的废物，只能想办法活着吃兵线",
+      "bvid": "BV15jdEBSEfb",
+      "t": 1,
       "lane": "对抗路"
     },
     {
@@ -3347,6 +5843,16 @@
       "lane": "对抗路"
     },
     {
+      "hero": 564,
+      "aspect": "lane",
+      "level": "weak",
+      "claim": "对抗路对线属于弱势英雄，对面可以放心压线",
+      "bvid": "BV1oULw6gESn",
+      "t": 77,
+      "vs": 537,
+      "lane": "对抗路"
+    },
+    {
       "hero": 577,
       "aspect": "early",
       "level": "strong",
@@ -3362,6 +5868,14 @@
       "claim": "一级非常强势，队友是强势中野时可配合进对面野区",
       "bvid": "BV1PGGx65Eq4",
       "t": 153
+    },
+    {
+      "hero": 577,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "大招伤害随赚取金币增长，游戏内越战越强且没有上限",
+      "bvid": "BV1PGGx65Eq4",
+      "t": 92
     },
     {
       "hero": 581,
@@ -3445,6 +5959,22 @@
       "bvid": "BV1A8sA62Eoc",
       "t": 296,
       "lane": "打野"
+    },
+    {
+      "hero": 646,
+      "aspect": "late",
+      "level": "strong",
+      "claim": "强度是前弱后强的断崖式上升，前期不能死，到六神装出完是接管比赛的节奏",
+      "bvid": "BV1A8sA62Eoc",
+      "t": 296
+    },
+    {
+      "hero": 646,
+      "aspect": "mid",
+      "level": "strong",
+      "claim": "两件套开始发力、三件套开始起飞，中期装备到位后进入接管节奏",
+      "bvid": "BV1A8sA62Eoc",
+      "t": 307
     }
   ]
 }

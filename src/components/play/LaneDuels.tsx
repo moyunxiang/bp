@@ -3,7 +3,7 @@
 import { useMemo, useState } from 'react';
 import { LANE_NAME, type HeroData, type Lane, type LaneClaim } from '../../types.ts';
 import { useEngine } from '../../lib/data.ts';
-import { EDGE_TEXT, LEVEL_TEXT, laneDuels, type Consensus, type Edge, type LaneActor, type LaneDuel, type LaneIndex } from '../../engine/laning.ts';
+import { EDGE_TEXT, LEVEL_TEXT, laneDuels, teamPhases, tempoHint, type Consensus, type Edge, type LaneActor, type LaneDuel, type LaneIndex, type PhaseEntry, type TeamPhase } from '../../engine/laning.ts';
 import { HeroAvatar } from '../ui.tsx';
 
 export const LANING_NOTE = '对线结论只来自教学视频里解说的明确说法，是解说个人的看法，不是统计数据，也不代表胜率；没有说法的地方不下结论。';
@@ -133,6 +133,74 @@ export function LaneDuelList(props: LaneDuelsProps) {
       {duels.map((d) => (
         <DuelRow key={d.key} d={d} />
       ))}
+    </div>
+  );
+}
+
+// ---------- 强势期 ----------
+
+export const PHASE_NOTE = '前期、中期、后期的强弱同样只来自解说的明确说法，覆盖不全：没有列出的英雄是“没有说法”，不是“一般”。双方都有说法并且相差明显时才下结论。';
+
+function PhaseSide({ list, side }: { list: PhaseEntry[]; side: 'ally' | 'enemy' }) {
+  if (!list.length) return <span className="text-[12px] text-dim">暂无说法</span>;
+  return (
+    <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
+      {list.map(({ hero, view }) => (
+        <span key={hero.id} className="inline-flex items-center gap-1 text-[12.5px]">
+          <HeroAvatar hero={hero} size={20} ring={side === 'ally' ? 'ring-blue/60' : 'ring-red/60'} />
+          <span className={LEVEL_CLASS[view.level]} title={`${hero.name}：${view.uploaders}位UP主的说法`}>
+            {view.level === 'strong' ? '强' : view.level === 'weak' ? '弱' : view.level === 'even' ? '一般' : '说法不一'}
+          </span>
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function PhaseRow({ p }: { p: TeamPhase }) {
+  const { laning } = useEngine();
+  const [open, setOpen] = useState(false);
+  const all = [...p.ally, ...p.enemy].flatMap(({ hero, view }) => view.claims.map((c) => ({ c, lead: `${hero.name}${LEVEL_TEXT[c.aspect][c.level]}` })));
+  const text = p.edge === 'ally' ? '我方更强' : p.edge === 'enemy' ? '对面更强' : p.edge === 'even' ? '差不多' : '暂无结论';
+  return (
+    <div className="rounded-md border border-line bg-panel2/40" data-phase={p.aspect} data-edge={p.edge}>
+      <button type="button" className={`flex w-full flex-wrap items-center gap-x-3 gap-y-1 px-2.5 py-1.5 text-left ${all.length ? 'hover:bg-panel2' : 'cursor-default'}`} aria-expanded={all.length ? open : undefined} onClick={() => all.length && setOpen(!open)} title={p.about}>
+        <span className="w-[40px] shrink-0 text-[12.5px] font-medium text-ink">{p.label}</span>
+        <PhaseSide list={p.ally} side="ally" />
+        <span className="text-[11.5px] text-dim">对</span>
+        <PhaseSide list={p.enemy} side="enemy" />
+        <span className="ml-auto flex items-baseline gap-1.5 text-[12px]">
+          <span className={`font-medium ${EDGE_CLASS[p.edge]}`}>{text}</span>
+          {all.length > 0 && <span className={`inline-block text-mute transition-transform ${open ? 'rotate-90' : ''}`}>›</span>}
+        </span>
+      </button>
+      {open && (
+        <ul className="space-y-1 border-t border-line px-3 py-2">
+          {all.map(({ c, lead }, i) => (
+            <ClaimLine key={i} ix={laning} claim={c} lead={lead} />
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+/** 双方阵容前期、中期、后期各有谁强谁弱 */
+export function PhaseList({ ally, enemy }: { ally: HeroData[]; enemy: HeroData[] }) {
+  const { laning } = useEngine();
+  const phases = useMemo(() => teamPhases(laning, ally, enemy), [laning, ally, enemy]);
+  if (!phases.some((p) => p.ally.length || p.enemy.length)) return <p className="text-[12.5px] text-dim">已选英雄里还没有关于前期、中期、后期强弱的说法。</p>;
+  const hint = tempoHint(phases);
+  return (
+    <div className="space-y-1.5" data-testid="team-phases">
+      {phases.map((p) => (
+        <PhaseRow key={p.aspect} p={p} />
+      ))}
+      {hint && (
+        <p className="rounded-md border border-blue/30 bg-blue/10 px-2.5 py-1.5 text-[12.5px] leading-relaxed text-sub" data-testid="tempo-hint">
+          {hint}
+        </p>
+      )}
     </div>
   );
 }

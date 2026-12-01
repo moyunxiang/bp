@@ -7,9 +7,29 @@
       "reason": "解说明确说阿古朵这类打野四级后强、四级前很弱"
     },
     {
+      "key": "阿古朵|early|||BV1x8L165E6y|131",
+      "verdict": "keep",
+      "reason": "解说说阿古朵打野前期强度体现在窒息的推进能力，抓人后能压塔推进"
+    },
+    {
       "key": "阿古朵|lane|||BV17SKqzKEn3|62",
       "verdict": "keep",
       "reason": "解说说射手位放生赤甲后4分钟内暴击拉满，对线打团无敌"
+    },
+    {
+      "key": "阿古朵|lane|公孙离||BV13Ga26YEcf|110",
+      "verdict": "drop",
+      "reason": "解说前面说阿离对线不难打阿古朵、疑惑阿离为何换线，后一句疑似识别错字，方向判断不出"
+    },
+    {
+      "key": "阿古朵|lane|蒙恬||BV13Ga26YEcf|196",
+      "verdict": "drop",
+      "reason": "只是这局对线时的感叹，并自称不会对线，取决于玩家水平，随后又说自己稳得住"
+    },
+    {
+      "key": "阿轲|late|||BV1xh5T6KEZc|96",
+      "verdict": "keep",
+      "reason": "解说明确说阿轲是后期最强的打野，装备成型后对软辅野核也有威胁"
     },
     {
       "key": "艾琳|duo||张飞|BV1pU8y6VEhP|94",
@@ -20,6 +40,11 @@
       "key": "艾琳|early|||BV1255g6CEQf|81",
       "verdict": "keep",
       "reason": "解说明确说艾琳前期比较强，发力期早"
+    },
+    {
+      "key": "艾琳|early|||BV1bh2LBgEsJ|523",
+      "verdict": "keep",
+      "reason": "解说顺带评价艾琳的前期有点弱势，属对英雄特点的一般描述"
     },
     {
       "key": "艾琳|early|||BV1jaq1BUEUj|77",
@@ -47,6 +72,21 @@
       "reason": "解说明确说艾琳一级打孙权是优势，可以抢线升二"
     },
     {
+      "key": "艾琳|late|||BV1yQxk6ZEVq|479",
+      "verdict": "keep",
+      "reason": "解说说艾琳成型快但后期伤害一般，四件套后与暴击射手差距更大"
+    },
+    {
+      "key": "艾琳|mid|||BV1yQxk6ZEVq|445",
+      "verdict": "keep",
+      "reason": "解说说艾琳成型快、电刀输出高，能在10分钟龙团前出穿透装发力"
+    },
+    {
+      "key": "安琪拉|late|||BV1V8s162EgF|199",
+      "verdict": "keep",
+      "reason": "解说说大后期安琪拉伤害高但给不到持续伤害，一套之后剩下的人无可作为"
+    },
+    {
       "key": "敖隐|duo||大乔|BV1ngLQ6HED4|18",
       "verdict": "drop",
       "reason": "优势来自这局大乔对廉颇的辅助对位，不是敖隐配大乔的一般结论"
@@ -67,9 +107,39 @@
       "reason": "解说说敖隐打鲁班一级劣势、二级均势、三级大优势"
     },
     {
+      "key": "敖隐|mid|||BV1ngLQ6HED4|204",
+      "verdict": "keep",
+      "reason": "解说说敖隐做出无尽之后就进入强势期"
+    },
+    {
       "key": "白起|lane|夏侯惇||BV1C2Jv64E1x|389",
       "verdict": "drop",
       "reason": "是对局中期讲两者强势期不同、该去支援，没有明确说对线吃亏"
+    },
+    {
+      "key": "白起|lane|夏侯惇||BV1xY1jz9EXS|85",
+      "verdict": "keep",
+      "reason": "解说说白起（字幕误作白雪）与夏侯惇互有往来、不存在一边倒，即五五开"
+    },
+    {
+      "key": "白起|late|||BV1C2Jv64E1x|395",
+      "verdict": "keep",
+      "reason": "解说明确说白起是后期强的英雄，要尽快打到后期强势期"
+    },
+    {
+      "key": "白起|late|||BV1mSdSBtEo7|71",
+      "verdict": "keep",
+      "reason": "解说说白起大招控制时长与额外血量挂钩，前期控制短，后期才较强"
+    },
+    {
+      "key": "白起|mid|||BV1u99XBvEtf|10",
+      "verdict": "keep",
+      "reason": "解说说正常发育到中期白起战斗力不如强势边路，所以必须靠前期打出优势"
+    },
+    {
+      "key": "百里守约|duo||墨子|BV1eUsd65EHe|14",
+      "verdict": "keep",
+      "reason": "解说说没有射手能单独面对守约墨子组合，眩晕接二技能高额消耗"
     },
     {
       "key": "百里守约|duo||墨子|BV1nHGN6mEA3|114",
@@ -77,9 +147,19 @@
       "reason": "只是组合分档评级和很恶心的笼统评价，没有提对线强弱"
     },
     {
+      "key": "百里守约|early|||BV1rks86pER4|213",
+      "verdict": "keep",
+      "reason": "解说明确说二技能加强后守约前期能三枪秒人，对线期强度大大提升"
+    },
+    {
       "key": "百里守约|early|||BV1UH3T6hE6Z|181",
       "verdict": "drop",
       "reason": "只是某次河道交手时说守约不放二技能出伤慢，不是前期整体弱的判断"
+    },
+    {
+      "key": "百里守约|early|||BV1xh5T6KEZc|243",
+      "verdict": "drop",
+      "reason": "解说只提到守约前期胜率全射手最低，属胜率排名，没有直接评价前期强弱"
     },
     {
       "key": "百里守约|early|||BV1yQxk6ZEVq|304",
@@ -90,6 +170,26 @@
       "key": "百里守约|lane|||BV1GGng6qETo|452",
       "verdict": "drop",
       "reason": "强弱取决于自己狙得准不准，狙不准玩不了，方向依赖操作前提"
+    },
+    {
+      "key": "百里守约|late|||BV1rks86pER4|217",
+      "verdict": "keep",
+      "reason": "解说在后期超标英雄榜第一名中说守约后期强度更不用多说，并提到保命能力强"
+    },
+    {
+      "key": "百里守约|late|||BV1SuS5BjEks|240",
+      "verdict": "keep",
+      "reason": "解说解释守约打后期的资本，认为大后期视野把控让己方几乎不被绕后，理由一致"
+    },
+    {
+      "key": "百里守约|late|||BV1UH3T6hE6Z|1",
+      "verdict": "keep",
+      "reason": "解说说守约只要平稳度过前期，后期就是carry能力最强的射手"
+    },
+    {
+      "key": "百里守约|late|||BV1xh5T6KEZc|257",
+      "verdict": "keep",
+      "reason": "解说明确称守约后期强，原因是后期射程最远加三段位移输出环境好"
     },
     {
       "key": "扁鹊|lane|小乔||BV1pU8y6VEhP|101",
@@ -107,6 +207,11 @@
       "reason": "只说前期伤害不够时依赖二技能先手，是用法提示，未评价前期强弱"
     },
     {
+      "key": "不知火舞|early|||BV1nKNJ6BE9x|459",
+      "verdict": "keep",
+      "reason": "解说在对线时明确说火舞二级强度很高，要先保住自己再拖住他"
+    },
+    {
       "key": "蔡文姬|duo|||BV1J49UBqELe|7",
       "verdict": "drop",
       "reason": "解说说蔡文姬续航能保证射手对线不输，且是针对瑶的语境，强度方向不明确"
@@ -115,6 +220,11 @@
       "key": "蔡文姬|lane|||BV1FFdqB5Esn|245",
       "verdict": "keep",
       "reason": "解说明确说蔡文姬的强势点在于对线，能压制对面"
+    },
+    {
+      "key": "蔡文姬|late|||BV1FFdqB5Esn|18",
+      "verdict": "drop",
+      "reason": "说的是汇流召唤师技能带来后期两次大招的效果，理由未写此前提，不是英雄本身后期强"
     },
     {
       "key": "苍|clear|||BV16oCVYsEjr|611",
@@ -167,6 +277,21 @@
       "reason": "解说说苍打原色(元射，同UP另一视频也说苍元射五五开)中规中矩"
     },
     {
+      "key": "苍|late|||BV1rks86pER4|25",
+      "verdict": "keep",
+      "reason": "解说明确说到了大后期苍的强势才体现出来，团战持续输出强、出袖剑保命拉满"
+    },
+    {
+      "key": "苍|late|||BV1wbaUz6EHs|656",
+      "verdict": "keep",
+      "reason": "解说说越拖后期戈娅越不如苍，苍后期能力比较不错"
+    },
+    {
+      "key": "苍|late|||BV1xh5T6KEZc|241",
+      "verdict": "keep",
+      "reason": "解说说暴击流射手是后期大核，苍和守约最为突出，并讲了移动射击和视野优势"
+    },
+    {
       "key": "曹操|clear|||BV126a4zXEmG|13",
       "verdict": "drop",
       "reason": "解说是在教攒被动的抢线操作技巧，不是在评价曹操清线快慢"
@@ -180,6 +305,11 @@
       "key": "曹操|lane|狂铁||BV15gLp6fEpu|69",
       "verdict": "keep",
       "reason": "解说明确说四级前曹操换血完全换不过狂铁，只能抗压"
+    },
+    {
+      "key": "曹操|late|||BV126a4zXEmG|657",
+      "verdict": "keep",
+      "reason": "解说说边核英雄中后期出完关键装备才强势，并点名曹操"
     },
     {
       "key": "嫦娥|clear|||BV1a2WV6QEPz|33",
@@ -217,6 +347,11 @@
       "reason": "解说明确说嫦娥打米莱狄确实很难打"
     },
     {
+      "key": "嫦娥|lane|沈梦溪||BV1hWiLBUELL|21",
+      "verdict": "keep",
+      "reason": "解说说嫦娥四级后高额回血免伤非常克制沈梦溪的消耗"
+    },
+    {
       "key": "嫦娥|lane|周瑜||BV1yyHm6PEYn|5",
       "verdict": "keep",
       "reason": "解说(嫦娥视角)说周瑜不好打，所以让他先抢线"
@@ -237,6 +372,11 @@
       "reason": "解说在一级对线视频中明确说程咬金打马超比较简单"
     },
     {
+      "key": "程咬金|mid|||BV1qEtn6ZEk7|314",
+      "verdict": "drop",
+      "reason": "“三件套之前没太大作用”是针对这一局前期送了人头、需要拖后期的具体情况说的，不是一般结论"
+    },
+    {
       "key": "蚩奼|clear|||BV1fWJXzLEwk|893",
       "verdict": "keep",
       "reason": "解说明确说蚩奼清线能力很快，过线能力很强"
@@ -252,9 +392,24 @@
       "reason": "解说说蚩奼四级很强，在打野里算前列，但身板脆"
     },
     {
+      "key": "蚩奼|early|||BV1rks86pER4|171",
+      "verdict": "drop",
+      "reason": "解说只说手法不够硬的玩家前期会弱一些，是取决于玩家水平的条件，不是英雄前期弱的一般结论"
+    },
+    {
       "key": "蚩奼|lane|||BV1etnC6vEPr|366",
       "verdict": "keep",
       "reason": "解说说前期弓形态长手打短手，对线压制力很强"
+    },
+    {
+      "key": "蚩奼|late|||BV1rks86pER4|173",
+      "verdict": "keep",
+      "reason": "“叱咤”即蚩奼，解说说只要拖到装备成型就无需多言、交给数值，属后期强"
+    },
+    {
+      "key": "蚩奼|mid|||BV1etnC6vEPr|645",
+      "verdict": "keep",
+      "reason": "解说说三件套出完后蚩奼正式进入强势期，作战能力质变"
     },
     {
       "key": "达摩|clear|||BV1YpzmBnEvU|31",
@@ -332,6 +487,11 @@
       "reason": "解说明确说出攻速鞋的影打不过达摩，出布甲鞋的影才难打"
     },
     {
+      "key": "妲己|clear|||BV1CCmyBmEKa|15",
+      "verdict": "drop",
+      "reason": "解说只说西施清线不可能比妲己快，是针对西施的比较，被写成了不带对手的一般结论"
+    },
+    {
       "key": "妲己|clear|||BV1oLn8zjE9E|43",
       "verdict": "keep",
       "reason": "解说明确把清线快列为妲己的优点"
@@ -345,6 +505,11 @@
       "key": "妲己|clear|弈星||BV1yLP2zYERU|27",
       "verdict": "keep",
       "reason": "解说明确说妲己打弈星线权五五开，双方都是两个技能过一波线"
+    },
+    {
+      "key": "妲己|late|||BV1V8s162EgF|192",
+      "verdict": "keep",
+      "reason": "解说举妲己为反例，只有单抓伤害、团战一套打完就报废，不可能是大后期英雄"
     },
     {
       "key": "大乔|clear|||BV16ha2z8EpC|53",
@@ -367,9 +532,24 @@
       "reason": "解说说大乔一级抢线肯定比苏烈快，远程普攻消耗也占便宜"
     },
     {
+      "key": "大乔|early|||BV1x8L165E6y|147",
+      "verdict": "keep",
+      "reason": "解说明确称中单大乔是中路前期最强的英雄，技能数值机制都强"
+    },
+    {
+      "key": "大司命|early|||BV1EYWm6bEjg|39",
+      "verdict": "keep",
+      "reason": "解说明确说大司命是一级特别强的英雄，提前落位能打乱对面一级抢线节奏"
+    },
+    {
       "key": "大司命|early|||BV1pU8y6VEhP|104",
       "verdict": "keep",
       "reason": "解说明确说大司命前期强势有线权"
+    },
+    {
+      "key": "大司命|late|||BV1VTad6ZEMN|164",
+      "verdict": "keep",
+      "reason": "解说说名刀暴击流出装下大司命越拖到后期越强，理由已写明出装前提"
     },
     {
       "key": "刀锋宝贝|early|||BV1A8sA62Eoc|296",
@@ -377,9 +557,24 @@
       "reason": "解说说刀锋强度前弱后强，前期不能死要避战发育，两三件套才起飞"
     },
     {
+      "key": "刀锋宝贝|late|||BV1A8sA62Eoc|296",
+      "verdict": "keep",
+      "reason": "解说明确说刀锋前弱后强，六神装出完能接管比赛"
+    },
+    {
+      "key": "刀锋宝贝|mid|||BV1A8sA62Eoc|307",
+      "verdict": "keep",
+      "reason": "解说说刀锋两件套开始发力、三件套起飞，符合中期强的定义"
+    },
+    {
       "key": "狄仁杰|duo||元流之子(辅助)|BV1nHGN6mEA3|89",
       "verdict": "keep",
       "reason": "解说说原辅狄仁杰组合线上几乎没有射手对线打得过，还能塔外点塔"
+    },
+    {
+      "key": "狄仁杰|lane|||BV1dxpG6pE8T|36",
+      "verdict": "keep",
+      "reason": "解说说狄仁杰对线期对多名射手全是五五开"
     },
     {
       "key": "狄仁杰|lane|百里守约||BV1jvMt6aEye|25",
@@ -402,6 +597,56 @@
       "reason": "解说明确说狄仁杰前期对线根本打不了元流之子射手，换血被抽"
     },
     {
+      "key": "狄仁杰|late|||BV19ssp6DEsG|637",
+      "verdict": "keep",
+      "reason": "解说说狄仁杰这版本偏弱，主要弱在后期，受阵容和射程限制"
+    },
+    {
+      "key": "貂蝉|clear|||BV1r5jE6YEii|29",
+      "verdict": "keep",
+      "reason": "解说说貂蝉除了面对小乔扁鹊或对面辅助帮忙外，对其他英雄都可以直接出来抢线"
+    },
+    {
+      "key": "貂蝉|early|||BV1739SBqEsk|29",
+      "verdict": "keep",
+      "reason": "解说明确说貂蝉前期很弱，除了丢技能清兵没什么威胁"
+    },
+    {
+      "key": "貂蝉|early|||BV1CCmyBmEKa|22",
+      "verdict": "keep",
+      "reason": "解说明确说貂蝉前期没什么用，可以不用管她"
+    },
+    {
+      "key": "貂蝉|early|||BV1r5jE6YEii|65",
+      "verdict": "drop",
+      "reason": "只是解释这一波被抓时前期技能CD慢跳不起来，没有评价前期整体强弱"
+    },
+    {
+      "key": "貂蝉|early|||BV1rks86pER4|163",
+      "verdict": "keep",
+      "reason": "解说在讲貂蝉弱点时明确说她前期很弱、很难撑到后期"
+    },
+    {
+      "key": "貂蝉|late|||BV1kkB8BSEc2|9",
+      "verdict": "drop",
+      "reason": "解说说貂蝉现在很弱，后期一打五是假设稍微加强后会超标的情况，不是当前后期强"
+    },
+    {
+      "key": "貂蝉|late|||BV1rks86pER4|144",
+      "verdict": "keep",
+      "reason": "解说明确说貂蝉后期能力有目共睹，团战持续输出回血、真伤后期恐怖，理由一致"
+    },
+    {
+      "key": "貂蝉|late|||BV1V8s162EgF|215",
+      "verdict": "keep",
+      "reason": "解说说大后期貂蝉能持续打出AOE伤害，完美符合大后期英雄的标准"
+    },
+    {
+      "key": "貂蝉|late|||BV1xh5T6KEZc|189",
+      "verdict": "keep",
+      "reason": "解说明确说貂蝉是中路后期最强法师，装备成型后基本没人能限制"
+    },
+    {
       "key": "东皇太一|early|||BV1rr6bBEEpK|19",
       "verdict": "keep",
       "reason": "解说明确说东皇一级非常强、前期非常强势"
@@ -420,6 +665,16 @@
       "key": "盾山|clear|||BV13tHw6EEiM|196",
       "verdict": "keep",
       "reason": "解说说一级背队友用强普能帮队友光速抢线"
+    },
+    {
+      "key": "盾山|duo|||BV1k2fjBwEMR|82",
+      "verdict": "keep",
+      "reason": "解说把盾山组合列为对线期强度极高的射辅组合，对面只能保状态，属一般性判断"
+    },
+    {
+      "key": "盾山|early|||BV1x8L165E6y|270",
+      "verdict": "keep",
+      "reason": "解说说辅助前期强度看对线、野区攻防和开节奏，盾山三项拉满"
     },
     {
       "key": "盾山|lane|||BV12paU6aEQM|22",
@@ -452,9 +707,49 @@
       "reason": "解说明确说干将清线速度非常快，能拿线权去支援"
     },
     {
+      "key": "干将莫邪|early|||BV1C13B6LEBS|407",
+      "verdict": "keep",
+      "reason": "解说说干将前期打资源强度不错，因为技能伤害高"
+    },
+    {
+      "key": "干将莫邪|late|||BV1w4a2zPE2s|411",
+      "verdict": "drop",
+      "reason": "前提是特定辅助射手配合且前期已打出优势，是带条件的出节奏说法，非一般阶段强弱"
+    },
+    {
+      "key": "干将莫邪|mid|||BV1w4a2zPE2s|411",
+      "verdict": "drop",
+      "reason": "前提是特定辅助射手配合且前期已打出优势，是带条件的出节奏说法，非一般阶段强弱"
+    },
+    {
       "key": "高渐离|early|||BV1JiZVBEE9Q|160",
       "verdict": "keep",
       "reason": "解说明确说四级有狂暴的高渐离非常强势，属前期强势期"
+    },
+    {
+      "key": "高渐离|early|||BV1oYbGzJENs|85",
+      "verdict": "drop",
+      "reason": "强势点在四级大招和吸血书成型，且说四分钟前以发育为主，不能得出前期强"
+    },
+    {
+      "key": "高渐离|lane|海月||BV1Vu4S6eEBW|375",
+      "verdict": "keep",
+      "reason": "解说明确说拿高渐离打中路对海月这类英雄肯定打不过"
+    },
+    {
+      "key": "高渐离|lane|小乔||BV1Vu4S6eEBW|375",
+      "verdict": "keep",
+      "reason": "解说明确说拿高渐离打中路对小乔这类英雄肯定打不过"
+    },
+    {
+      "key": "高渐离|late|||BV1bFMy68EGy|365",
+      "verdict": "keep",
+      "reason": "解说明确说20分钟后对面装备成型，高渐离进入弱势期"
+    },
+    {
+      "key": "高渐离|late|||BV1xh5T6KEZc|217",
+      "verdict": "keep",
+      "reason": "解说说高渐离能凭大招在后期一锤定音，胜率后期逐渐提高"
     },
     {
       "key": "戈娅|early|||BV1T4bC61E9J|158",
@@ -462,9 +757,34 @@
       "reason": "解说明确说要运用戈娅前期强度推线压制、白嫖状态"
     },
     {
+      "key": "戈娅|lane|||BV1FdRNBXEMy|11",
+      "verdict": "keep",
+      "reason": "盖亚为戈娅识别错字，解说讲了戈娅对线强势的底层逻辑：存强普、加速摆脱和减速拉扯"
+    },
+    {
       "key": "戈娅|lane|||BV1nAeh63Eu9|0",
       "verdict": "drop",
       "reason": "开头称版本对线最强，随后又说多次削弱后已没有当初线上强势，方向矛盾且偏版本评价"
+    },
+    {
+      "key": "戈娅|late|||BV1GL446wE5c|82",
+      "verdict": "keep",
+      "reason": "解说明确说法球百川流戈娅的缺点是后期输出疲软、处理不了前排，理由含流派条件"
+    },
+    {
+      "key": "戈娅|late|||BV1wbaUz6EHs|654",
+      "verdict": "drop",
+      "reason": "解说只是说后期戈娅不如苍，是对具体英雄的比较，不能写成不带对手的后期弱"
+    },
+    {
+      "key": "戈娅|late|||BV1yQxk6ZEVq|180",
+      "verdict": "keep",
+      "reason": "解说明确说改伤害结构后戈娅是后期伤害一档的后期大射"
+    },
+    {
+      "key": "戈娅|mid|||BV1GL446wE5c|96",
+      "verdict": "keep",
+      "reason": "解说明确说暴击流戈娅前期压制力下降但中期依旧强势，理由一致"
     },
     {
       "key": "公孙离|lane|||BV1yQxk6ZEVq|512",
@@ -492,6 +812,71 @@
       "reason": "讲的是这一局双方辅助都在中时的情况，且字幕说一打二也不落下风，与理由相反"
     },
     {
+      "key": "公孙离|late|||BV1Qxd8BGEW5|638",
+      "verdict": "drop",
+      "reason": "前后摇严重、后期易掉点说的是刚被收掉的对面元流之子坦克，不是公孙离"
+    },
+    {
+      "key": "公孙离|late|||BV1rks86pER4|111",
+      "verdict": "keep",
+      "reason": "解说直接讲公孙离后期强的原因：位移多、成型后团战拉扯、三件套后爆发高"
+    },
+    {
+      "key": "公孙离|mid|||BV1k2fjBwEMR|72",
+      "verdict": "keep",
+      "reason": "解说说阿离虽然对线难受，但中期很好发力，指的是英雄本身的发力期"
+    },
+    {
+      "key": "公孙离|mid|||BV1Qxd8BGEW5|472",
+      "verdict": "keep",
+      "reason": "解说说公孙离做出电刀和末世两件套后能打过所有战士打野"
+    },
+    {
+      "key": "公孙离|mid|||BV1spKS6AEMp|213",
+      "verdict": "keep",
+      "reason": "解说明确说公孙离出完电刀后进入强势期，对应中期一两件装备阶段"
+    },
+    {
+      "key": "宫本武藏|early|||BV1rks86pER4|132",
+      "verdict": "keep",
+      "reason": "解说以前期跑图慢、缺续航对比大后期很强，表达了前期弱的意思"
+    },
+    {
+      "key": "宫本武藏|early|||BV1SuS5BjEks|89",
+      "verdict": "keep",
+      "reason": "解说说宫本前期野区对抗弱，是容易前期被打炸且一崩到底的英雄"
+    },
+    {
+      "key": "宫本武藏|lane|||BV1rks86pER4|134",
+      "verdict": "drop",
+      "reason": "解说只说对抗路二打二强度不算高，讲的是二打二且措辞偏一般，不足以定为单人对线弱"
+    },
+    {
+      "key": "宫本武藏|late|||BV17cNs67E83|32",
+      "verdict": "keep",
+      "reason": "解说说宫本中后期打团有优势，中后期可同时算后期"
+    },
+    {
+      "key": "宫本武藏|late|||BV1rks86pER4|137",
+      "verdict": "keep",
+      "reason": "解说明确说宫本在大后期突进和制造击杀能力很强，能威胁敌方C位"
+    },
+    {
+      "key": "宫本武藏|late|||BV1SuS5BjEks|93",
+      "verdict": "keep",
+      "reason": "解说说宫本虽易前期被打崩，但大后期突进和制造掉点能力很优秀"
+    },
+    {
+      "key": "宫本武藏|late|||BV1xh5T6KEZc|138",
+      "verdict": "keep",
+      "reason": "作为后期大王的打野代表之一，解说说宫本后期可输出可肉装，团战都能发挥作用"
+    },
+    {
+      "key": "宫本武藏|mid|||BV17cNs67E83|32",
+      "verdict": "keep",
+      "reason": "解说明确说宫本又肉又有伤害，前期伤害不足、中后期打团有优势"
+    },
+    {
       "key": "关羽|early|||BV1T3gK6xELU|33",
       "verdict": "keep",
       "reason": "解说说关羽一级很厉害，出布甲也打不过，但理由文字与字幕不符需改"
@@ -517,9 +902,19 @@
       "reason": "解说说海诺前期没大招时自身强度不高，也不具备单杀能力"
     },
     {
+      "key": "海诺|mid|||BV1QLZiBcEHT|287",
+      "verdict": "keep",
+      "reason": "解说明确说海诺前中期做出圣杯和天地石就是强势期，有伤害有坦度"
+    },
+    {
       "key": "海月|clear|||BV1a2WV6QEPz|32",
       "verdict": "keep",
       "reason": "解说说削弱后清不掉一波线，失去了线权优势"
+    },
+    {
+      "key": "海月|clear|||BV1capu6XEfu|115",
+      "verdict": "keep",
+      "reason": "解说明确说海月几乎百分百有线权，属清线抢线方面的一般性判断"
     },
     {
       "key": "海月|early|||BV1a2WV6QEPz|52",
@@ -527,14 +922,34 @@
       "reason": "解说说海月二级战斗力不明显，削弱后没有战斗力"
     },
     {
+      "key": "海月|lane|||BV18vFizNEbk|28",
+      "verdict": "keep",
+      "reason": "解说在阵容分析时明确说海月打中路很强，也能挂边"
+    },
+    {
       "key": "后羿|lane|苍||BV189WbzGEhC|10",
       "verdict": "keep",
       "reason": "解说明确说后羿对线苍前期不好打，因苍的小狼烦人"
     },
     {
+      "key": "后羿|late|||BV1SuS5BjEks|296",
+      "verdict": "keep",
+      "reason": "解说解释后羿后期胜率高是因为大招能在风暴龙团前减压、赢下关键团战，理由一致"
+    },
+    {
+      "key": "花木兰|clear|||BV1ENNMzSEmR|167",
+      "verdict": "keep",
+      "reason": "解说明确说花木兰过线速度非常快，可以中边两路转刷经济"
+    },
+    {
       "key": "花木兰|early|||BV1agLa6SEgc|90",
       "verdict": "keep",
       "reason": "解说明确把花木兰列为前期没有续航的弱势英雄"
+    },
+    {
+      "key": "花木兰|early|||BV1ENNMzSEmR|93",
+      "verdict": "keep",
+      "reason": "解说称花木兰这类是前期弱势边路，要稳住度过四级，后文也说度过前期这个弱势期"
     },
     {
       "key": "花木兰|lane|||BV1xBNJ62ERC|234",
@@ -562,9 +977,39 @@
       "reason": "解说说对线夏洛特用沉默加霸体可以直接拿捏"
     },
     {
+      "key": "花木兰|mid|||BV1ENNMzSEmR|143",
+      "verdict": "keep",
+      "reason": "解说说花木兰四级后强度有目共睹，四级后小规模团战非常强，符合中期强"
+    },
+    {
       "key": "黄忠|early|||BV1MhWv6GE8M|162",
       "verdict": "keep",
       "reason": "解说说黄忠没有明显弱势期，前期靠二技能和被动对拼很强"
+    },
+    {
+      "key": "黄忠|late|||BV1MhWv6GE8M|166",
+      "verdict": "keep",
+      "reason": "解说说黄忠没有明显弱势期，中后期大招一开数值很高"
+    },
+    {
+      "key": "黄忠|late|||BV1nHGN6mEA3|234",
+      "verdict": "keep",
+      "reason": "解说明确说黄忠后期挺超标，只是到后期之前不好过渡"
+    },
+    {
+      "key": "黄忠|late|||BV1V8s162EgF|57",
+      "verdict": "keep",
+      "reason": "专题列举大后期英雄，称黄忠二技能破甲加大招立炮机制数值并存，是后期真神之一"
+    },
+    {
+      "key": "黄忠|late|||BV1yQxk6ZEVq|352",
+      "verdict": "keep",
+      "reason": "解说明确说黄忠大后期伤害量是一档的"
+    },
+    {
+      "key": "黄忠|mid|||BV1MhWv6GE8M|166",
+      "verdict": "keep",
+      "reason": "解说说黄忠没有明显弱势期，中后期大招一开数值很高"
     },
     {
       "key": "姬小满|clear|白起||BV1MQU7BHEQT|209",
@@ -575,6 +1020,11 @@
       "key": "姬小满|clear|元歌||BV16H5M6cEmt|47",
       "verdict": "keep",
       "reason": "解说说小满前期线权速率与元歌差距很大，抢完线可去偷对面野区"
+    },
+    {
+      "key": "姬小满|lane|||BV15jdEBSEfb|1",
+      "verdict": "keep",
+      "reason": "解说称姬小满是对线期公认的废物，线上只能想办法活着吃兵"
     },
     {
       "key": "姬小满|lane|貂蝉||BV1MQU7BHEQT|166",
@@ -590,6 +1040,11 @@
       "key": "姬小满|lane|老夫子||BV1MQU7BHEQT|76",
       "verdict": "keep",
       "reason": "老夫子被评为拉完了，解说说他前期无法无限免伤，二技能过后小满可打满伤害"
+    },
+    {
+      "key": "姬小满|lane|司空震||BV1oULw6gESn|77",
+      "verdict": "keep",
+      "reason": "司空震视频里解说说对面小满是弱势英雄，这个对线可以随便打"
     },
     {
       "key": "姬小满|lane|孙策||BV1MQU7BHEQT|104",
@@ -647,6 +1102,31 @@
       "reason": "解说说利用射程优势对线可轻松压制同水平射手"
     },
     {
+      "key": "伽罗|late|||BV1nHGN6mEA3|204",
+      "verdict": "drop",
+      "reason": "解说只说伽罗明世隐组合只能拖后期，没有明确说伽罗后期强，属于推断"
+    },
+    {
+      "key": "伽罗|late|||BV1pbsH6FEF1|227",
+      "verdict": "keep",
+      "reason": "解说明确说伽罗是后期大射，没五六件装备推不动"
+    },
+    {
+      "key": "伽罗|late|||BV1SuS5BjEks|178",
+      "verdict": "drop",
+      "reason": "解说整体在说伽罗难玩易被切，只承认大后期空旷地形团战这一狭窄条件下有优势，不是后期强的一般结论"
+    },
+    {
+      "key": "伽罗|late|||BV1V8s162EgF|28",
+      "verdict": "keep",
+      "reason": "专题列举大后期英雄，伽罗排第一，称一技能大招配逐日射程移速逆天，缺点是无自保"
+    },
+    {
+      "key": "伽罗|mid|||BV1SuS5BjEks|173",
+      "verdict": "drop",
+      "reason": "解说讲的是破晓穿透不足打不动带肉战士的输出问题，没有明确说中期这个阶段弱"
+    },
+    {
       "key": "姜子牙|clear|||BV1fRGAzxEXZ|468",
       "verdict": "drop",
       "reason": "这是中期等级领先时的说法，同视频说一级不抢线，理由缺了这个条件"
@@ -655,6 +1135,11 @@
       "key": "姜子牙|clear|||BV1niMR61EqF|29",
       "verdict": "keep",
       "reason": "解说说姜子牙最怕第一波线，对线猫咪墨子没线权只能后手清"
+    },
+    {
+      "key": "姜子牙|clear|||BV1nYiuBEEe8|30",
+      "verdict": "keep",
+      "reason": "解说说姜子牙四级前属于没线权的英雄，需要辅助帮忙拿线权"
     },
     {
       "key": "姜子牙|clear|安琪拉||BV1n48CzUEFP|70",
@@ -687,9 +1172,24 @@
       "reason": "解说明确说面对妲己这类一级清线弱的英雄，姜子牙前期容易打出压制"
     },
     {
+      "key": "姜子牙|late|||BV1fRGAzxEXZ|527",
+      "verdict": "keep",
+      "reason": "解说讲后期伤害时说姜子牙15级后大招脱手，开始质变"
+    },
+    {
+      "key": "姜子牙|late|||BV1V8s162EgF|83",
+      "verdict": "keep",
+      "reason": "专题列举大后期英雄，称姜子牙25级基础数值提升大，后期相当于多一个大剑"
+    },
+    {
       "key": "金蝉|early|||BV1pWTk6GE49|184",
       "verdict": "drop",
       "reason": "只讲一级先清线不打人、二级才能打人的操作，没说整体前期弱"
+    },
+    {
+      "key": "金蝉|lane|西施||BV1FdbbzzEBh|2",
+      "verdict": "keep",
+      "reason": "解说开头明确说金蝉对线西施是克制关系"
     },
     {
       "key": "橘右京|early|||BV17Mp7znEBy|1",
@@ -697,14 +1197,34 @@
       "reason": "解说说橘子前期强度很高，前期爆发和灵活性突出"
     },
     {
+      "key": "橘右京|early|||BV1tpJm6aEz9|12",
+      "verdict": "keep",
+      "reason": "解说明确说打野橘右京前期比较强势，可能来反野"
+    },
+    {
       "key": "橘右京|early|||BV1Y58m6PEEz|0",
       "verdict": "keep",
       "reason": "解说开头直说橘右京前期几乎成神、后期查无此人"
     },
     {
+      "key": "橘右京|late|||BV1tpJm6aEz9|1017",
+      "verdict": "keep",
+      "reason": "解说明确说橘右京到后期比较乏力，比较好打"
+    },
+    {
+      "key": "橘右京|late|||BV1Y58m6PEEz|1",
+      "verdict": "keep",
+      "reason": "视频开头概括橘右京前期强势而后期几乎没有存在感"
+    },
+    {
       "key": "铠|early|||BV17QzPBrEZj|50",
       "verdict": "keep",
       "reason": "解说改口说铠前期比较弱但也不算弱，四级大招稍强，属一般"
+    },
+    {
+      "key": "铠|lane|||BV13qW3zcEpd|132",
+      "verdict": "drop",
+      "reason": "这局铠是打野，说的是去边路二打二能打过，不是对抗路对线强"
     },
     {
       "key": "铠|lane|镜||BV1srnN6GEa8|268",
@@ -715,6 +1235,11 @@
       "key": "铠|lane|盘古||BV1srnN6GEa8|35",
       "verdict": "drop",
       "reason": "讲的是峡谷中遭遇时的克制关系，没有明确指对线期"
+    },
+    {
+      "key": "铠|mid|||BV1y5Yx6eEWW|139",
+      "verdict": "keep",
+      "reason": "解说明确说中期出苍穹后是边路铠最强的时期"
     },
     {
       "key": "空空儿|clear|||BV19YoeYqE4i|902",
@@ -757,14 +1282,59 @@
       "reason": "解说只是比较肉装和输出装狂铁的前期战斗力，不是英雄本身前期强"
     },
     {
+      "key": "狂铁|late|||BV1HEa66NESd|130",
+      "verdict": "keep",
+      "reason": "解说说狂铁出到神装后可以主宰比赛，四件套能一打四"
+    },
+    {
+      "key": "狂铁|mid|||BV1HEa66NESd|126",
+      "verdict": "keep",
+      "reason": "解说说发育正常时狂铁两件套能一打二、三件套能一打三"
+    },
+    {
+      "key": "莱西奥|late|||BV16xCEB8EPz|222",
+      "verdict": "drop",
+      "reason": "解说讲的是后期大招应当拿来位移而非收割的用法，没有明确说莱西奥后期强"
+    },
+    {
+      "key": "莱西奥|late|||BV1Vhpv6EEC9|873",
+      "verdict": "keep",
+      "reason": "解说说自己后期也很强，后期小炮打肉很爽，标题也说后期打肉能力强"
+    },
+    {
       "key": "兰陵王|early|||BV1qpF7zhEaP|123",
       "verdict": "keep",
       "reason": "解说说兰陵王前期数值确实很低，满血脆皮也别想单杀"
     },
     {
+      "key": "兰陵王|lane|||BV1SuS5BjEks|37",
+      "verdict": "keep",
+      "reason": "解说说兰陵王基础数值太低，边路前期对不了线"
+    },
+    {
       "key": "兰陵王|lane|关羽||BV15BtQz4E4b|28",
       "verdict": "keep",
       "reason": "解说明确说关羽做出肉装前打不过兰陵王"
+    },
+    {
+      "key": "兰陵王|lane|蒙恬||BV1WedzBZEfC|90",
+      "verdict": "keep",
+      "reason": "解说转述蒙恬玩家承认蒙恬对线打不过汇流兰陵王"
+    },
+    {
+      "key": "兰陵王|late|||BV1qpF7zhEaP|3",
+      "verdict": "keep",
+      "reason": "解说明确说兰陵王改伤害结构后前期弱后期强，后期数值恐怖"
+    },
+    {
+      "key": "兰陵王|late|||BV1SuS5BjEks|20",
+      "verdict": "keep",
+      "reason": "解说明确说兰陵王早就是后期英雄，依赖装备，刷着刷着就能秒脆皮"
+    },
+    {
+      "key": "兰陵王|mid|||BV1WedzBZEfC|161",
+      "verdict": "keep",
+      "reason": "解说说汇流兰陵王中期反甲出来是这套打法最强势的阶段"
     },
     {
       "key": "老夫子|clear|元歌||BV1Fhtb6XEuK|0",
@@ -802,9 +1372,34 @@
       "reason": "解说明确说没出电刀时老夫子打不过司空震，说法带了条件"
     },
     {
+      "key": "老夫子|late|||BV1rks86pER4|188",
+      "verdict": "keep",
+      "reason": "解说明确说老夫子是带线边路里拖到后期最强的，成型后两人抓都可能被反杀"
+    },
+    {
+      "key": "老夫子|late|||BV1SuS5BjEks|251",
+      "verdict": "keep",
+      "reason": "解说明确说老夫子是带线边路里拖到后期最强的，成型后两人抓都可能被反杀"
+    },
+    {
+      "key": "老夫子|late|||BV1xh5T6KEZc|46",
+      "verdict": "keep",
+      "reason": "专题讲各路后期大王，解说说老夫子CD叠满装备成型后就能大闪开团一敲五"
+    },
+    {
+      "key": "老夫子|mid|||BV1tgbW6RErk|240",
+      "verdict": "keep",
+      "reason": "解说说出电刀后是老夫子第一个强势期，但仅限单挑，团战坦度不够"
+    },
+    {
       "key": "李信|clear|||BV1aB1KBDE5S|160",
       "verdict": "keep",
       "reason": "解说说李信四级前清线很慢，可趁机拿红隼"
+    },
+    {
+      "key": "李信|clear|||BV1qZKN68Enf|406",
+      "verdict": "keep",
+      "reason": "解说泛指李信这个英雄清线和偷塔都很快"
     },
     {
       "key": "李信|early|||BV1aB1KBDE5S|155",
@@ -817,9 +1412,34 @@
       "reason": "解说说四级前李信拿不到资源、四级后才有线权，强弱随等级反转"
     },
     {
+      "key": "李信|lane|||BV1x8L165E6y|238",
+      "verdict": "keep",
+      "reason": "解说说发育路光信靠数值压制绝大部分射手，不怕换血还有回复"
+    },
+    {
+      "key": "李信|late|||BV1x8L165E6y|259",
+      "verdict": "keep",
+      "reason": "解说明确说前期没大优势时李信中后期会陷入劣势，后期弱有前提"
+    },
+    {
+      "key": "李信|mid|||BV1x8L165E6y|259",
+      "verdict": "keep",
+      "reason": "解说说12分钟后胜率急剧下滑，前期没取得大优势时中后期会因推塔和团战输出陷入劣势"
+    },
+    {
       "key": "李元芳|early|||BV1GuojBrEWW|91",
       "verdict": "keep",
       "reason": "解说明确说李元芳一级学二技能能滚，前期出节奏能力很强"
+    },
+    {
+      "key": "李元芳|late|||BV1V8s162EgF|227",
+      "verdict": "keep",
+      "reason": "解说说射手基本都是大后期，但元芳这类大后期反而乏力"
+    },
+    {
+      "key": "廉颇|clear|||BV1qZKN68Enf|174",
+      "verdict": "keep",
+      "reason": "解说明确说廉颇清线速度非常快，对面很难换到血"
     },
     {
       "key": "刘邦|lane|||BV1B8KV6QELS|15",
@@ -842,6 +1462,16 @@
       "reason": "解说明确说刘备前期非常弱势，易被入侵野区"
     },
     {
+      "key": "刘备|early|||BV1LAbz61E4s|36",
+      "verdict": "drop",
+      "reason": "解说是在教前期抓不到人也没关系、先刷经济的打法，没有明确评价刘备前期强弱"
+    },
+    {
+      "key": "刘备|lane|铠||BV1LAbz61E4s|96",
+      "verdict": "keep",
+      "reason": "视频把铠称为刘备天敌，解说说刘备不领先2000经济以上打不过铠"
+    },
+    {
       "key": "刘禅|early|||BV1L3L16tET8|1023",
       "verdict": "keep",
       "reason": "解说明确说刘禅前期比较弱，到中后期才真正强"
@@ -852,9 +1482,24 @@
       "reason": "解说明确说对面是杨玉环这类远程辅助配远程射手时刘禅摸不到人不好打"
     },
     {
+      "key": "刘禅|late|||BV1L3L16tET8|1028",
+      "verdict": "keep",
+      "reason": "解说说刘禅到中后期才是真的强，可以单杀射手法师"
+    },
+    {
+      "key": "刘禅|mid|||BV1L3L16tET8|1028",
+      "verdict": "keep",
+      "reason": "解说说刘禅前期弱，到中后期冷却起来后才真正强"
+    },
+    {
       "key": "卢雅那|lane|||BV1gDxt6AExh|48",
       "verdict": "keep",
       "reason": "解说明确说卢雅那二技能远可无伤消耗，反复消耗对面遭不住"
+    },
+    {
+      "key": "卢雅那|late|||BV1yQxk6ZEVq|142",
+      "verdict": "keep",
+      "reason": "解说说卢雅那后期打肉速度仅次于鲁班，伤害可观但生存一般"
     },
     {
       "key": "鲁班大师|clear|||BV1TPW86xEem|22",
@@ -862,9 +1507,19 @@
       "reason": "解说明确说鲁班大师一级抢线和打状态能力都很强"
     },
     {
+      "key": "鲁班大师|clear|||BV1xbfYBUEzB|54",
+      "verdict": "keep",
+      "reason": "解说说大师帮中路抢线时一技能加五秒一次强普，抢线速度非常快"
+    },
+    {
       "key": "鲁班大师|early|||BV1TPW86xEem|68",
       "verdict": "keep",
       "reason": "解说明确说前期鲁班大师伤害是所有辅助中最高的"
+    },
+    {
+      "key": "鲁班大师|early|||BV1ZY436YEBw|191",
+      "verdict": "keep",
+      "reason": "解说说大师前期1A伤害非常高，对不强势的对手要重拳出击"
     },
     {
       "key": "鲁班大师|lane|盾山||BV12paU6aEQM|154",
@@ -877,6 +1532,16 @@
       "reason": "讲的是组合整体强度和四保一，没有提线上对线强弱"
     },
     {
+      "key": "鲁班七号|lane|马可波罗||BV1ejEe6NEft|22",
+      "verdict": "keep",
+      "reason": "解说明确说鲁班一级很强，可以压着马可波罗打"
+    },
+    {
+      "key": "鲁班七号|mid|||BV1FF8s6LE21|119",
+      "verdict": "keep",
+      "reason": "解说明确说鲁班的强势期在第二件核心装备出来后，属于中期"
+    },
+    {
       "key": "露娜|early|||BV1esxK66EtY|947",
       "verdict": "keep",
       "reason": "解说明确说露娜是典型的前期谁都能反野的英雄"
@@ -885,6 +1550,51 @@
       "key": "露娜|early|||BV1KpsG6VEBv|35",
       "verdict": "keep",
       "reason": "解说把露娜列入四级前非常弱势的打野"
+    },
+    {
+      "key": "吕布|clear|||BV1kkB8BSEc2|243",
+      "verdict": "keep",
+      "reason": "解说明确说吕布一大弱点是带线能力不足、清线比较慢"
+    },
+    {
+      "key": "吕布|lane|||BV13eL96CEGN|26",
+      "verdict": "drop",
+      "reason": "解说先说遇位移英雄坐牢，随即又说稳对线基本没英雄能彻底压制他，方向不明确"
+    },
+    {
+      "key": "吕布|lane|狂铁||BV1kkB8BSEc2|101",
+      "verdict": "keep",
+      "reason": "解说说正常到四级后狂铁完全不是吕布对手，因其大招护盾对吕布无用"
+    },
+    {
+      "key": "吕布|lane|司空震||BV1pz846xEDm|114",
+      "verdict": "keep",
+      "reason": "解说说开局吕布对司空震小劣但能扛住"
+    },
+    {
+      "key": "吕布|late|||BV1kkB8BSEc2|9",
+      "verdict": "drop",
+      "reason": "解说说吕布现在很弱，后期一打五是假设稍微加强后会超标的情况，不是当前后期强"
+    },
+    {
+      "key": "吕布|late|||BV1sUTbzZEVf|382",
+      "verdict": "keep",
+      "reason": "解说明确称对面吕布是大后期英雄，所以着急的是对面"
+    },
+    {
+      "key": "吕布|late|||BV1V8s162EgF|108",
+      "verdict": "keep",
+      "reason": "专题把吕布列为大后期英雄，称其真伤含金量无需多言"
+    },
+    {
+      "key": "马超|early|||BV1MLyVz1EpG|60",
+      "verdict": "keep",
+      "reason": "解说说马超前期没伤害打不了收割，所以前期要刷钱"
+    },
+    {
+      "key": "马超|mid|||BV1MLyVz1EpG|76",
+      "verdict": "keep",
+      "reason": "解说说中期保护机制消失后马超有装备等级和双Buff，伤害不低收割能力强"
     },
     {
       "key": "马可波罗|clear|||BV13RKJ6fEjH|114",
@@ -902,14 +1612,39 @@
       "reason": "解说在阵容分析中明确说马可波罗前期弱势"
     },
     {
+      "key": "马可波罗|early|||BV17tLG6qE5P|30",
+      "verdict": "keep",
+      "reason": "解说分析阵容时直接说马可前期太弱，所以发育路处于劣势"
+    },
+    {
+      "key": "马可波罗|early|||BV1o9VZ6bEyz|114",
+      "verdict": "keep",
+      "reason": "解说称马可波罗原本前期就很弱，上前清线会被打掉状态"
+    },
+    {
       "key": "马可波罗|early|||BV1Vy8n6ZEgr|244",
       "verdict": "keep",
       "reason": "解说说马可是坐牢射手，前期基本不出节奏只需抗压"
     },
     {
+      "key": "马可波罗|lane|||BV14GW36TES7|41",
+      "verdict": "keep",
+      "reason": "解说说带肉铭文的马可打正常铭文射手有天然优势，一级一对一可以直接打，前提已写在理由里"
+    },
+    {
       "key": "马可波罗|lane|||BV19ssp6DEsG|359",
       "verdict": "keep",
       "reason": "解说明确说马可一级很弱，大多会放弃抢线去刷野或塔下等线"
+    },
+    {
+      "key": "马可波罗|late|||BV1kkB8BSEc2|9",
+      "verdict": "drop",
+      "reason": "解说说马可现在很弱，后期一打五是假设稍微加强后会超标的情况，不是当前后期强"
+    },
+    {
+      "key": "马可波罗|late|||BV1V8s162EgF|227",
+      "verdict": "keep",
+      "reason": "字幕“马克”即马可波罗，解说说这类射手大后期反而乏力"
     },
     {
       "key": "蒙恬|early|||BV1o53m6tEXs|231",
@@ -922,6 +1657,16 @@
       "reason": "解说说抢完线要利用蒙恬前期强度把优势辐射给队友"
     },
     {
+      "key": "蒙恬|early|||BV1x8L165E6y|44",
+      "verdict": "keep",
+      "reason": "解说推荐蒙恬为前期就能发力的对抗路，天然线优能配合打野滚雪球"
+    },
+    {
+      "key": "蒙恬|early|白起||BV1xY1jz9EXS|94",
+      "verdict": "drop",
+      "reason": "解说是比较蒙恬和白起作为对抗夏侯惇的备选，并非两者对线，对手写错"
+    },
+    {
       "key": "蒙恬|lane|||BV1f6Lp6MEBa|27",
       "verdict": "keep",
       "reason": "解说说蒙恬是线霸，基本对线都能拿到优势"
@@ -930,6 +1675,16 @@
       "key": "蒙恬|lane|芈月||BV1LWtRzYEE8|153",
       "verdict": "keep",
       "reason": "解说明确说蒙恬克芈月，凭前期强势四级前能压住芈月"
+    },
+    {
+      "key": "蒙恬|late|||BV1x8L165E6y|51",
+      "verdict": "keep",
+      "reason": "解说明确说蒙恬后期确实比较疲软，要靠前期滚雪球"
+    },
+    {
+      "key": "蒙恬|mid|||BV1f6Lp6MEBa|171",
+      "verdict": "keep",
+      "reason": "解说说蒙恬本来就是前中期发力带节奏的英雄，要靠前中期强度终结比赛"
     },
     {
       "key": "蒙犽|clear|||BV1t5sd6iEY5|382",
@@ -952,14 +1707,39 @@
       "reason": "解说说新版被动回血加塔下血包，赖线能力极强"
     },
     {
+      "key": "蒙犽|mid|||BV1yQxk6ZEVq|333",
+      "verdict": "keep",
+      "reason": "解说顺带点评蒙犽，明确说其前中期真的很弱"
+    },
+    {
+      "key": "梦奇|early|||BV1QcFkzQEkZ|0",
+      "verdict": "keep",
+      "reason": "解说称梦奇前期是公认的下水道英雄，前期弱势"
+    },
+    {
+      "key": "梦奇|late|||BV1QcFkzQEkZ|55",
+      "verdict": "keep",
+      "reason": "解说说梦奇发育起来很强，前期隐忍是为了后期的屠杀"
+    },
+    {
       "key": "米莱狄|clear|||BV1oLn8zjE9E|79",
       "verdict": "drop",
       "reason": "只是说这一局米莱狄机器人没了时清线慢，属于特定条件，不是一般结论"
     },
     {
+      "key": "米莱狄|lane|||BV13qohBmEUn|5",
+      "verdict": "keep",
+      "reason": "解说说米莱狄单体爆发很高，对线到四级就能直接秒对面法师"
+    },
+    {
       "key": "米莱狄|lane|嫦娥||BV1cZJU64Enh|2",
       "verdict": "keep",
       "reason": "解说明确说嫦娥打米莱狄很难打，米莱狄对线很恶心"
+    },
+    {
+      "key": "芈月|early|||BV1SuS5BjEks|328",
+      "verdict": "keep",
+      "reason": "解说直接称芈月为前期大王，属前期强的一般评价"
     },
     {
       "key": "芈月|lane|||BV1C4uBzDErx|106",
@@ -982,9 +1762,29 @@
       "reason": "解说明确说线上1V1对线影芈月有优势"
     },
     {
+      "key": "芈月|late|||BV1qp5S6rE88|649",
+      "verdict": "keep",
+      "reason": "解说说芈月中后期装备成型后单带推进能力非常强"
+    },
+    {
+      "key": "芈月|late|||BV1SuS5BjEks|331",
+      "verdict": "keep",
+      "reason": "解说说芈月后期胜率低，原因是几乎没有团战切入能力、带线只能保证单挑"
+    },
+    {
+      "key": "芈月|mid|||BV1qp5S6rE88|649",
+      "verdict": "keep",
+      "reason": "解说说芈月中后期装备成型后单带推进能力非常强"
+    },
+    {
       "key": "墨子|clear|||BV1cLoMBeEx2|38",
       "verdict": "keep",
       "reason": "解说明确说墨子是前期清线比较慢的英雄"
+    },
+    {
+      "key": "墨子|lane|||BV12rKz6uEsQ|261",
+      "verdict": "drop",
+      "reason": "所讲是圣杯后进入强势期的推进消耗阶段，不是对线期的线上强弱"
     },
     {
       "key": "哪吒|early|||BV1is5B66EoB|249",
@@ -992,9 +1792,39 @@
       "reason": "解说说哪吒前期确实有点弱，要等大红刀加布甲鞋才强势"
     },
     {
+      "key": "哪吒|early|||BV1SuS5BjEks|140",
+      "verdict": "keep",
+      "reason": "解说明确说哪吒前期这么弱，很难撑到后期"
+    },
+    {
       "key": "哪吒|lane|||BV1iu9iBhECn|188",
       "verdict": "keep",
       "reason": "解说说哪吒前期对线单挑很强，除少数克制英雄外都能稳压"
+    },
+    {
+      "key": "哪吒|late|||BV1rks86pER4|100",
+      "verdict": "keep",
+      "reason": "解说说哪吒大招带免伤难被秒，拖到后期开大能同时牵制多人，属后期强"
+    },
+    {
+      "key": "哪吒|late|||BV1SuS5BjEks|135",
+      "verdict": "drop",
+      "reason": "解说是在反驳哪吒后期强的观感，只在对面大核已死时能游龙，并强调他本质是哭墙英雄"
+    },
+    {
+      "key": "哪吒|late|||BV1V8s162EgF|126",
+      "verdict": "keep",
+      "reason": "专题明确称哪吒是大后期最强边路之一，重伤、常驻免伤、身板硬"
+    },
+    {
+      "key": "哪吒|late|||BV1xh5T6KEZc|65",
+      "verdict": "keep",
+      "reason": "解说说从来没人质疑哪吒的后期强度，并与其他对抗路拉开差距"
+    },
+    {
+      "key": "哪吒|mid|||BV1is5B66EoB|220",
+      "verdict": "keep",
+      "reason": "解说说打野哪吒刷出大红刀加布甲鞋后进入强势期，前期偏弱"
     },
     {
       "key": "娜可露露|early|||BV1KpsG6VEBv|35",
@@ -1012,6 +1842,11 @@
       "reason": "解说明确说牛魔打野强势点是前期可以无限打架"
     },
     {
+      "key": "牛魔|lane|||BV18ZMn6YE5M|44",
+      "verdict": "keep",
+      "reason": "解说明确说牛魔对线比较弱，发育路打不过对面双人抢线"
+    },
+    {
       "key": "牛魔|lane|||BV1LTTTz7E3T|180",
       "verdict": "keep",
       "reason": "解说说前期被动给高双抗，对线有队友时可大胆换血压制对面"
@@ -1022,9 +1857,54 @@
       "reason": "解说明确说女娲一级清线非常难受"
     },
     {
+      "key": "女娲|clear|||BV1SuS5BjEks|67",
+      "verdict": "keep",
+      "reason": "解说明确说女娲清线很慢"
+    },
+    {
       "key": "女娲|early|||BV1sLyaztErJ|494",
       "verdict": "keep",
       "reason": "解说明确说一级女娲偏弱，要保发育，二三级后再游走"
+    },
+    {
+      "key": "女娲|early|||BV1SuS5BjEks|64",
+      "verdict": "keep",
+      "reason": "解说明确说女娲前期强度不高，靠传送保证发育"
+    },
+    {
+      "key": "女娲|early|||BV1wbsY6fEnM|4",
+      "verdict": "keep",
+      "reason": "解说明确说玩女娲最重要的是前期弱势期的过渡"
+    },
+    {
+      "key": "女娲|late|||BV1noU3B9EZ7|611",
+      "verdict": "keep",
+      "reason": "解说明确说玩女娲越往后期拖越强势，三件套CD起来后发力"
+    },
+    {
+      "key": "女娲|late|||BV1sLyaztErJ|514",
+      "verdict": "keep",
+      "reason": "解说说女娲是中后期英雄，大后期只要活着就有很高输出"
+    },
+    {
+      "key": "女娲|late|||BV1SuS5BjEks|50",
+      "verdict": "keep",
+      "reason": "解说说女娲后期能力有目共睹，装备成型后能越过前排一套秒后排"
+    },
+    {
+      "key": "女娲|late|||BV1V8s162EgF|58",
+      "verdict": "keep",
+      "reason": "专题称女娲是大后期代表英雄，能创造地形、对脆射有恐怖压制力"
+    },
+    {
+      "key": "女娲|mid|||BV1sLyaztErJ|291",
+      "verdict": "keep",
+      "reason": "解说明确说到了中期女娲进入真正的强势期，可频繁找人打"
+    },
+    {
+      "key": "盘古|early|||BV1GMLX6kEJp|342",
+      "verdict": "drop",
+      "reason": "只是对局中随口感叹，看不出是哪方的盘古，也没有说明原因，提炼理由与字幕对不上"
     },
     {
       "key": "盘古|lane|||BV1oTzyYWEgi|44",
@@ -1032,9 +1912,24 @@
       "reason": "解说说边路盘古数值高，没有对抗路前期打得过"
     },
     {
+      "key": "裴擒虎|early|||BV19vLv6FEmF|109",
+      "verdict": "keep",
+      "reason": "解说说前期老虎（裴擒虎）是无敌的"
+    },
+    {
+      "key": "裴擒虎|early|||BV1pz846xEDm|122",
+      "verdict": "keep",
+      "reason": "解说说老虎（裴擒虎）前期强势、有概率进野区"
+    },
+    {
       "key": "裴擒虎|early|||BV1SmTJ64EsR|284",
       "verdict": "keep",
       "reason": "解说说老虎主打前期节奏压制，克制前期弱的英雄"
+    },
+    {
+      "key": "裴擒虎|early|||BV1x8L165E6y|126",
+      "verdict": "keep",
+      "reason": "专题讲前期英雄，解说说裴擒虎是野区入侵代名词，前期强度体现在野区作战"
     },
     {
       "key": "桑启|clear|||BV185ED66E8M|17",
@@ -1045,6 +1940,11 @@
       "key": "桑启|duo||孙尚香|BV1J7Wr6LEJg|44",
       "verdict": "keep",
       "reason": "解说明确说孙尚香配桑启前期伤害高，对线有非常大的优势"
+    },
+    {
+      "key": "桑启|early|||BV1q3uY6jEPo|141",
+      "verdict": "keep",
+      "reason": "解说明确说桑启的前期优势有一部分来自续航，方向和原因都对得上"
     },
     {
       "key": "桑启|lane|||BV1Vy8n6ZEgr|64",
@@ -1070,6 +1970,31 @@
       "key": "少司缘|early|||BV1PGGx65Eq4|153",
       "verdict": "keep",
       "reason": "解说明确说少司缘一级非常强势，可配合强势中野进对面野区"
+    },
+    {
+      "key": "少司缘|late|||BV1PGGx65Eq4|92",
+      "verdict": "keep",
+      "reason": "解说说少司缘大招伤害随赚到的金币变高，越打越强没有上限"
+    },
+    {
+      "key": "沈梦溪|clear|||BV1hWiLBUELL|17",
+      "verdict": "keep",
+      "reason": "解说称清线能力是沈梦溪引以为傲的长处"
+    },
+    {
+      "key": "沈梦溪|early|||BV1x8L165E6y|205",
+      "verdict": "keep",
+      "reason": "解说说沈梦溪前期有一定战斗力但太吃CD和等级，发力期拖后，属一般"
+    },
+    {
+      "key": "沈梦溪|lane|嫦娥||BV1hWiLBUELL|15",
+      "verdict": "keep",
+      "reason": "解说说对线嫦娥有点难打，嫦娥四级后回血免伤克制沈梦溪的消耗"
+    },
+    {
+      "key": "沈梦溪|late|||BV114Gi6CEqQ|108",
+      "verdict": "drop",
+      "reason": "后期乏力是讲第四件为何出虚无的出装理由，后文又说六神装伤害爆炸"
     },
     {
       "key": "守约|early|||BV15nu26mECq|83",
@@ -1127,6 +2052,51 @@
       "reason": "解说明确说元歌无论前期对线还是中期都被司空震拿捏"
     },
     {
+      "key": "司空震|late|||BV1V8s162EgF|99",
+      "verdict": "keep",
+      "reason": "专题把司空震列为大后期英雄，称对面双边或多坦克时压制力恐怖、拉扯强"
+    },
+    {
+      "key": "司空震|mid|||BV1tGGC6TECd|21",
+      "verdict": "keep",
+      "reason": "解说概括传送司空震中期6分钟接管红区后能一打多，是一般性阶段判断"
+    },
+    {
+      "key": "司马懿|early|||BV1DWbwz1EZW|503",
+      "verdict": "keep",
+      "reason": "解说说司马懿这类打野前期出不了节奏，只能老实发育，属前期弱"
+    },
+    {
+      "key": "司马懿|late|||BV1CfKw6AEm4|329",
+      "verdict": "keep",
+      "reason": "解说说拖到后期对面魔女做出来后司马懿基本没战斗力"
+    },
+    {
+      "key": "司马懿|late|||BV1fFzRBEEC6|421",
+      "verdict": "keep",
+      "reason": "解说说到了后期司马懿很难再打出中期那样的伤害"
+    },
+    {
+      "key": "司马懿|late|||BV1rks86pER4|59",
+      "verdict": "keep",
+      "reason": "解说承认后期难打战士但指出刺客切后排，明确说后期一技能进场非常优秀、没人拦得住"
+    },
+    {
+      "key": "司马懿|late|||BV1SuS5BjEks|204",
+      "verdict": "keep",
+      "reason": "解说反驳司马懿很弱的看法，明确说到了后期一技能进场手段优秀，砍到C位前没人拦得住"
+    },
+    {
+      "key": "司马懿|mid|||BV1fFzRBEEC6|419",
+      "verdict": "keep",
+      "reason": "解说明确说中期是司马懿的强势期，要好好发挥"
+    },
+    {
+      "key": "苏烈|clear|||BV1vbaL6nEgB|21",
+      "verdict": "keep",
+      "reason": "解说明确说苏烈一级清线能力比较差，不适合发育路开"
+    },
+    {
       "key": "苏烈|early|||BV1SmTJ64EsR|297",
       "verdict": "keep",
       "reason": "解说把苏烈列为前期强势的辅助"
@@ -1162,6 +2132,26 @@
       "reason": "这句是中期一次交战时说的，看不出是在讲发育路对线强弱"
     },
     {
+      "key": "孙膑|late|||BV13RKJ6fEjH|417",
+      "verdict": "keep",
+      "reason": "解说说只要前期节奏不崩，中后期就是孙膑发挥的阶段"
+    },
+    {
+      "key": "孙膑|late|||BV1EF6DY7E7Z|1113",
+      "verdict": "keep",
+      "reason": "解说明确称孙膑后期是最强的辅助，容易翻盘"
+    },
+    {
+      "key": "孙膑|late|||BV1JDpQ6zEv2|316",
+      "verdict": "keep",
+      "reason": "解说点评对面阵容时明确把孙膑归为后期英雄"
+    },
+    {
+      "key": "孙膑|mid|||BV13RKJ6fEjH|417",
+      "verdict": "keep",
+      "reason": "解说说只要前期节奏不崩，中后期就是孙膑发挥的阶段"
+    },
+    {
       "key": "孙策|clear|||BV13exk63Eie|313",
       "verdict": "keep",
       "reason": "解说明确说孙策清线能力很快，能快速抢线游走"
@@ -1177,6 +2167,21 @@
       "reason": "解说说孙策是典型前期对线强的英雄，一打二不怕"
     },
     {
+      "key": "孙策|late|||BV13exk63Eie|399",
+      "verdict": "keep",
+      "reason": "解说说孙策主要打前中期，到后期就不太好发力"
+    },
+    {
+      "key": "孙策|mid|||BV13exk63Eie|352",
+      "verdict": "keep",
+      "reason": "解说明确说孙策是典型的前中期英雄"
+    },
+    {
+      "key": "孙权|clear|||BV1qJEb6oES4|15",
+      "verdict": "keep",
+      "reason": "解说明确说孙权不管清线还是刷野都非常慢"
+    },
+    {
       "key": "孙权|early|||BV1JDpQ6zEv2|62",
       "verdict": "drop",
       "reason": "解说讲孙权总缩塔下难以被抓，没有说他前期弱"
@@ -1185,6 +2190,11 @@
       "key": "孙权|lane|||BV1t9Eq6iE1g|38",
       "verdict": "keep",
       "reason": "解说说一级孙权靠被动减伤，1V1对线几乎所有射手都能五五开"
+    },
+    {
+      "key": "孙尚香|duo||少司缘|BV1pQRTBAEUE|77",
+      "verdict": "drop",
+      "reason": "解说只是说这局二级时孙尚香少司缘强于戈娅元流，是针对具体对手的比较"
     },
     {
       "key": "孙尚香|duo||太乙真人|BV1nHGN6mEA3|30",
@@ -1237,9 +2247,39 @@
       "reason": "解说明确说四级后打不过李信、数值远比不过，说法带了四级后的条件"
     },
     {
+      "key": "孙尚香|late|||BV1nHGN6mEA3|19",
+      "verdict": "keep",
+      "reason": "解说直接把孙尚香定位为后期大核，属于明确的后期强说法"
+    },
+    {
+      "key": "孙尚香|late|||BV1PYhvziEqg|51",
+      "verdict": "keep",
+      "reason": "解说明确说孙尚香强度曲线是前期强、中期疲软、后期再次强势"
+    },
+    {
+      "key": "孙尚香|mid|||BV1PYhvziEqg|48",
+      "verdict": "keep",
+      "reason": "解说明确说孙尚香中期处于疲软阶段"
+    },
+    {
+      "key": "太乙真人|mid|||BV1CkZgB2Exe|965",
+      "verdict": "keep",
+      "reason": "解说说太乙有三件套才有秒人能力，没三件套秒不了人"
+    },
+    {
       "key": "王维|clear|||BV15saw62E5X|496",
       "verdict": "keep",
       "reason": "解说明确说王维前期清线能力弱一档，要等一技能冷却"
+    },
+    {
+      "key": "王维|early|||BV17Nhy6iEa2|31",
+      "verdict": "keep",
+      "reason": "解说说王维一开始实在太弱，需要出点肉过渡"
+    },
+    {
+      "key": "王维|lane|太乙真人||BV1p5pv6cEgw|0",
+      "verdict": "keep",
+      "reason": "解说说太乙对王维至少九一开，王维对线太乙明显吃亏"
     },
     {
       "key": "王昭君|clear|||BV1fRGAzxEXZ|380",
@@ -1252,14 +2292,29 @@
       "reason": "只是讲一级学二技能的连招技巧能拿一血，没有评价对线强弱"
     },
     {
+      "key": "王昭君|mid|||BV1Q2Ks6zETE|16",
+      "verdict": "keep",
+      "reason": "解说说王昭君不吃经济有伤害，配张良四级就可以开始发力"
+    },
+    {
       "key": "武则天|early|||BV1GhNY6fEnH|0",
       "verdict": "keep",
       "reason": "解说明确说武则天基础数值高，前期就拥有高伤害"
     },
     {
+      "key": "武则天|early|||BV1GpEm6BE5X|23",
+      "verdict": "keep",
+      "reason": "解说明确说武则天前期很强势，一二技能CD短"
+    },
+    {
       "key": "西施|clear|||BV15nu26mECq|575",
       "verdict": "drop",
       "reason": "是后期守高地时的局内感叹，不是对线期清线抢线的一般判断"
+    },
+    {
+      "key": "西施|clear|||BV1E7jt6pEo3|20",
+      "verdict": "keep",
+      "reason": "解说直接说西施清线能力很弱，四级后不必抢中线"
     },
     {
       "key": "西施|lane|||BV1uEY1zCEA3|623",
@@ -1282,6 +2337,11 @@
       "reason": "解说说对司空震一级根本拿不到线权"
     },
     {
+      "key": "夏洛特|lane|||BV14n1yziEDs|1",
+      "verdict": "drop",
+      "reason": "方向相反，解说是说暗信四级后夏洛特怎么打都打不过，夏洛特是弱势一方"
+    },
+    {
       "key": "夏洛特|lane|貂蝉||BV1C4uBzDErx|303",
       "verdict": "keep",
       "reason": "解说说打貂蝉和打马超一样比较简单"
@@ -1300,6 +2360,21 @@
       "key": "夏洛特|lane|芈月||BV1C4uBzDErx|135",
       "verdict": "keep",
       "reason": "解说说二技能有回复可大胆和芈月换血，不怕芈月"
+    },
+    {
+      "key": "夏洛特|late|||BV1e3411Z73h|251",
+      "verdict": "keep",
+      "reason": "解说明确说夏洛特中后期单带能力很强，中后期可同时算后期"
+    },
+    {
+      "key": "夏洛特|mid|||BV1C4uBzDErx|52",
+      "verdict": "keep",
+      "reason": "解说说出完黑切（第三四件装备）强势期就到来，属于中期发力"
+    },
+    {
+      "key": "夏洛特|mid|||BV1e3411Z73h|251",
+      "verdict": "keep",
+      "reason": "解说明确说夏洛特中后期单带能力很强，中后期可同时算中期"
     },
     {
       "key": "项羽|clear|||BV14WHN6mEU3|118",
@@ -1322,14 +2397,34 @@
       "reason": "讲的是辅助项羽不适合跟射手连体，不是项羽一般的对线强弱"
     },
     {
+      "key": "项羽|lane|曹操||BV1qxW86gEgQ|143",
+      "verdict": "keep",
+      "reason": "解说说项羽打曹操六四开，对线可以打得过"
+    },
+    {
+      "key": "小乔|clear||大乔|BV1rmArzGEp3|25",
+      "verdict": "keep",
+      "reason": "解说明确说大乔小乔双桥组合一级抢线速度非常快"
+    },
+    {
       "key": "小乔|clear|大乔||BV1K2546oEb3|23",
       "verdict": "keep",
       "reason": "解说明确说小乔前期打大乔线权绝对拿得到，两个一技能清一波线"
     },
     {
+      "key": "小乔|clear|西施||BV1oULw6gESn|87",
+      "verdict": "keep",
+      "reason": "解说明确说正常情况下小乔的支援清线比西施快，对手和方向都对得上"
+    },
+    {
       "key": "小乔|early|||BV18hTe6vEq7|39",
       "verdict": "keep",
       "reason": "解说一般性地说小乔前期斩杀线高，几乎没人能从她手上抢资源"
+    },
+    {
+      "key": "小乔|early|||BV1dAn96aErS|28",
+      "verdict": "keep",
+      "reason": "解说明确说小乔一级非常强势，过线优先用技能打人"
     },
     {
       "key": "小乔|lane|||BV1FroXBsEgU|2",
@@ -1352,9 +2447,19 @@
       "reason": "解说说弈星对线小乔不好打，反向即小乔对弈星占优，方向一致"
     },
     {
+      "key": "小乔|late|||BV1JDpQ6zEv2|317",
+      "verdict": "keep",
+      "reason": "解说点评对面阵容时明确说小乔也是后期英雄"
+    },
+    {
       "key": "心魔六耳|early|||BV17cNs67E83|21",
       "verdict": "keep",
       "reason": "解说明确说六耳数值高、吃暴击加成，所以前中期十分强势"
+    },
+    {
+      "key": "心魔六耳|early|||BV1C9NA6hEF6|6",
+      "verdict": "keep",
+      "reason": "解说称六耳开局强度超标，前期太过完美，靠前期强度打开局面"
     },
     {
       "key": "心魔六耳|early|||BV1nqgv6cEpm|672",
@@ -1367,6 +2472,31 @@
       "reason": "解说说出装偏暴力容错低，前期偏发育不打死架，出到装备才是强势期"
     },
     {
+      "key": "心魔六耳|late|||BV17cNs67E83|24",
+      "verdict": "keep",
+      "reason": "解说明确说六耳身板脆怕爆发，因此后期相对乏力"
+    },
+    {
+      "key": "心魔六耳|late|||BV1C9NA6hEF6|83",
+      "verdict": "keep",
+      "reason": "解说说六耳一到后期就露出短板，大招成刮痧且进场没退路"
+    },
+    {
+      "key": "心魔六耳|late|||BV1nqgv6cEpm|677",
+      "verdict": "keep",
+      "reason": "解说明确说六耳打到中后期也很有强度，中后期可同时算后期"
+    },
+    {
+      "key": "心魔六耳|mid|||BV17cNs67E83|21",
+      "verdict": "keep",
+      "reason": "解说明确说六耳数值高吃暴击，所以前中期十分强势"
+    },
+    {
+      "key": "心魔六耳|mid|||BV1nqgv6cEpm|677",
+      "verdict": "keep",
+      "reason": "解说明确说六耳从一级就有强度，打到中后期也很有强度"
+    },
+    {
       "key": "玄策|early|||BV1JDpQ6zEv2|3",
       "verdict": "keep",
       "reason": "解说说玄策前期抓人能力超强，前期中小团战非常强"
@@ -1375,6 +2505,21 @@
       "key": "雅典娜|lane|哪吒||BV1DKWi67E98|0",
       "verdict": "keep",
       "reason": "解说开头直说雅典娜在对抗路不好打哪吒"
+    },
+    {
+      "key": "雅典娜|late|||BV1V8s162EgF|147",
+      "verdict": "keep",
+      "reason": "专题把雅典娜列为大后期英雄，称度过对线期后全程强势、能砍死大前排、压制脆皮"
+    },
+    {
+      "key": "雅典娜|mid|||BV1sUTbzZEVf|380",
+      "verdict": "keep",
+      "reason": "解说明确说雅典娜是前中期英雄"
+    },
+    {
+      "key": "亚连|lane|||BV1R8Ly6sEbJ|67",
+      "verdict": "keep",
+      "reason": "解说明确说亚连对线能力很强，贴脸型对手随便打，只怕手长消耗"
     },
     {
       "key": "亚连|lane|曹操||BV1SDVf6JE8W|21",
@@ -1407,9 +2552,19 @@
       "reason": "解说说亚连克制杨戬，二级强度碾压对面"
     },
     {
+      "key": "亚瑟|clear|||BV1NQwuz4EHb|60",
+      "verdict": "keep",
+      "reason": "解说明确说亚瑟抢二级线的速度很快"
+    },
+    {
       "key": "亚瑟|clear|||BV1VcxA68E7x|88",
       "verdict": "keep",
       "reason": "解说说带全肉铭文时红莲出来前清线很慢且没有线权"
+    },
+    {
+      "key": "亚瑟|early|||BV1NQwuz4EHb|57",
+      "verdict": "drop",
+      "reason": "解说虽称一级强度高，但又说对面边路强度总比亚瑟高一档，视频定位为弱势英雄，方向不清"
     },
     {
       "key": "亚瑟|lane|吕布||BV1oixz63EdR|96",
@@ -1425,6 +2580,11 @@
       "key": "亚瑟|lane|哪吒||BV1VcxA68E7x|467",
       "verdict": "keep",
       "reason": "解说明确说哪吒打不过亚瑟，碰到哪吒选亚瑟随便打"
+    },
+    {
+      "key": "亚瑟|mid|||BV1NQwuz4EHb|324",
+      "verdict": "drop",
+      "reason": "解说说中期也不算强，只是相对自身变强，且限定在低分段对面给发育机会"
     },
     {
       "key": "杨戬|early|||BV1TgCtBaEJS|261",
@@ -1447,6 +2607,11 @@
       "reason": "解说把清线快列为辅助玉环的第一个优势"
     },
     {
+      "key": "杨玉环|clear|||BV1Ks4m61EpU|52",
+      "verdict": "drop",
+      "reason": "解说只说不打人时清线比对面小乔快一点，是对具体对手的比较，不能写成一般结论"
+    },
+    {
       "key": "杨玉环|clear|||BV1zhXYBRE6j|231",
       "verdict": "keep",
       "reason": "解说说玉环强势点在于清线刷野能力"
@@ -1465,6 +2630,36 @@
       "key": "杨玉环|early|||BV1zhXYBRE6j|225",
       "verdict": "keep",
       "reason": "解说说玉环单体和控制弱，前期不要有杀心，需度过弱势期"
+    },
+    {
+      "key": "杨玉环|early|小乔||BV1Ks4m61EpU|216",
+      "verdict": "drop",
+      "reason": "解说只说前面节奏没小乔好，讲的是本局节奏，不是对线强弱"
+    },
+    {
+      "key": "杨玉环|lane|小乔||BV1rmArzGEp3|121",
+      "verdict": "drop",
+      "reason": "解说只是提醒杨玉环打小乔要谨慎、别被控，属打法提醒而非明确对线强弱"
+    },
+    {
+      "key": "杨玉环|late|||BV1Ks4m61EpU|218",
+      "verdict": "keep",
+      "reason": "解说明确说杨玉环是后期发力的英雄"
+    },
+    {
+      "key": "杨玉环|late|||BV1zhXYBRE6j|229",
+      "verdict": "keep",
+      "reason": "解说说杨玉环前期单挑弱，发育到中后期才是发力期"
+    },
+    {
+      "key": "杨玉环|mid|||BV1Ks4m61EpU|220",
+      "verdict": "drop",
+      "reason": "解说只说中期克小乔，是针对具体对手的说法，不能写成不带对手的中期强"
+    },
+    {
+      "key": "杨玉环|mid|||BV1zhXYBRE6j|229",
+      "verdict": "keep",
+      "reason": "解说说杨玉环前期单挑弱，发育到中后期才是发力期"
     },
     {
       "key": "曜|lane|阿古朵||BV1c2gD6gEYZ|17",
@@ -1497,14 +2692,29 @@
       "reason": "解说说中路弈星抢线比嫦娥慢，需要辅助帮忙抢线"
     },
     {
+      "key": "弈星|early|||BV17tLG6qE5P|138",
+      "verdict": "keep",
+      "reason": "解说称弈星是弱势英雄，前期只有连体打野才玩得舒服"
+    },
+    {
       "key": "弈星|lane|小乔||BV1KFQzB7Exp|18",
       "verdict": "keep",
       "reason": "解说明确说一般来说弈星对线小乔不好打，因小乔手长伤害高"
     },
     {
+      "key": "弈星|late|||BV1KFQzB7Exp|1134",
+      "verdict": "keep",
+      "reason": "解说明确说比赛拖得越往后弈星越强，但队友阵容可能越差"
+    },
+    {
       "key": "嬴政|clear|||BV1wDdnBNE5t|835",
       "verdict": "keep",
       "reason": "解说讲压塔时明确说嬴政抢线抢得快，对面兵线先没"
+    },
+    {
+      "key": "嬴政|early|||BV14fei6MEyh|68",
+      "verdict": "keep",
+      "reason": "解说说嬴政前期强势只有一级，对面升二后就到了弱势期"
     },
     {
       "key": "嬴政|early|||BV1TUrxYhEXG|26",
@@ -1517,9 +2727,19 @@
       "reason": "解说明确说嬴政就是前期强的英雄，前期要多打架"
     },
     {
+      "key": "嬴政|lane|||BV14fei6MEyh|50",
+      "verdict": "drop",
+      "reason": "解说主旨是嬴政只有一级强，对面升二后即进入弱势期，不能概括为对线强"
+    },
+    {
       "key": "嬴政|lane|王昭君||BV1TUrxYhEXG|105",
       "verdict": "keep",
       "reason": "解说明确说遇到没线权的英雄如王昭君时嬴政不强，只能打消耗守野区"
+    },
+    {
+      "key": "嬴政|late|||BV1TUrxYhEXG|26",
+      "verdict": "keep",
+      "reason": "解说称这套嬴政从前期一直强到大后期"
     },
     {
       "key": "影|clear|||BV1rKgr61EEo|44",
@@ -1527,14 +2747,44 @@
       "reason": "解说说改版后一二技能清线刷野都快得多，抢完第一波线可先去支援"
     },
     {
+      "key": "影|clear|||BV1V5eM6vEpN|216",
+      "verdict": "keep",
+      "reason": "解说对影玩家说影的优势是清线快、刷野快、秒脆皮快"
+    },
+    {
       "key": "影|early|||BV1rKgr61EEo|15",
       "verdict": "keep",
       "reason": "解说说改版后影前中期压制力强很多，可凭前期强度滚雪球，后期不如以前"
     },
     {
+      "key": "影|early|||BV1VzMZ63Eca|61",
+      "verdict": "keep",
+      "reason": "赢为影的识别错字，解说说稳健打法浪费了影的前期强势期，应卡线把对面打残"
+    },
+    {
       "key": "影|lane|马超||BV1rKgr61EEo|253",
       "verdict": "drop",
       "reason": "只说马超没那么好打需卡出枪后摇，且本局刚单杀马超，看不出影对线吃亏"
+    },
+    {
+      "key": "影|late|||BV1rKgr61EEo|13",
+      "verdict": "drop",
+      "reason": "解说只是拿改版前后比较后期强度，没有直接说影后期弱，拿不准"
+    },
+    {
+      "key": "影|late|||BV1VzMZ63Eca|368",
+      "verdict": "keep",
+      "reason": "营为影的识别错字，解说说影到了后期腿脚不灵便，明确是后期变弱"
+    },
+    {
+      "key": "影|mid|||BV1rKgr61EEo|15",
+      "verdict": "keep",
+      "reason": "解说明确说改版后影前中期压制力强势很多，清线刷野更快"
+    },
+    {
+      "key": "虞姬|early|||BV1qJEb6oES4|2",
+      "verdict": "keep",
+      "reason": "解说明确说虞姬走发育路前期没啥强度"
     },
     {
       "key": "虞姬|lane|||BV1255g6CEQf|120",
@@ -1552,9 +2802,44 @@
       "reason": "解说说对线大部分射手时技能用好对线压制力非常强"
     },
     {
+      "key": "虞姬|lane|孙权||BV1qJEb6oES4|6",
+      "verdict": "keep",
+      "reason": "解说说和孙权比虞姬非常有强度，上来就能抢线"
+    },
+    {
+      "key": "虞姬|late|||BV1SuS5BjEks|359",
+      "verdict": "keep",
+      "reason": "解说明确说虞姬现在反而前期更强，到了后期被冲也活不下来"
+    },
+    {
+      "key": "元歌|early|||BV1gHanzrERd|49",
+      "verdict": "keep",
+      "reason": "解说说元歌三级有六个技能、非常强势进入强势期，前期可压制对抗路"
+    },
+    {
+      "key": "元歌|early|||BV1rks86pER4|73",
+      "verdict": "keep",
+      "reason": "解说明确说元歌前中期也不弱，记为前期不强不弱与措辞相符"
+    },
+    {
+      "key": "元歌|lane|||BV1gHanzrERd|21",
+      "verdict": "drop",
+      "reason": "解说只说元歌一级很弱，紧接着说三级非常强势，不能概括为对线弱"
+    },
+    {
       "key": "元歌|lane|司空震||BV15oaz6JE5X|109",
       "verdict": "keep",
       "reason": "解说说司空震这类强势支援型边路元歌基本对线打不过，只能后手清线"
+    },
+    {
+      "key": "元歌|late|||BV1rks86pER4|71",
+      "verdict": "keep",
+      "reason": "解说说元歌到了后期一个人就是一支军队，能变大乔召唤、变哪吒超远支援"
+    },
+    {
+      "key": "元歌|mid|||BV1rks86pER4|73",
+      "verdict": "keep",
+      "reason": "解说明确说元歌前中期也不弱，记为中期不强不弱与措辞相符"
     },
     {
       "key": "元流之子(法师)|clear|||BV1ox9WBcEoS|315",
@@ -1662,6 +2947,21 @@
       "reason": "说的是游走辅助去中路聚兵帮清线、找机会开团，不是中路对线换血压制"
     },
     {
+      "key": "赵怀真|lane|项羽||BV1YeHQ64EGp|39",
+      "verdict": "drop",
+      "reason": "解说讲的是对项羽要等他交技能再出手的击杀时机，属于打法讲解，视频主旨是能单杀，不是对线吃亏的一般结论"
+    },
+    {
+      "key": "赵云|late|||BV18FT76QE4E|786",
+      "verdict": "keep",
+      "reason": "解说说十分钟后的后期阶段赵云左右战局的作用已经很小"
+    },
+    {
+      "key": "甄姬|clear|||BV15zm3BGEam|40",
+      "verdict": "keep",
+      "reason": "解说明确说甄姬是所有中路中抢线最弱的一档"
+    },
+    {
       "key": "甄姬|clear|||BV1cLoMBeEx2|18",
       "verdict": "keep",
       "reason": "解说明确称甄姬清线极慢，二技能最多弹射三个目标"
@@ -1670,6 +2970,11 @@
       "key": "甄姬|clear|||BV1nGyjBsELA|365",
       "verdict": "drop",
       "reason": "方向相反：解说说甄姬是“绝对无线权”的英雄，即抢不到线"
+    },
+    {
+      "key": "甄姬|clear|||BV1nYiuBEEe8|23",
+      "verdict": "keep",
+      "reason": "解说明确称甄姬是清线慢的英雄"
     },
     {
       "key": "甄姬|clear|||BV1u9AHzqEWp|111",
@@ -1682,14 +2987,34 @@
       "reason": "解说明确说对面中路甄姬属于清线极其慢的英雄"
     },
     {
+      "key": "甄姬|early|||BV17tLG6qE5P|138",
+      "verdict": "keep",
+      "reason": "解说说甄姬弈星这类英雄前期只有连体打野才玩得舒服，前期偏弱"
+    },
+    {
       "key": "甄姬|early|||BV1bkuz6JE2W|82",
       "verdict": "keep",
       "reason": "解说明确说甄姬前期本来就弱、不好支援"
     },
     {
+      "key": "甄姬|early|||BV1ipZcBzEP4|33",
+      "verdict": "keep",
+      "reason": "解说一般性地说甄姬前期命苦、前期很心酸，与后期强度对比，前期弱方向明确"
+    },
+    {
       "key": "甄姬|lane|扁鹊||BV1bkuz6JE2W|79",
       "verdict": "drop",
       "reason": "解说只是教一级对扁鹊别换血、补好刀，又说对面耗线正合我意，方向不清"
+    },
+    {
+      "key": "甄姬|late|||BV1bkuz6JE2W|517",
+      "verdict": "keep",
+      "reason": "解说说发育成熟的甄姬后期非常强，团战几乎是她一人表演"
+    },
+    {
+      "key": "甄姬|late|||BV1ipZcBzEP4|1",
+      "verdict": "keep",
+      "reason": "解说开头说这个中路法师不管多逆风到后期自动翻盘，前期命苦配得上后期强度，“真鸡儿”是甄姬识别错字"
     },
     {
       "key": "钟馗|early|||BV1knayzbEiJ|79",
@@ -1707,14 +3032,44 @@
       "reason": "解说说邪修流钟馗对线一般战士开局两个一技能就打到一丝血"
     },
     {
+      "key": "钟无艳|lane|影||BV1V5eM6vEpN|21",
+      "verdict": "keep",
+      "reason": "解说明确说前期钟无艳线上强度比影高，护盾能遏制影换血"
+    },
+    {
       "key": "周瑜|clear|||BV1hpz1BkEPU|217",
       "verdict": "keep",
       "reason": "解说明确说周瑜前期除了清线快点就没有其他优势"
     },
     {
+      "key": "周瑜|early|||BV1Hm2KBBEST|12",
+      "verdict": "keep",
+      "reason": "解说明确说一级是周瑜的强势期，可以直接顶上抢线"
+    },
+    {
       "key": "周瑜|lane|||BV1hpz1BkEPU|81",
       "verdict": "drop",
       "reason": "解说说的是周瑜能拿线权，属清线抢线；且又说周瑜前期除清线快外无其他优势"
+    },
+    {
+      "key": "诸葛亮|early|||BV1qR3V6AEhh|55",
+      "verdict": "keep",
+      "reason": "解说说诸葛亮二级强度很高，前期贴脸伤害高能打过对面中单"
+    },
+    {
+      "key": "诸葛亮|lane|||BV1qR3V6AEhh|69",
+      "verdict": "keep",
+      "reason": "解说说诸葛亮前期贴脸伤害高，和对面中单贴脸哪怕是嫦娥也能打到底"
+    },
+    {
+      "key": "诸葛亮|lane|||BV1s78Xz2EYi|15",
+      "verdict": "drop",
+      "reason": "这段讲的是传送去上路抓不带闪现的对抗路，属于前期抓人，不是对线强弱"
+    },
+    {
+      "key": "诸葛亮|late|||BV1VWR2BREzZ|26",
+      "verdict": "drop",
+      "reason": "说的是本局对面已发育起来的诸葛亮会很难缠，属于具体对局情况"
     },
     {
       "key": "猪八戒|early|||BV1f7CdBhECh|39",
@@ -1730,6 +3085,21 @@
       "key": "猪八戒|lane|芈月||BV1f7CdBhECh|91",
       "verdict": "keep",
       "reason": "解说说猪八戒打对抗路除芈月和貂蝉比较难打外基本都打得过"
+    },
+    {
+      "key": "猪八戒|lane|夏侯惇||BV1REHF61EHH|107",
+      "verdict": "keep",
+      "reason": "解说明确说夏侯惇站撸本来就比猪八戒强，猪八戒想单吃夏侯惇特别困难"
+    },
+    {
+      "key": "庄周|early|||BV1d5bVzHEsJ|35",
+      "verdict": "keep",
+      "reason": "解说明确说庄周现在的问题是前期扛不住伤害"
+    },
+    {
+      "key": "庄周|late|||BV1d5bVzHEsJ|38",
+      "verdict": "drop",
+      "reason": "解说只说后期缺续航这一短板并用圣杯弥补，是讲出装，没有评价后期整体强弱"
     }
   ]
 }

@@ -14,7 +14,7 @@ import { matchHero, searchHeroes } from '../src/lib/search.ts';
 import { TIER_MIN, laneTiers } from '../src/engine/tiers.ts';
 import { buildPlaybook, type PlayContext } from '../src/engine/playbook.ts';
 import { LANES, type LaneClaim, type LaningData } from '../src/types.ts';
-import { LANING_POINTS, buildLaneIndex, consensus, laneDuels, laneView, laningScore } from '../src/engine/laning.ts';
+import { LANING_POINTS, buildLaneIndex, consensus, heroPhases, laneDuels, laneView, laningScore, teamPhases, tempoHint } from '../src/engine/laning.ts';
 
 let bundle: Bundle;
 let engine: Engine;
@@ -638,6 +638,50 @@ describe('对线判断', () => {
     };
   };
   const slot = (name: string, locked: 1 | 2 | 3 | 4 | 5) => ({ hero: hero(name), locked });
+
+  it('强势期：按前期、中期、后期汇总双方有说法的英雄；相差至少2才下结论；一方前中期强、另一方后期强时给节奏提示', () => {
+    const base = data();
+    const c = (heroName: string, aspect: LaneClaim['aspect'], level: LaneClaim['level'], bvid = 'A1'): LaneClaim => ({ hero: hero(heroName).id, aspect, level, claim: '测试用说法', bvid, t: 10 });
+    const ix = buildLaneIndex({
+      ...base,
+      claims: [
+        ...base.claims,
+        c('吕布', 'early', 'strong'),
+        c('貂蝉', 'early', 'strong'),
+        c('后羿', 'early', 'weak'),
+        c('后羿', 'late', 'strong'),
+        c('嬴政', 'late', 'strong'),
+        c('吕布', 'late', 'weak'),
+        c('孙尚香', 'mid', 'strong'),
+        c('孙尚香', 'mid', 'weak', 'B1'),
+      ],
+    });
+    // 单个英雄：只列有说法的阶段；同一阶段强弱说法各一位UP主时是“说法不一”
+    expect(Object.keys(heroPhases(ix, hero('后羿').id)).sort()).toEqual(['early', 'late']);
+    expect(heroPhases(ix, hero('孙尚香').id).mid!.level).toBe('mixed');
+    expect(heroPhases(ix, hero('狄仁杰').id)).toEqual({});
+    const phases = teamPhases(ix, [hero('吕布'), hero('貂蝉')], [hero('后羿'), hero('嬴政')]);
+    const of = (a: string) => phases.find((p) => p.aspect === a)!;
+    // 前期：我方 +2，对面 −1 → 我方更强
+    expect(of('early')).toMatchObject({ edge: 'ally', score: { ally: 2, enemy: -1 } });
+    // 中期：双方都没有说法 → 不下结论
+    expect(of('mid')).toMatchObject({ edge: 'unknown', score: { ally: null, enemy: null } });
+    // 后期：我方 −1，对面 +2 → 对面更强
+    expect(of('late')).toMatchObject({ edge: 'enemy', score: { ally: -1, enemy: 2 } });
+    expect(tempoHint(phases)).toContain('尽快结束');
+    // 反过来看是“拖到后期”
+    expect(tempoHint(teamPhases(ix, [hero('后羿'), hero('嬴政')], [hero('吕布'), hero('貂蝉')]))).toContain('拖到后期');
+    // 只差1不下结论，也不给节奏提示
+    const close = teamPhases(ix, [hero('吕布')], [hero('后羿')]);
+    expect(close.find((p) => p.aspect === 'late')!.edge).toBe('enemy');
+    expect(close.find((p) => p.aspect === 'early')!.edge).toBe('ally');
+    const near = teamPhases(ix, [hero('貂蝉')], [hero('嬴政')]);
+    expect(near.find((p) => p.aspect === 'early')!.edge).toBe('unknown');
+    expect(tempoHint(near)).toBeNull();
+    // 中期、后期的说法不进入对线判断和选人的对线分
+    expect(laneDuels(ix, [slot('孙尚香', 4)], [slot('后羿', 4)]).find((d) => d.key === 'bot')!.ally[0].view!.aspect).toBe('lane');
+    expect(teamPhases(buildLaneIndex(null), [hero('吕布')], [hero('后羿')])).toEqual([]);
+  });
 
   it('同一位UP主的多个视频只算一个来源；强弱说法都有时，多的一方至少多两位UP主才下结论', () => {
     const ix = buildLaneIndex(data());

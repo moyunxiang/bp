@@ -130,6 +130,9 @@ test('对线判断：打法里有三路对线、中辅抢线、射辅对线，�
   await expect(mid).toContainText('嬴政');
   await mid.getByRole('button').click();
   await expect(mid.locator('a[href*="bilibili.com/video/"]').first()).toBeVisible();
+  // 强势期：前期、中期、后期各一行
+  const phases = page.locator('#compare-play').getByTestId('team-phases');
+  for (const t of ['前期', '中期', '后期']) await expect(phases.getByText(t, { exact: true })).toBeVisible();
 
   // BP助手：双方各有英雄后，选人面板出现对线摘要
   await page.goto('./');
@@ -142,6 +145,7 @@ test('对线判断：打法里有三路对线、中辅抢线、射辅对线，�
   const sec = page.locator('#laning');
   await expect(sec.getByRole('heading', { name: '对线' })).toBeVisible();
   await expect(sec.locator('a[href*="bilibili.com/video/"]').first()).toBeVisible();
+  await expect(sec.getByTestId('hero-phases')).toContainText('后期');
 
   // 数据说明：写明依据和覆盖面
   await page.goto('./#/about');

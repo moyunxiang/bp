@@ -9,7 +9,7 @@ import { buildPlaybook, type FocusRow, type LaneMatchup, type PlayItem } from '.
 import type { Relation } from '../../engine/relations.ts';
 import { RelationCard, TagQuotes } from '../Evidence.tsx';
 import { GameIcon, HeroAvatar, LaneBadge } from '../ui.tsx';
-import { LANING_NOTE, LaneDuelList } from './LaneDuels.tsx';
+import { LANING_NOTE, LaneDuelList, PHASE_NOTE, PhaseList } from './LaneDuels.tsx';
 
 type Tone = 'plan' | 'opening' | 'danger' | 'build';
 const TONE: Record<Tone, { dot: string; title: string }> = {
@@ -337,6 +337,12 @@ export function PlaybookView({ ally, enemy = [], allyLocks, enemyLocks, ownOnly 
           {bundle.laning && (
             <Section tone="plan" title="对线强弱与抢线" hint={`三路对线、中辅抢线、射辅对线。${LANING_NOTE}点开每一行看说法和视频出处。`}>
               <LaneDuelList ally={ally} enemy={enemy} allyLocks={allyLocks} enemyLocks={enemyLocks} />
+            </Section>
+          )}
+
+          {bundle.laning && (
+            <Section tone="plan" title="强势期（前期、中期、后期）" hint={`双方各有谁在哪个阶段强、哪个阶段弱。${PHASE_NOTE}点开每一行看说法和视频出处。`}>
+              <PhaseList ally={ally} enemy={enemy} />
             </Section>
           )}
 

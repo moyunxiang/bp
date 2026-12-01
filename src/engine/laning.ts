@@ -237,7 +237,74 @@ export const LEVEL_TEXT: Record<LaneAspect, Record<Consensus, string>> = {
   lane: { strong: '对线强', weak: '对线弱', even: '对线一般', mixed: '对线说法不一' },
   duo: { strong: '双人线强', weak: '双人线弱', even: '双人线一般', mixed: '双人线说法不一' },
   early: { strong: '前期强', weak: '前期弱', even: '前期一般', mixed: '前期说法不一' },
+  mid: { strong: '中期强', weak: '中期弱', even: '中期一般', mixed: '中期说法不一' },
+  late: { strong: '后期强', weak: '后期弱', even: '后期一般', mixed: '后期说法不一' },
 };
+
+// ---------- 强势期：前期、中期、后期 ----------
+
+export type PhaseAspect = 'early' | 'mid' | 'late';
+export const PHASES: { aspect: PhaseAspect; label: string; about: string }[] = [
+  { aspect: 'early', label: '前期', about: '大约4级前、前4分钟' },
+  { aspect: 'mid', label: '中期', about: '4级以后到装备成型之前' },
+  { aspect: 'late', label: '后期', about: '装备基本成型以后' },
+];
+
+/** 一个英雄三个阶段的说法汇总（没有说法的阶段不在结果里） */
+export function heroPhases(ix: LaneIndex, heroId: number): Partial<Record<PhaseAspect, LaneView>> {
+  const out: Partial<Record<PhaseAspect, LaneView>> = {};
+  for (const { aspect } of PHASES) {
+    const v = laneView(ix, heroId, aspect);
+    if (v) out[aspect] = v;
+  }
+  return out;
+}
+
+export interface PhaseEntry {
+  hero: HeroData;
+  view: LaneView;
+}
+export interface TeamPhase {
+  aspect: PhaseAspect;
+  label: string;
+  about: string;
+  /** 双方在这个阶段有说法的英雄 */
+  ally: PhaseEntry[];
+  enemy: PhaseEntry[];
+  /** 强的人数减弱的人数；这一方没有任何说法时为 null */
+  score: { ally: number | null; enemy: number | null };
+  /** 双方都有说法、并且相差至少2才下结论；相差不到2为 even；有一方没有说法为 unknown */
+  edge: Edge;
+}
+
+/** 双方阵容在前期、中期、后期各自有谁强、谁弱。只用解说的明确说法，说法覆盖不全，所以只在差距明显时下结论。 */
+export function teamPhases(ix: LaneIndex, ally: HeroData[], enemy: HeroData[]): TeamPhase[] {
+  if (!ix.data) return [];
+  return PHASES.map(({ aspect, label, about }) => {
+    const side = (team: HeroData[]): PhaseEntry[] =>
+      team.flatMap((hero) => {
+        const view = laneView(ix, hero.id, aspect);
+        return view ? [{ hero, view }] : [];
+      });
+    const total = (list: PhaseEntry[]) => (list.length ? list.reduce((s, e) => s + (SCORE[e.view.level] ?? 0), 0) : null);
+    const a = side(ally);
+    const e = side(enemy);
+    const score = { ally: total(a), enemy: total(e) };
+    const diff = score.ally != null && score.enemy != null ? score.ally - score.enemy : null;
+    const edge: Edge = diff == null ? 'unknown' : diff >= 2 ? 'ally' : diff <= -2 ? 'enemy' : 'even';
+    return { aspect, label, about, ally: a, enemy: e, score, edge };
+  });
+}
+
+/** 由三个阶段的结论给出的节奏提示；没有明显的“一方前期强、另一方后期强”时为 null */
+export function tempoHint(phases: TeamPhase[]): string | null {
+  const edge = (a: PhaseAspect) => phases.find((p) => p.aspect === a)?.edge ?? 'unknown';
+  const front = [edge('early'), edge('mid')];
+  const late = edge('late');
+  if (late === 'enemy' && front.includes('ally') && !front.includes('enemy')) return '按已有说法，我方强在前中期、对面强在后期：要在前中期把优势打出来并尽快结束，拖得越久越不利。';
+  if (late === 'ally' && front.includes('enemy') && !front.includes('ally')) return '按已有说法，对面强在前中期、我方强在后期：前期以稳住发育、少接没把握的团为主，把比赛拖到后期。';
+  return null;
+}
 
 // ---------- 选人时的加减分 ----------
 

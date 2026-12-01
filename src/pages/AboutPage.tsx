@@ -49,16 +49,20 @@ export function AboutPage() {
 
   // 对线说法的覆盖面：各路常用英雄（适配权重≥0.3，不含限时英雄）里，有可用说法的有多少
   const laneCoverage = useMemo(() => {
-    const rows: { lane: Lane; label: string; aspects: LaneAspect[] }[] = [
+    const rows: { lane: Lane | null; label: string; aspects: LaneAspect[] }[] = [
       { lane: 1, label: '对线强弱', aspects: ['lane', 'early'] },
       { lane: 3, label: '对线强弱', aspects: ['lane', 'early'] },
       { lane: 3, label: '清线抢线', aspects: ['clear'] },
       { lane: 4, label: '对线强弱', aspects: ['duo', 'lane', 'early'] },
       { lane: 5, label: '清线抢线', aspects: ['clear'] },
       { lane: 5, label: '双人对线', aspects: ['duo', 'lane'] },
+      { lane: null, label: '前期强弱', aspects: ['early'] },
+      { lane: null, label: '中期强弱', aspects: ['mid'] },
+      { lane: null, label: '后期强弱', aspects: ['late'] },
     ];
     return rows.map((r) => {
-      const hs = bundle.heroes.filter((h) => !h.isLimited && h.lanes[r.lane - 1] >= 0.3);
+      const lane = r.lane;
+      const hs = bundle.heroes.filter((h) => !h.isLimited && (lane == null || h.lanes[lane - 1] >= 0.3));
       const levels = hs.map((h) => r.aspects.map((a) => laneView(laning, h.id, a, r.lane)).find((v) => v)?.level);
       return { ...r, total: hs.length, known: levels.filter((l) => l && l !== 'mixed').length, mixed: levels.filter((l) => l === 'mixed').length };
     });
@@ -145,7 +149,7 @@ export function AboutPage() {
               <tr><Td>版本公告</Td><Td>官网公告接口</Td><Td>在英雄页展示逐条改动；标题写明“增强/削弱”的英雄在推荐分里小幅加减</Td><Td>参与（仅标题写明方向的改动，幅度很小）</Td></tr>
               <tr><Td>职业赛BP</Td><Td>腾讯官方赛事数据中心，{bundle.kpl ? <>覆盖 {fmtDate(bundle.kpl.coverage.from)} 至 {fmtDate(bundle.kpl.coverage.to)}，抓取 {n(bundle.kpl.coverage.battlesFetched)} 局、可用 {n(bundle.kpl.coverage.battlesUsable)} 局</> : '尚未收录'}</Td><Td>禁选次数、选手分路、同队共现</Td><Td>参与（职业赛证据，有上限）；不计算胜率</Td></tr>
               <tr><Td>路人局英雄榜</Td><Td>王者营地英雄榜的公开分享页{bundle.camp ? `，数据日期 ${fmtDate(bundle.camp.updateTime)}` : '（尚未收录）'}</Td><Td>各位置热度前10的档位、胜率、登场率、禁用率，用于“分路梯度”页和英雄页</Td><Td>不参与</Td></tr>
-              <tr><Td>对线说法</Td><Td>B站教学视频的字幕{bundle.laning ? `：读了 ${n(bundle.laning.scope.heroVideos)} 个按英雄的教学视频和 ${n(bundle.laning.scope.topicVideos)} 个讲对线的专题视频，引用了其中 ${n(Object.keys(bundle.laning.videos).length)} 个` : '（尚未收录）'}</Td><Td>解说明确说过的“清线抢线快慢、对线强弱、双人对线强弱、前期强弱”，用于对线判断和英雄页</Td><Td>{bundle.laning ? `参与（“对线强弱”分项，上限 ±${DW.laningCap}）` : '尚未收录'}</Td></tr>
+              <tr><Td>对线说法</Td><Td>B站教学视频的字幕{bundle.laning ? `：读了 ${n(bundle.laning.scope.heroVideos)} 个按英雄的教学视频和 ${n(bundle.laning.scope.topicVideos)} 个讲对线的专题视频，引用了其中 ${n(Object.keys(bundle.laning.videos).length)} 个` : '（尚未收录）'}</Td><Td>解说明确说过的“清线抢线快慢、对线强弱、双人对线强弱、前期/中期/后期强弱”，用于对线判断、强势期和英雄页</Td><Td>{bundle.laning ? `参与（“对线强弱”分项，上限 ±${DW.laningCap}）` : '尚未收录'}</Td></tr>
               <tr><Td>解说视频</Td><Td>B站</Td><Td>解说条目作为补充证据{(c.commentary ?? 0) > 0 ? `，已收录 ${n(c.commentary)} 条` : ''}</Td><Td>{(c.commentary ?? 0) > 0 ? '参与（权重最低档）' : '尚未收录'}</Td></tr>
             </tbody>
           </table>
@@ -285,24 +289,26 @@ export function AboutPage() {
                 官方职业赛接口只有终局数据，没有前几分钟的经济；官方技能原文也推不出对线胜负；王者营地的对位数据需要登录。所以这里不做任何推算，只整理解说的说法，并且每条都能点开视频对应的时间点核对。
               </p>
               <p>
-                流程：一个模型从字幕里提炼说法并给出逐字引用 → 脚本核对引用确实出现在该视频对应时间前后60秒的字幕里 → 另一个模型只看字幕独立复核“解说有没有这么说、方向对不对、是不是在讲对线”。
+                流程：一个模型从字幕里提炼说法并给出逐字引用 → 脚本核对引用确实出现在该视频对应时间前后60秒的字幕里 → 另一个模型只看字幕独立复核“解说有没有这么说、方向对不对、是不是在讲对线（或那个阶段）”。
+                视频的搜索和文字稿读取，第一轮用B站自带的AI字幕；第二轮（2026年11月底）改用站长自己的B站视频工具 BiliLens，没有字幕的视频由它在本机做语音识别，所以能用的视频更多，但语音识别的错字也更多。
                 共提炼 {n(bundle.laning.scope.extracted)} 条，引用核对通过 {n(bundle.laning.scope.verified)} 条，复核剔除 {n(bundle.laning.scope.reviewDropped)} 条，同一个视频（包括被别的账号转载的同一段内容）对同一件事的重复说法合并后，保留 {n(bundle.laning.claims.length)} 条，涉及 {n(new Set(bundle.laning.claims.map((x) => x.hero)).size)} 个英雄。其中点名了具体对手的 {n(bundle.laning.claims.filter((x) => x.vs != null).length)} 条，点名了搭档的 {n(bundle.laning.claims.filter((x) => x.with != null).length)} 条。
               </p>
               <table className="w-full max-w-3xl text-[13px]">
                 <thead><tr><Th>位置</Th><Th>方面</Th><Th>常打这一路的英雄数</Th><Th>有结论</Th><Th>说法不一</Th><Th>没有说法</Th></tr></thead>
                 <tbody>
                   {laneCoverage.map((r, i) => (
-                    <tr key={i}><Td>{LANE_NAME[r.lane]}</Td><Td>{r.label}</Td><Td>{r.total}</Td><Td>{r.known}（{r.total ? Math.round((r.known / r.total) * 100) : 0}%）</Td><Td>{r.mixed}</Td><Td>{r.total - r.known - r.mixed}</Td></tr>
+                    <tr key={i}><Td>{r.lane == null ? '全部英雄' : LANE_NAME[r.lane]}</Td><Td>{r.label}</Td><Td>{r.total}</Td><Td>{r.known}（{r.total ? Math.round((r.known / r.total) * 100) : 0}%）</Td><Td>{r.mixed}</Td><Td>{r.total - r.known - r.mixed}</Td></tr>
                   ))}
                 </tbody>
               </table>
               <div className="rounded-md bg-panel2 p-3 text-[12px] text-mute">
-                <b className="text-sub">列说明：</b>常打这一路的英雄＝该路适配权重不低于0.3的非限时英雄；有结论＝至少有一条适用于这一路的说法，并且汇总后是强、弱或一般；说法不一＝不同UP主说法相反，不下结论。对抗路、中路、发育路的“对线强弱”在没有对线说法时用“前期强弱”的说法代替；发育路优先用双人对线的说法。
+                <b className="text-sub">列说明：</b>常打这一路的英雄＝该路适配权重不低于0.3的非限时英雄；有结论＝至少有一条适用于这一路的说法，并且汇总后是强、弱或一般；说法不一＝不同UP主说法相反，不下结论。对抗路、中路、发育路的“对线强弱”在没有对线说法时用“前期强弱”的说法代替；发育路优先用双人对线的说法。最后三行是“强势期”，不分路，按全部非限时英雄统计。
               </div>
               <ul className="list-disc pl-5">
                 <li><b className="text-ink">怎么汇总：</b>按不同UP主计数（同一位UP主的多个视频只算一个来源）。只有一种说法就用它；强、弱两种说法都有时，多的一方至少多出两位UP主才下结论，否则显示“说法不一”。</li>
                 <li><b className="text-ink">怎么比：</b>单人对线里，解说点名说过“甲对乙占优/吃亏”的，以它为准；否则比较双方各自的说法（强、一般、弱）。中辅抢线把中路和游走两个人的清线说法加在一起比，射辅对线把射手和辅助的说法加在一起比。只有一方有说法时写“可能占优/可能吃亏”，都没有就写“暂无结论”。</li>
                 <li><b className="text-ink">怎么进入BP：</b>选人推荐里是单独的“对线强弱”分项（分值见上面的分项说明）；禁用推荐里，对方拿到后会在线上压制本方已选英雄的（点名的说法 {LANING_POINTS.direct} 分，强弱差每档 {LANING_POINTS.perStep} 分），以及解说点名说它对线压制“打算选的英雄”或英雄池里英雄的，会加分并写明理由，合计不超过 {DW.laningCap} 分。只是自己对线强、和本方没有可比对象的不加分。</li>
+                <li><b className="text-ink">强势期：</b>解说明确说过某个英雄“前期/中期/后期强或弱”的，在英雄页和“打法”里按三个阶段列出。双方阵容比较时，每个阶段按“说强的人数减说弱的人数”各算一个数，双方都有说法并且相差至少2才写“我方更强/对面更强”；一方强在前中期、另一方强在后期时给一句节奏提示。<b className="text-ink">强势期目前只用于展示和打法提示，不参与选人、禁用的评分。</b></li>
                 <li><b className="text-ink">局限：</b>这是解说个人的看法，不是统计数据；讲某个英雄的视频容易偏向这个英雄；多数结论只有一位UP主的说法；对线强弱会随版本改动变化，每条说法都标了视频日期；覆盖面有限（见上表），没有说法的英雄不参与比较。</li>
               </ul>
             </>

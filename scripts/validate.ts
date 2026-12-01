@@ -189,8 +189,9 @@ async function main() {
     for (const [i, c] of ln.claims.entries()) {
       const where = `对线说法#${i}`;
       if (!ids.has(c.hero) || (c.vs != null && (!ids.has(c.vs) || c.vs === c.hero)) || (c.with != null && (!ids.has(c.with) || c.with === c.hero))) err(`${where}: 指向无效英雄`);
-      if (!['clear', 'lane', 'duo', 'early'].includes(c.aspect) || !['strong', 'weak', 'even'].includes(c.level)) err(`${where}: 方面或强弱取值无效`);
+      if (!['clear', 'lane', 'duo', 'early', 'mid', 'late'].includes(c.aspect) || !['strong', 'weak', 'even'].includes(c.level)) err(`${where}: 方面或强弱取值无效`);
       if (c.with != null && c.aspect !== 'duo' && c.aspect !== 'clear') err(`${where}: 搭档说法只能是双人对线或清线`);
+      if ((c.aspect === 'mid' || c.aspect === 'late') && (c.vs != null || c.with != null)) err(`${where}: 中期、后期强弱的说法不能点名对手或搭档`);
       if (!ln.videos[c.bvid] || !(c.t >= 0)) err(`${where}: 出处无效 ${c.bvid}@${c.t}`);
       if (/胜率|T0|T1|版本答案|必选|必ban/i.test(c.claim)) err(`${where}: 含禁用表述：${c.claim.slice(0, 30)}`);
       if ('quote' in c || 'ref' in c) err(`${where}: 带了字幕原文`);

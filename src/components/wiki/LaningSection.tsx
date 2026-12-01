@@ -1,7 +1,7 @@
-// 对线：教学视频里解说对这个英雄清线抢线、对线强弱、前期强弱的说法，每条都带视频出处。
+// 对线与强势期：教学视频里解说对这个英雄清线抢线、对线强弱、前期/中期/后期强弱的说法，每条都带视频出处。
 import type { HeroData, LaneAspect } from '../../types.ts';
 import { useEngine } from '../../lib/data.ts';
-import { LEVEL_TEXT, earlyClearSkills, laneView, type Consensus, type LaneIndex } from '../../engine/laning.ts';
+import { LEVEL_TEXT, earlyClearSkills, heroPhases, laneView, type Consensus, type LaneIndex, type PhaseAspect } from '../../engine/laning.ts';
 import { ClaimSource, LANING_NOTE } from '../play/LaneDuels.tsx';
 import { Empty, HeroLink } from '../ui.tsx';
 import { SubTitle, WikiSection } from './WikiSection.tsx';
@@ -11,6 +11,13 @@ const ASPECTS: [LaneAspect, string][] = [
   ['lane', '对线强度'],
   ['duo', '发育路双人对线'],
   ['early', '前期强度'],
+  ['mid', '中期强度'],
+  ['late', '后期强度'],
+];
+const PHASE_LABEL: [PhaseAspect, string][] = [
+  ['early', '前期'],
+  ['mid', '中期'],
+  ['late', '后期'],
 ];
 const LEVEL_CLASS: Record<Consensus, string> = { strong: 'bg-good/15 text-good', weak: 'bg-bad/15 text-bad', even: 'bg-panel3 text-sub', mixed: 'bg-warn/15 text-warn' };
 
@@ -38,13 +45,31 @@ export function LaningSection({ hero }: { hero: HeroData }) {
     .filter((x) => x.other);
   const pairs = ix.data.claims.filter((c) => c.with != null && (c.hero === hero.id || c.with === hero.id)).map((c) => ({ c, other: byId.get(c.hero === hero.id ? c.with! : c.hero) }));
   const skills = earlyClearSkills(hero);
+  const phases = heroPhases(ix, hero.id);
+  const hasPhase = Object.keys(phases).length > 0;
   const empty = !views.length && !versus.length && !pairs.length;
   return (
-    <WikiSection id="laning" title="对线" note="来自教学视频里解说的说法">
+    <WikiSection id="laning" title="对线与强势期" note="来自教学视频里解说的说法">
       {empty ? (
-        <Empty>已收录的教学视频里没有关于这个英雄对线强弱或清线快慢的明确说法。</Empty>
+        <Empty>已收录的教学视频里没有关于这个英雄对线强弱、清线快慢或前中后期强弱的明确说法。</Empty>
       ) : (
         <div className="space-y-4">
+          {hasPhase && (
+            <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[12.5px]" data-testid="hero-phases">
+              <span className="mr-1 font-semibold text-sub">强势期</span>
+              {PHASE_LABEL.map(([a, label], i) => {
+                const v = phases[a];
+                return (
+                  <span key={a} className="inline-flex items-center gap-1.5">
+                    {i > 0 && <span className="text-dim">→</span>}
+                    <span className={`rounded px-1.5 py-px ${v ? LEVEL_CLASS[v.level] : 'bg-panel3 text-dim'}`} data-phase={a} data-level={v?.level ?? 'none'}>
+                      {v ? LEVEL_TEXT[a][v.level] : `${label}暂无说法`}
+                    </span>
+                  </span>
+                );
+              })}
+            </div>
+          )}
           {views.length > 0 && (
             <div className="space-y-3">
               {views.map(({ label, v }) => (

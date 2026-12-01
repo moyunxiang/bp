@@ -1,5 +1,5 @@
 {
-  "trainedAt": "2026-11-24T05:42:12.886Z",
+  "trainedAt": "2026-12-01T12:50:08.399Z",
   "train": {
     "from": "2025-02-26",
     "to": "2026-11-14",
@@ -29,13 +29,13 @@
         "synergy": 0,
         "needs": 1,
         "lane": 1,
-        "meta": 0.144,
-        "exposure": 2.291,
-        "proVs": 1.357,
+        "meta": 0.166,
+        "exposure": 2.172,
+        "proVs": 1.377,
         "proAlly": 0,
         "lanePick": 0,
-        "lanePickRecent": 4.189,
-        "banPri": 1.033,
+        "lanePickRecent": 4.196,
+        "banPri": 0.982,
         "laning": 1
       }
     },
@@ -45,11 +45,11 @@
       "toOrder": 6,
       "mult": {
         "counter": 1,
-        "synergy": 2.419,
+        "synergy": 2.421,
         "needs": 1,
         "lane": 1.509,
         "meta": 0,
-        "exposure": 0.985,
+        "exposure": 0.99,
         "proVs": 0.785,
         "proAlly": 0.714,
         "lanePick": 0,
@@ -64,16 +64,16 @@
       "toOrder": 10,
       "mult": {
         "counter": 1,
-        "synergy": 0.233,
+        "synergy": 0.234,
         "needs": 1,
         "lane": 1,
         "meta": 0,
         "exposure": 0,
-        "proVs": 0.634,
-        "proAlly": 0.427,
-        "lanePick": 0.517,
-        "lanePickRecent": 2.727,
-        "banPri": 0.369,
+        "proVs": 0.635,
+        "proAlly": 0.428,
+        "lanePick": 0.52,
+        "lanePickRecent": 2.728,
+        "banPri": 0.365,
         "laning": 1
       }
     }
@@ -88,13 +88,13 @@
         "synergy": 0,
         "needs": 1,
         "lane": 1,
-        "meta": 0.562,
-        "exposure": 1.08,
-        "proVs": 1.805,
+        "meta": 0.527,
+        "exposure": 1.078,
+        "proVs": 1.82,
         "proAlly": 0,
         "lanePick": 0,
-        "lanePickRecent": 3.917,
-        "banPri": 1.06,
+        "lanePickRecent": 4.049,
+        "banPri": 1.039,
         "laning": 1
       }
     },
@@ -104,16 +104,16 @@
       "toOrder": 6,
       "mult": {
         "counter": 1,
-        "synergy": 0.832,
+        "synergy": 0.849,
         "needs": 1,
         "lane": 1,
         "meta": 0,
-        "exposure": 0.697,
-        "proVs": 1.091,
+        "exposure": 0.696,
+        "proVs": 1.095,
         "proAlly": 1.15,
-        "lanePick": 0.458,
-        "lanePickRecent": 3.741,
-        "banPri": 1.261,
+        "lanePick": 0.462,
+        "lanePickRecent": 3.75,
+        "banPri": 1.242,
         "laning": 1
       }
     },
@@ -123,16 +123,16 @@
       "toOrder": 10,
       "mult": {
         "counter": 1,
-        "synergy": 0.025,
+        "synergy": 0.026,
         "needs": 1,
-        "lane": 1.082,
+        "lane": 1.081,
         "meta": 0,
-        "exposure": 0.154,
-        "proVs": 0.727,
+        "exposure": 0.131,
+        "proVs": 0.729,
         "proAlly": 0.427,
         "lanePick": 0.533,
-        "lanePickRecent": 2.846,
-        "banPri": 0.503,
+        "lanePickRecent": 2.851,
+        "banPri": 0.497,
         "laning": 1
       }
     }

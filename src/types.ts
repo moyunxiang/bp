@@ -245,7 +245,8 @@ export interface HeroGuide {
 // ---------- 对线档案（清线抢线、对线强弱、射辅组合；来自B站教学视频里解说的明确说法，逐条核对过字幕出处并经独立复核）----------
 
 /** clear=清线抢线速度；lane=对线强度；duo=发育路双人对线（射手或辅助）；early=前期强度 */
-export type LaneAspect = 'clear' | 'lane' | 'duo' | 'early';
+/** clear/lane/duo 是对线层面；early/mid/late 是前期、中期、后期的整体强弱（强势期） */
+export type LaneAspect = 'clear' | 'lane' | 'duo' | 'early' | 'mid' | 'late';
 export type LaneLevel = 'strong' | 'weak' | 'even';
 export type LaneName = '对抗路' | '中路' | '发育路' | '游走' | '打野';
 
