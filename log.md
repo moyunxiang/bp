@@ -472,3 +472,15 @@ Column Definitions：“上一版”＝去掉“对线强弱”分项、其余�
 
 **下一步**：提交、推送、线上验证。
 
+
+## 2026-12-01 21:05 HKT 强势期与BiliLens补充数据上线验证
+
+**操作**：提交`e34c24c`（author、committer均为本机Git配置的`moyunxiang`，无任何署名行），推送到`main`；GitHub Actions的Deploy运行`46650501323`成功。
+
+**一级结果**：
+- 线上`https://moyunxiang.com/bp/data/bundle.json`里对线说法500条（清线83、对线150、双人对线7、前期125、中期41、后期94），`laning`与`model`两部分与本地`public/data/bundle.json`逐字一致。
+- 线上英雄页（`#/heroes/118`）显示“对线与强势期”，阵容对比页（`#/comps?tab=compare&a=…&b=…`）的打法里显示“强势期（前期、中期、后期）”三行；两处控制台无报错。
+
+**未验证**：手机宽度下强势期一节的排版没有单独截图核对。
+
+**下一步**：等用户决定`plan.md`“待用户决定”里的各项（新增第⑨项：强势期是否进入选人、禁用评分）。
