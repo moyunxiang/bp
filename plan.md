@@ -19,18 +19,18 @@
 - 子任务模型只用Opus或Sonnet，不用Fable。
 - 提交不加任何Claude署名。
 
-## 当前状态（2026-12-01 HKT）
+## 当前状态（2026-12-21 HKT）
 
 **已完成并验证**：
-- 数据链路：官方英雄资料（140英雄、570技能、829条官方关系边）、正式服公告（近200天79条）、KPL逐局BP（2025–2026全部赛事，可用3082局）、王者营地英雄榜（公开分享页接口）抓取与聚合、数据包生成与校验。
-- 机制档案：140/140已盲审，标签一致率90.0%，已核实标签1429条；规则表15条；计分关系约3700条，英雄对覆盖率约34%。
+- 数据链路：官方英雄资料（140英雄、570技能、829条官方关系边）、正式服公告（近200天76条，最近2026-12-16；数据于2026-12-21全量更新）、KPL逐局BP（2025–2026全部赛事，可用3082局）、王者营地英雄榜（公开分享页接口）抓取与聚合、数据包生成与校验。
+- 机制档案：140/140已盲审，标签一致率90.1%，已核实标签1425条；规则表15条；计分关系约3700条，英雄对覆盖率约34%。
 - 推荐引擎：分路推断、BP规则（排位/巅峰/自由，禁用位可调，多形态互斥，限时英雄排除）、Pick/Ban评分、可信程度、阵容分析、替代英雄。
 - 局内打法（`src/engine/playbook.ts`）：我方怎么打、对面的突破口、要防的点、出装针对、分路对位。文字来自打法表`data/curated/playbook.json`（61条，初稿经独立复核后改写38条）和7个体系的`play`/`against`，按双方阵容的官方职业与已核实标签触发；集火目标和分路对位由关系库净克制权重算出。入口：BP助手“打法”标签（选满后自动切换）、阵容分析的“局内打法”、阵容对比的“对阵打法”、体系页。
 - 选人模型：条件logit，12个分项按阶段拟合（另有“指定位置”专用系数），由`scripts/backtest.ts`训练并写入`data/derived/model.json`。克制、分路、阵容底线、对线强弱四项的系数设了下限1。
 - 阵容底线（`src/engine/comp.ts`的`COMP_FLOORS`/`needsScore`/`teamGaps`）：硬控、坦克或战士、法术伤害、物理伤害为硬性底线，第二个硬控、第二个坦克或战士、范围硬控、先手开团、清线为“最好有”；从第三手起按固定分值加减，选人面板显示“我方还缺什么”。职业赛依据由`scripts/build-floors.ts`写入`data/derived/kpl/floors.json`。
 - 对线判断与强势期（`src/engine/laning.ts`）：对抗路对线、中路对线、发育路对线、中辅抢线（中路+游走比清线抢线）、射辅对线（发育路+游走），以及前期/中期/后期强弱（强势期）。依据只有B站教学视频里解说明确说过的话（`data/curated/laning.json`，500条，120个英雄、252个视频、163位UP主；提炼628条，出处核对通过620条，独立复核剔除112条，转载重复去掉8条；六个方面：清线83、对线150、双人对线7、前期125、中期41、后期94）。视频来源两轮：第一轮用B站AI字幕（2026-11-24上线，270条）；第二轮（2026-12-01）用用户自己的B站视频工具BiliLens搜索和读文字稿（`scripts/commentary/bililens.ts`，8个专题视频+114个英雄的175个视频，其中5个是语音识别），并把已有字幕里讲中期、后期的片段重新提炼了一遍。同一英雄同一方面按不同UP主汇总，相反说法要多出两位UP主才算数，否则“说法不一”；没有说法显示“暂无说法”。入口：BP助手选人面板的“我方对线”一行、“打法”里的“对线强弱与抢线”和“强势期（前期、中期、后期）”（可展开看每条说法和视频时间点）、英雄详情页“对线与强势期”一节、数据说明页“对线强弱”一节；选人推荐里是单独分项“对线强弱”（`LANING_POINTS`：点名对手±3、双方都有说法每差一档±2、只有自己有说法±1，上限±6）；禁用推荐（`recommendBans`）里，对方拿到后在线上压制本方已选、打算选的或英雄池里英雄的候选按同样分值加分（上限6）。**强势期（`heroPhases`、`teamPhases`、`tempoHint`）只做展示和节奏提示，不进入选人/禁用评分**（中期、后期完全不计分；前期强弱沿用原有规则，在没有对线说法时代替对线强弱）。
 - 页面：BP助手（含打法）、英雄百科（列表+详情）、分路梯度（营地各段位/职业赛）、关系图谱、阵容库（含局内打法与对阵打法）、我的、数据说明。
-- 教学内容（连招、细节、克制关系）：134个英雄有内容（连招397、细节1167、克制/配合说法105）；逐条核对字幕出处；克制说法另经独立复核（210条里剔除105条）。没有内容的6个：莉莉安、绯泪、卡芬妮、皮皮、索文（B站没有合适的带字幕教学视频）、猪八戒（视频里没有可提炼的教学内容）。
+- 教学内容（连招、细节、克制关系）：134个英雄有内容（连招397、细节1166、克制/配合说法105）；逐条核对字幕出处；克制说法另经独立复核（210条里剔除105条）。没有内容的6个：莉莉安、绯泪、卡芬妮、皮皮、索文（B站没有合适的带字幕教学视频）、猪八戒（视频里没有可提炼的教学内容）。
 - 测试：`npm test` 63项、`npx playwright test` 14项、`npm run validate` 错误0。
 - 部署：`https://moyunxiang.com/bp/`（GitHub Pages，2026-12-01的`e34c24c`已上线并核对）。推送到main后自动校验、测试、构建、发布；另有每天北京时间06:30的定时任务刷新营地英雄榜后重新发布。
 
@@ -126,6 +126,7 @@ KPL复盘页面、BO5/BO7模拟、全局大关系网、社区、截图识别、�
 
 - 新会话先读本文件，再运行 `npm test && npm run validate` 确认现状；历史原因查 `log.md`。
 - 教学内容流程：`python3 scripts/commentary/refresh-cookie.py` → `npx tsx scripts/commentary/hero-guides.ts [--heroes=名字 --redo]` → `prepare-guides.ts` → 子任务（只用Opus/Sonnet）按 `docs/curation/guides.md` 每3个英雄一组提炼 → `review-matchups.ts --prepare` → Opus子任务按“克制说法复核”一节写结论 → `review-matchups.ts --apply` → `build-guides.ts && build.ts && npm run build:data && npm run validate`。被替换的旧提炼结果在 `data/raw/commentary/distilled/_replaced/`。
+- 技能原文变化后的处理：`update-data`会列出待复核英雄 → 按README“更新机制档案”改档案、另一个子任务盲审、裁定 → `build-profiles.ts --stamp=英雄ID,…`（只写`--stamp`不会给原文变过的英雄盖章）。教学细节如果因改版过时，在`data/curated/guides-review.json`加键`英雄ID|tip|标题`、`verdict`为`drop`，重跑`build-guides.ts`。
 - 对线档案流程：字幕来源三类——按英雄读过的教学视频、`npx tsx scripts/commentary/lane-videos.ts`（讲对线的专题视频）、`npx tsx scripts/commentary/lane-hero-videos.ts`（给缺说法的英雄补找，可续跑）；然后 `laning.ts --prepare [--only=专题视频|按英雄（补充）]` → Sonnet子任务按 `docs/curation/laning.md` 写 `claims-N.json` 并 `--check=N` → `--review-prepare` → Opus子任务写 `verdict-N.json` → `--review-apply`（先apply再prepare下一轮，否则已复核的会被重复生成） → `--build` → `npm run build:data && npm run validate`。原始字幕、提炼和复核的中间文件都在 `data/raw/commentary/`（不进仓库）；没有这些文件的机器上 `--build` 不会覆盖已有的 `laning.json`。换对线分值看影响：`npx tsx scripts/backtest.ts --laning-points=2,3,1`（不写文件）。
 - 选人模型：`npm run backtest` 重新评估并重写 `data/derived/model.json`；职业赛数据更新后建议重跑。新增分项时注意：`model.json` 里没有的分项系数默认按1处理，必须先重训再发布。
 - 定时任务：`.github/workflows/deploy.yml` 的 `schedule`。GitHub会在仓库60天没有活动后停掉定时任务，届时推送一次即可恢复。

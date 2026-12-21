@@ -56,8 +56,8 @@ async function main() {
 
   const distilled = resolve(DIR, 'distilled');
   const files = ((await exists(distilled)) ? (await readdir(distilled)).filter((f) => /^\d+\.json$/.test(f)) : []).filter((f) => !CHECK || CHECK.includes(f.replace('.json', '')));
-  const stats = { heroes: 0, combos: 0, tips: 0, matchups: 0, droppedItems: 0, droppedRefs: 0, badFiles: 0, reviewDropped: 0, unreviewed: 0 };
-  // 克制说法的独立复核结论：键为 `${英雄ID}|${type}|${对方英雄名}`
+  const stats = { heroes: 0, combos: 0, tips: 0, matchups: 0, droppedItems: 0, droppedRefs: 0, badFiles: 0, reviewDropped: 0, outdatedTips: 0, unreviewed: 0 };
+  // 克制说法的独立复核结论：键为 `${英雄ID}|${type}|${对方英雄名}`；因技能改版过时的细节：键为 `${英雄ID}|tip|${标题}`
   const reviewFile = resolve(ROOT, 'data/curated/guides-review.json');
   const review = new Map(((await exists(reviewFile)) ? (await readJson<{ items: { key: string; verdict: 'keep' | 'drop' }[] }>(reviewFile)).items : []).map((v) => [v.key, v.verdict]));
   const problems: string[] = [];
@@ -110,6 +110,7 @@ async function main() {
     for (const [i, t] of parsed.data.tips.entries()) {
       const refs = await checkRefs(t.refs, `细节#${i}`);
       if (!refs.length || BANNED.test(t.title + t.text)) stats.droppedItems++;
+      else if (review.get(`${hero.id}|tip|${t.title}`) === 'drop') stats.outdatedTips++;
       else guide.tips.push(keep({ title: t.title, text: t.text, refs }));
     }
     for (const [i, m] of parsed.data.matchups.entries()) {
@@ -147,7 +148,7 @@ async function main() {
   if (await exists(OUT)) for (const f of (await readdir(OUT)).filter((x) => x.endsWith('.json')).sort((a, b) => parseInt(a) - parseInt(b))) all.push(await readJson<HeroGuide>(resolve(OUT, f)));
   await writeJson(resolve(ROOT, 'data/derived/guides.json'), { generatedAt: new Date().toISOString(), guides: all });
   console.log(`本次核对 ${files.length} 个提炼文件：通过 ${stats.heroes} 个英雄，连招 ${stats.combos}、细节 ${stats.tips}、克制关系 ${stats.matchups}；丢弃条目 ${stats.droppedItems}，丢弃出处 ${stats.droppedRefs}，格式错误 ${stats.badFiles}`);
-  console.log(`克制说法复核：剔除 ${stats.reviewDropped} 条${stats.unreviewed ? `；还有 ${stats.unreviewed} 条没有复核结论（先按保留处理，运行 review-matchups.ts --prepare 生成复核输入）` : ''}`);
+  console.log(`克制说法复核：剔除 ${stats.reviewDropped} 条；过时的操作细节剔除 ${stats.outdatedTips} 条${stats.unreviewed ? `；还有 ${stats.unreviewed} 条没有复核结论（先按保留处理，运行 review-matchups.ts --prepare 生成复核输入）` : ''}`);
   console.log(`汇总：共 ${all.length} 个英雄有教学内容`);
   if (problems.length) console.log(problems.slice(0, 40).join('\n') + (problems.length > 40 ? `\n…另有 ${problems.length - 40} 条` : ''));
 }

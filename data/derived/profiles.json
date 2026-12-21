@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T05:51:54.790Z",
+  "generatedAt": "2026-12-21T04:02:30.961Z",
   "profiles": [
     {
       "id": 105,
@@ -2810,7 +2810,7 @@
     {
       "id": 126,
       "status": "verified",
-      "skillHash": "d13946ce229d",
+      "skillHash": "58945a4e9d27",
       "tags": [
         {
           "tag": "aoe_damage",
@@ -2909,15 +2909,9 @@
           "status": "verified"
         },
         {
-          "tag": "reset",
-          "slot": "3技能",
-          "quote": "或使用二段收回链刃",
-          "status": "verified"
-        },
-        {
           "tag": "heal_self",
           "slot": "被动",
-          "quote": "每一次技能或普通攻击命中目标都会回复220~440(+6%额外生命)点生命",
+          "quote": "每一次技能或普通攻击命中目标都会回复220~440(+4.5%额外生命)点生命",
           "status": "verified"
         }
       ],
@@ -3005,7 +2999,7 @@
     {
       "id": 127,
       "status": "verified",
-      "skillHash": "06fda33d4d1c",
+      "skillHash": "0de4e1aa5ba9",
       "tags": [
         {
           "tag": "aoe_damage",
@@ -3045,12 +3039,6 @@
         },
         {
           "tag": "aoe_damage",
-          "slot": "2技能",
-          "quote": "水流会锁定敌人并在敌人间弹射",
-          "status": "verified"
-        },
-        {
-          "tag": "aoe_damage",
           "slot": "3技能",
           "quote": "每秒对触碰的敌人造成150/225/300",
           "status": "verified"
@@ -3085,7 +3073,7 @@
           "status": "verified"
         },
         {
-          "text": "2技能水流在敌人间弹射，最多弹射5~7次。",
+          "text": "2技能水流在敌人间弹射，总共最多弹射6次。",
           "refs": [
             "2技能"
           ],
@@ -4717,18 +4705,12 @@
     {
       "id": 138,
       "status": "verified",
-      "skillHash": "6b7d87eb033d",
+      "skillHash": "df8e7dc7cc21",
       "tags": [
         {
           "tag": "slow",
           "slot": "1技能",
           "quote": "和20%减速(持续0.75秒)",
-          "status": "verified"
-        },
-        {
-          "tag": "aoe_damage",
-          "slot": "2技能",
-          "quote": "命中敌人后分叉出至多两道支流追逐敌人",
           "status": "verified"
         },
         {
@@ -4741,6 +4723,12 @@
           "tag": "slow",
           "slot": "2技能",
           "quote": "造成50%伤害和15%减速(持续0.5秒)",
+          "status": "verified"
+        },
+        {
+          "tag": "aoe_damage",
+          "slot": "3技能",
+          "quote": "飞行路径造成150/225/300(+30%AP)法术伤害",
           "status": "verified"
         },
         {
@@ -4841,6 +4829,14 @@
             "3技能"
           ],
           "quote": "替换一技能为【乘雾】，王维借雾势疾行，短暂获得加速",
+          "status": "verified"
+        },
+        {
+          "text": "3技能飞行期间二技能替换为【惊云】，使用后结束穿行并发出一团雾旋",
+          "refs": [
+            "3技能"
+          ],
+          "quote": "替换二技能为【惊云】，王维结束穿行，向当前心神所处位置发出一团雾旋",
           "status": "verified"
         }
       ]
@@ -6119,7 +6115,7 @@
     {
       "id": 152,
       "status": "verified",
-      "skillHash": "2c51972e579f",
+      "skillHash": "ab53f7091b84",
       "tags": [
         {
           "tag": "aoe_damage",
@@ -6188,7 +6184,7 @@
           "status": "verified"
         },
         {
-          "text": "2技能对范围内敌人冰冻2.5秒，并对冰冻敌人额外造成伤害。",
+          "text": "2技能对范围内敌人冰冻2.5秒，对冰冻敌人造成伤害时触发碎冰，伤害目标及附近敌人。",
           "refs": [
             "2技能"
           ],
@@ -6225,11 +6221,11 @@
       "combos": [],
       "interactions": [
         {
-          "text": "对冰冻的敌人额外造成法术伤害。",
+          "text": "对冰冻敌人造成伤害时触发碎冰，对目标及附近敌人造成法术伤害。",
           "refs": [
             "2技能"
           ],
-          "quote": "王昭君对冰冻的敌人会额外造成150/180/210/240/270/300",
+          "quote": "王昭君对冰冻敌人造成伤害时会额外触发碎冰",
           "status": "verified"
         },
         {
@@ -6238,6 +6234,14 @@
             "被动"
           ],
           "quote": "对护盾造成物理伤害的目标会被施加冰冷效果",
+          "status": "verified"
+        },
+        {
+          "text": "拥有寒冰护盾时，在水域额外获得移动速度。",
+          "refs": [
+            "被动"
+          ],
+          "quote": "拥有寒冰护盾时，在水域额外获得25~50点移动速度",
           "status": "verified"
         }
       ]
@@ -7376,7 +7380,7 @@
     {
       "id": 166,
       "status": "verified",
-      "skillHash": "73b873062ebe",
+      "skillHash": "26e9f76b36af",
       "tags": [
         {
           "tag": "ally_buff",
@@ -13412,7 +13416,7 @@
     {
       "id": 510,
       "status": "verified",
-      "skillHash": "4e2c6def7aa0",
+      "skillHash": "d898e46e110d",
       "tags": [
         {
           "tag": "aoe_damage",
@@ -13516,13 +13520,6 @@
         },
         {
           "text": "3技能冷却为40/35/30秒",
-          "refs": [
-            "3技能"
-          ],
-          "status": "verified"
-        },
-        {
-          "text": "队友上船期间受到控制或使用位移技能，会和孙策一起下船",
           "refs": [
             "3技能"
           ],
@@ -14929,7 +14926,7 @@
     {
       "id": 523,
       "status": "verified",
-      "skillHash": "28cb7d74951f",
+      "skillHash": "260270242d9a",
       "tags": [
         {
           "tag": "aoe_damage",
@@ -14941,12 +14938,6 @@
           "tag": "displace_enemy",
           "slot": "1技能",
           "quote": "纱会牵引敌人移动一段距离",
-          "status": "verified"
-        },
-        {
-          "tag": "reset",
-          "slot": "1技能",
-          "quote": "5秒内再次点【纱缚之印】",
           "status": "verified"
         },
         {
@@ -14964,13 +14955,7 @@
         {
           "tag": "reset",
           "slot": "3技能",
-          "quote": "并刷新【幻纱之灵】的冷却",
-          "status": "verified"
-        },
-        {
-          "tag": "reveal",
-          "slot": "3技能",
-          "quote": "西施强化自身，获得视野提升",
+          "quote": "并获得1次【幻纱之灵】使用次数",
           "status": "verified"
         }
       ],
@@ -14998,7 +14983,7 @@
           "status": "verified"
         },
         {
-          "text": "3技能刷新2技能冷却并使其冷却减半，1技能可连续牵引两次",
+          "text": "3技能获得1次2技能使用次数，强化期间2技能冷却时间减少50%，1技能可连续牵引两次",
           "refs": [
             "3技能"
           ],
@@ -15045,7 +15030,7 @@
             "1技能"
           ],
           "why": "3技能强化期间1技能命中后可连续牵引敌人两次",
-          "quote": "强化期间【纱缚之印】命中后可以连续控制敌人移动两次",
+          "quote": "强化期间【纱缚之印】可连续控制敌人移动两次",
           "status": "verified"
         }
       ],
@@ -15067,11 +15052,11 @@
           "status": "verified"
         },
         {
-          "text": "3技能可再次点击提前关闭",
+          "text": "3技能使用时获得50%移速加成，持续0.5秒",
           "refs": [
             "3技能"
           ],
-          "quote": "再次点击可以提前关闭技能",
+          "quote": "和50%移速加成(持续0.5秒)",
           "status": "verified"
         }
       ]

@@ -82,7 +82,7 @@ git add -A && git commit -m "Update data" && git push   # 推送后自动重新�
 2. 让一个子任务按 `docs/curation/extract.md` 撰写档案，写到 `data/curated/heroes/`。
 3. 让另一个子任务按 `docs/curation/review.md` 独立盲审，写到 `data/curated/review/`。
 4. `npx tsx scripts/build-profiles.ts` 查看一致率；有分歧时按 `docs/curation/adjudicate.md` 裁定。
-5. `npx tsx scripts/build-profiles.ts --stamp` 记录当前技能原文的版本，再 `npm run build:data && npm run validate`。
+5. 新英雄运行 `npx tsx scripts/build-profiles.ts --stamp`；技能原文变过的英雄要写明ID（如 `--stamp=126,127`），记录当前技能原文的版本，再 `npm run build:data && npm run validate`。
 
 ### 修改局内打法
 

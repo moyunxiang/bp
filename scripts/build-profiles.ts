@@ -4,7 +4,9 @@
 //   disputed 可由 data/curated/adjudication/{id}.json 裁定。
 // - 说明文字被盲审判为 unsupported 的条目丢弃。
 // - 技能原文 hash 与档案盖章时不一致 → needs_review，整份档案不参与计分。
-// 用法：tsx scripts/build-profiles.ts [--stamp]   （--stamp：把当前原文hash记为已撰写版本）
+// 用法：tsx scripts/build-profiles.ts [--stamp[=ids]]
+//   --stamp：给还没有盖章的新英雄记录当前原文hash；原文变过的英雄不会自动盖章。
+//   --stamp=126,127：这些英雄的档案已按新原文复核过，连同原文变过的一起盖章。
 import { resolve } from 'node:path';
 import { readdir } from 'node:fs/promises';
 import { z } from 'zod';
@@ -12,7 +14,9 @@ import { ROOT, exists, readJson, writeJson } from './lib/http.ts';
 import type { HeroProfile, OfficialHero, ProfileTag, ProseItem } from '../src/types.ts';
 
 const CUR = resolve(ROOT, 'data/curated');
-const stamp = process.argv.includes('--stamp');
+const stampArg = process.argv.find((a) => a === '--stamp' || a.startsWith('--stamp='));
+const stamp = stampArg !== undefined;
+const reviewedIds = new Set((stampArg?.split('=')[1] ?? '').split(',').filter(Boolean).map(Number));
 
 const TagZ = z.object({ tag: z.string(), slot: z.string(), quote: z.string() });
 const ProseZ = z.object({ text: z.string().min(1), refs: z.array(z.string()).default([]), quote: z.string().optional() });
@@ -166,6 +170,7 @@ async function main() {
     };
 
     const summaryV = verdict.get('summary#0');
+    if (reviewedIds.has(h.id)) stamps[h.id] = h.skillHash;
     const stale = stamps[h.id] !== undefined && stamps[h.id] !== h.skillHash;
     if (stale) stat.needsReview++;
     if (stamp && !stale) stamps[h.id] = h.skillHash;

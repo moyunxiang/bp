@@ -484,3 +484,36 @@ Column Definitions：“上一版”＝去掉“对线强弱”分项、其余�
 **未验证**：手机宽度下强势期一节的排版没有单独截图核对。
 
 **下一步**：等用户决定`plan.md`“待用户决定”里的各项（新增第⑨项：强势期是否进入选人、禁用评分）。
+
+
+## 2026-12-13 17:00 HKT 分析第三方站点pvp.hayfuon.cn的结构与数据来源（只分析，未改代码）
+
+**背景**：用户要求分析`https://pvp.hayfuon.cn/`的结构和数据来源。
+
+**操作**：curl抓首页、各导航页和`/static/javascript/{overall,app}.js`、`/static/javascript/mode/<页面>.js`；Playwright无头Chrome打开后主线程卡死（混淆脚本的反调试），改为用Python静态解出jsjiami v6字符串表（不执行对方JS）。直接请求其`/ajax/*`接口被权限策略拦截，未调用。临时文件在scratchpad，不入库。
+
+**一级结果**：PHP+nginx服务端渲染，jQuery/Bootstrap（Angulr模板）+pjax；每页按`haymode`加载`/static/javascript/mode/<页面>.js`；接口为`/ajax/herolist`(GET)、`getdistrank`、`getlowsrank`、`playerbattle`、`searchsummoner`、`getraidersdata`、`getcooldownstats`(POST)，请求和返回经`Hay.asyninte`加密（authcode式）；图片热链`game.gtimg.cn`。`peak.js`用了另一种混淆，未解出。
+
+**假设（未验证）**：玩家/战力/战区字段名（`roleJobName`、`totalBattleCountItem`、`lowestRankScore`等）与王者营地接口一致，“ACC账号池”页显示多个账号的剩余请求数和冷却，推测后端用一批营地登录账号轮流代查营地接口并缓存；英雄攻略字段（`ename`、`cname`、`skinlist.voiceList`等）推测来自腾讯官方英雄资料。
+
+**结论**：该站没有克制/BP数据，对本项目无可直接复用的数据源；本项目不采用“营地账号池代查”方式。
+
+
+## 2026-12-21 12:03 HKT 全量数据更新（官方资料、公告、营地榜、职业赛）与7个英雄的机制档案复核
+
+**背景**：用户要求“更新一下”，按“更新网站数据”理解（**假设**）。线上官方资料和公告停在2026-11-22，只有营地榜每天自动刷新。
+
+**操作**：`npm run update-data`；`make-batches.ts --ids=126,127,138,152,166,510,523 --name=dec21`；主session按新原文改5份档案（夏侯惇、甄姬、王维、王昭君、西施；亚瑟、孙策的改动不影响档案），Sonnet子任务独立盲审7份，分歧由主session按`adjudicate.md`裁定（撰写与裁定是同一方，不是完全独立的第三方）；`build-profiles.ts --stamp=…`；重建、校验、测试。
+
+**一级结果**：
+- 抓取各步无失败。英雄140个，无新英雄；公告76条，11月18日之后新增4批（11-25王昭君、西施、甄姬等；12-02盾山、鲁班大师；12-09孙策、夏侯惇；12-16王维）；营地榜数据日期2026-12-20；职业赛没有新对局（最近2026-11-14）。
+- 7个英雄的官方技能原文变了。未复核时计分关系从3691降到3340；复核后3688，待复核0。标签分歧4条：接受3条（夏侯惇1技能`reset`、王维3技能`reset`和`aoe_damage`），拒绝1条（孙策2技能`dash`）。复核判孙策一条弱点（队友与孙策一起下船）与原文不符，已自动剔除。
+- `npm run validate`错误0、提醒0；`npm test`63项、`npx playwright test`14项通过。
+
+**修复**：
+- `build-profiles.ts --stamp`原来会跳过原文变过的英雄，README第5步对这些英雄不起作用；改为支持`--stamp=ID,ID`明确指定。
+- 王维教学细节“大招转弯用减速”已过时（飞行期间2技能由【回岚】改为结束穿行的【惊云】），通过`guides-review.json`的`tip`键剔除，`build-guides.ts`支持该键。
+
+**未做**：选人模型没有重训（职业赛没有新对局）；其他英雄的教学细节没有逐条对照新版本。
+
+**下一步**：提交、推送、线上验证。
